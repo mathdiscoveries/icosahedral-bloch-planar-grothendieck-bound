@@ -1,0 +1,377 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Certified Six-Setting Bounds and Planar Witness Bifurcation for the Spatial-to-Planar Grothendieck Constant K_G(3 -> 2) and Complex-over-Real Qubit Nonlocality"
+  description: "Six settings on the 6x 6 five-wheel icosahedral Seidel matrix S (S_{0j}=1, j>= 1; S^2=5I_6) certify a spatial-over-planar gap: on 5S+2I_6, rational unit Bloch vectors score Q_{3,Q} and a sum-of-squares planar unit-vector bound B_2=226029/3125 gives Q_{3,Q}/B_2>13667/12500>32/(3π^2) and K_G(3 |-> 2)>= K_G^{(6,6)}(3 |-> 2)>13667/12500. With K_G(3)<= 1.455, this lifts the product floor: K_3<1.54624<K_G(2)K_G^{(6,6)}(3 |-> 2)<= K_G(2)K_G(3 |-> 2) (K_3<= 1.455). On M_\\mu=S+\\mu I_6 (\\mu>= 0), we recover the Platonic unit-vector optimum SDP_d(M_\\mu)=6(sqrt(5)+\\mu) (d>= 3), prove SDP_1(M_\\mu)=max(12,10+6\\mu) (crossover 1/3), attain a planar curve switching at \\mu_*=sqrt(2)-1 (suboptimal at 3/10), and bound ratios by r_{ico} in (1.098251,1.098252) solving r^6-52r^4+48r^2+16=0. Formalizing real-vs-complex separation on two-qubit Werner states \\rho_V (0<V<= 1), unit Bloch vectors exceeding a planar bound exclude coplanar/real-Pauli settings; for unbiased unsharp Pauli A_\\eta(u)=\\eta u*\\sigma (V,\\eta_A,\\eta_B in [0,1]), expected score W>B_2 certifies V\\eta_A\\eta_B>B_2/(30sqrt(5)+12) and excludes coplanar/real-Pauli. All 38 statements (11 main) are proved in pure-kernel Lean 4. Companion page and archive: https://mathdiscoveries.org/results/icosahedral-bloch-planar-grothendieck-bound"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["quant-ph", "math-ph", "math.FA"]
+  msc2020: ["81P40", "46B28", "90C22", "68V20"]
+
+sources:
+  - title: "Certified Six-Setting Bounds and Planar Witness Bifurcation for the Spatial-to-Planar Grothendieck Constant and Complex-over-Real Qubit Nonlocality"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/icosahedral-bloch-planar-grothendieck-bound"
+    type: paper
+    location: "https://mathdiscoveries.org/results/icosahedral-bloch-planar-grothendieck-bound"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion Draft 3 preprint and archive (https://mathdiscoveries.org/results/icosahedral-bloch-planar-grothendieck-bound) whose 38 compared statements across seven theorem groups (11 main theorems [3 formalizing the real-vs-complex planar separation criterion and Platonic spatial optimum + 8 new certified bounds/bifurcation/suboptimality/non-factorization/unsharp thresholds] and 27 supporting propositions/lemmas) are formalized in pure-kernel Lean 4 here (zero registered open problems and zero external axioms; theorem6_strict_submultiplicativity_gap is parameterized explicitly by the atomic real bound K3 <= 1455/1000). Generated and checked by AI systems, under author problem framing, verification standards, and audit review. No human mathematician has yet refereed the proof."
+  - title: "Platonic Bell inequalities for all dimensions"
+    authors:
+      - "Károly F. Pál"
+      - "Tamás Vértesi"
+    id: "https://doi.org/10.22331/q-2022-07-07-756"
+    type: paper
+    location: "Quantum 6 (2022), 756 (arXiv:2112.03887v2)"
+    relationship: background
+    note: "Full text consulted (arXiv:2112.03887v2, Sections 4 and 9). Introduces diagonally modified Platonic Gram Bell inequalities and derives the exact optimum m_A^2/d - lambda m_A; rescaling recovers the spatial unit-vector optimum SDP_d(S + mu I_6) = 6(sqrt(5) + mu) for d >= 3 and mu >= 0 formalized in Group 2 here (with attainment C19 holding for all real mu and the upper bound C18 holding for mu >= 0)."
+  - title: "Bounding the dimension of bipartite quantum systems"
+    authors:
+      - "Tamás Vértesi"
+      - "Károly F. Pál"
+    id: "https://doi.org/10.1103/PhysRevA.79.042106"
+    type: paper
+    location: "Phys. Rev. A 79 (2009), 042106 (arXiv:0812.1572v2)"
+    relationship: background
+    note: "Full text consulted (arXiv:0812.1572v2, Section II and finite-setting examples). Explicitly establishes the equivalence between real-versus-complex qubit correlation bounds and two-versus-three-dimensional vector correlations formalized in Theorem 1 here, and constructs early finite-setting dimension witnesses separating planar and spatial Bloch measurements."
+  - title: "Better bounds on finite-order Grothendieck constants with applications to Bell nonlocality"
+    authors:
+      - "Sébastien Designolle"
+      - "Tamás Vértesi"
+      - "Sebastian Pokutta"
+    id: "https://doi.org/10.1103/m5mn-c5dx"
+    type: paper
+    location: "Phys. Rev. A 113 (2026), 022401 (arXiv:2409.03739v4)"
+    relationship: background
+    note: "Full text consulted (arXiv:2409.03739v4). Documents analytical bounds on K_G(d), proves the exact upper bound K_G(3 -> 2) <= 1.1233... (outward 1.1234, Eq. (19)), states the outward upper bound K_G(3) <= 1.455 (Sec. IV.B) used as the atomic external bound in Theorem 6 and exact 97-setting lower bound 1.43670 (Table II(b)), lists the classical shift lambda = (15 - sqrt(5))/15 (Table I), compiles prior finite-matrix ratios (Table III: analytical 3x6 and 3x4 benchmarks plus the numerical BARON-checked 4x8 X_4 benchmark), and reports uncertified floating-point COSMO Lasserre estimates near 1.0983 for the 6-setting icosahedron (level 3, lambda = 0.8252), near 1.0983 for the 10-setting dodecahedron (level 2, blank diagonal-shift cell), and 1.1027 (alternating heuristic) vs. 1.1028 (level-2 Lasserre) for the 15-setting icosidodecahedron (Table IV)."
+  - title: "A generalized Grothendieck inequality and nonlocal correlations that require high entanglement"
+    authors:
+      - "Jop Briët"
+      - "Harry Buhrman"
+      - "Ben Toner"
+    id: "https://doi.org/10.1007/s00220-011-1280-3"
+    type: paper
+    location: "Commun. Math. Phys. 305 (2011), 827-843"
+    relationship: background
+    note: "Full text consulted (arXiv:0901.2009). Establishes the generalized Grothendieck constant framework K_G(d -> n) (Definition 2) and the infinite-setting continuum lower bound K_G(3 -> 2) >= 32 / (3 pi^2) (Theorem 3, Eq. (3)) exceeded here by a certified 6 x 6 rational witness."
+  - title: "Improved local models and new Bell inequalities via Frank-Wolfe algorithms"
+    authors:
+      - "Sébastien Designolle"
+      - "Gabriele Iommazzo"
+      - "Mathieu Besançon"
+      - "Sebastian Knebel"
+      - "Patrick Gelß"
+      - "Sebastian Pokutta"
+    id: "https://doi.org/10.1103/PhysRevResearch.5.043059"
+    type: paper
+    location: "Phys. Rev. Research 5 (2023), 043059 (arXiv:2302.04721v4)"
+    relationship: background
+    note: "Full text consulted (arXiv:2302.04721v4). Establishes the order-3 Grothendieck estimate K_G(3) <= 1/v_low approx 1.4546 (Eq. (7), aligned with the outward rigorous upper bound K_G(3) <= 1.455 in Designolle, Vertesi, and Pokutta 2026 Sec. IV.B) compared against the certified non-factorization gap in Theorem 6."
+  - title: "Grothendieck's theorem, past and present"
+    authors:
+      - "Gilles Pisier"
+    id: "https://doi.org/10.1090/S0273-0979-2011-01348-9"
+    type: paper
+    location: "Bull. Amer. Math. Soc. 49(2) (2012), 237-323"
+    relationship: background
+    note: "Survey context consulted for finite-order real Grothendieck constants, Krivine's analytical upper bound, and Tsirelson's Bell correlation equivalence."
+  - title: "On the Einstein Podolsky Rosen paradox"
+    authors:
+      - "John S. Bell"
+    id: "https://doi.org/10.1103/PhysicsPhysiqueFizika.1.195"
+    type: paper
+    location: "Physics Physique Fizika 1 (1964), 195-200"
+    relationship: background
+    note: "Bibliographic record verified; foundational local hidden-variable Bell correlation inequality framework."
+  - title: "Equilateral point sets in elliptic geometry"
+    authors:
+      - "Jacobus H. van Lint"
+      - "Johan J. Seidel"
+    id: "https://doi.org/10.1016/S1385-7258(66)50038-5"
+    type: paper
+    location: "Indag. Math. 69 (1966), 335-348"
+    relationship: background
+    note: "Bibliographic record verified; origin of the 6 x 6 Seidel conference matrix S satisfying S^2 = 5 I_6."
+  - title: "Proposed experiment to test local hidden-variable theories"
+    authors:
+      - "John F. Clauser"
+      - "Michael A. Horne"
+      - "Abner Shimony"
+      - "Richard A. Holt"
+    id: "https://doi.org/10.1103/PhysRevLett.23.880"
+    type: paper
+    location: "Phys. Rev. Lett. 23 (1969), 880-884"
+    relationship: background
+    note: "Bibliographic record verified; 2 x 2 CHSH Bell inequality attaining planar-to-classical ratio sqrt(2) formalized in Group 6."
+  - title: "Quantum generalizations of Bell's inequality"
+    authors:
+      - "Boris S. Cirel'son"
+    id: "https://doi.org/10.1007/BF00417500"
+    type: paper
+    location: "Lett. Math. Phys. 4 (1980), 93-100"
+    relationship: background
+    note: "Bibliographic record verified; Tsirelson's representation of bipartite dichotomic quantum correlators as unit-vector inner products."
+  - title: "Quantum analogues of the Bell inequalities. The case of two spatially separated domains"
+    authors:
+      - "Boris S. Tsirel'son"
+    id: "https://doi.org/10.1007/BF01663472"
+    type: paper
+    location: "J. Soviet Math. 36 (1987), 557-570"
+    relationship: background
+    note: "Bibliographic record verified; Hilbert-space dimension embedding for correlation Bell inequalities."
+  - title: "Quantum states with Einstein-Podolsky-Rosen correlations admitting a hidden-variable model"
+    authors:
+      - "Reinhard F. Werner"
+    id: "https://doi.org/10.1103/PhysRevA.40.4277"
+    type: paper
+    location: "Phys. Rev. A 40 (1989), 4277-4281"
+    relationship: background
+    note: "Bibliographic record verified; two-qubit Werner singlet-mixture family rho_V formalized in Group 1."
+  - title: "Résumé de la théorie métrique des produits tensoriels topologiques"
+    authors:
+      - "Alexandre Grothendieck"
+    id: "https://zbmath.org/0074.32303"
+    type: paper
+    location: "Bol. Soc. Mat. São Paulo 8 (1956), 1-79 (Zbl 0074.32303)"
+    relationship: background
+    note: "Bibliographic record verified via zbMATH Open; original formulation of Grothendieck's inequality and constant K_G."
+  - title: "Constantes de Grothendieck et fonctions de type positif sur les sphères"
+    authors:
+      - "Jean-Louis Krivine"
+    id: "https://doi.org/10.1016/0001-8708(79)90017-3"
+    type: paper
+    location: "Adv. Math. 31 (1979), 16-30"
+    relationship: background
+    note: "Bibliographic record verified; analytical value K_G(2) = sqrt(2) and classical upper bound K_G(3) <= 1.5163..."
+  - title: "Grothendieck's constant and local models for noisy entangled quantum states"
+    authors:
+      - "Antonio Acín"
+      - "Nicolas Gisin"
+      - "Ben Toner"
+    id: "https://doi.org/10.1103/PhysRevA.73.062105"
+    type: paper
+    location: "Phys. Rev. A 73 (2006), 062105"
+    relationship: background
+    note: "Bibliographic record verified; identification of the critical two-qubit Werner visibility with 1 / K_G(3)."
+  - title: "Generalized Clauser-Horne-Shimony-Holt inequalities maximally violated by higher-dimensional systems"
+    authors:
+      - "Tamás Vértesi"
+      - "Károly F. Pál"
+    id: "https://doi.org/10.1103/PhysRevA.77.042106"
+    type: paper
+    location: "Phys. Rev. A 77 (2008), 042106"
+    relationship: background
+    note: "Bibliographic record verified; early finite-setting correlation dimension witnesses."
+  - title: "More efficient Bell inequalities for Werner states"
+    authors:
+      - "Tamás Vértesi"
+    id: "https://doi.org/10.1103/PhysRevA.78.032112"
+    type: paper
+    location: "Phys. Rev. A 78 (2008), 032112 (arXiv:0806.0096v1)"
+    relationship: background
+    note: "Bibliographic record verified via Crossref and arXiv; finite-setting Bell inequality improving Werner-state nonlocality over CHSH."
+  - title: "Bell inequalities: many questions, a few answers"
+    authors:
+      - "Nicolas Gisin"
+    id: "https://doi.org/10.1007/978-1-4020-9107-0_9"
+    type: paper
+    location: "Quantum Reality, Relativistic Causality, and Closing the Epistemic Circle, Springer (2009), 125-138 (arXiv:quant-ph/0702021)"
+    relationship: background
+    note: "Full text consulted (arXiv:quant-ph/0702021); 3 x 4 elegant Bell inequality giving exact benchmark sqrt(3)(sqrt(5)-1)/2."
+  - title: "Simulating quantum systems using real Hilbert spaces"
+    authors:
+      - "Matthew McKague"
+      - "Michele Mosca"
+      - "Nicolas Gisin"
+    id: "https://doi.org/10.1103/PhysRevLett.102.020505"
+    type: paper
+    location: "Phys. Rev. Lett. 102 (2009), 020505"
+    relationship: background
+    note: "Bibliographic record verified; real Hilbert-space simulation with an auxiliary local qubit, motivating fixed-qubit Bloch bounds."
+  - title: "Better local hidden variable models for two-qubit Werner states and an upper bound on the Grothendieck constant K_G(3)"
+    authors:
+      - "Flavien Hirsch"
+      - "Marco Túlio Quintino"
+      - "Tamás Vértesi"
+      - "Miguel Navascués"
+      - "Nicolas Brunner"
+    id: "https://doi.org/10.22331/q-2017-04-25-3"
+    type: paper
+    location: "Quantum 1 (2017), 3 (arXiv:1609.06114v4)"
+    relationship: background
+    note: "Full text consulted (arXiv:1609.06114v4); Werner-state LHV model and prior upper bound K_G(3) <= 1.4644."
+  - title: "Qutrit witness from the Grothendieck constant of order four"
+    authors:
+      - "Péter Diviánszky"
+      - "Erika Bene"
+      - "Tamás Vértesi"
+    id: "https://doi.org/10.1103/PhysRevA.96.012113"
+    type: paper
+    location: "Phys. Rev. A 96 (2017), 012113"
+    relationship: background
+    note: "Bibliographic record verified; finite-setting dimension witnessing via finite-order Grothendieck constants."
+  - title: "Self-testing of Pauli observables for device-independent entanglement certification"
+    authors:
+      - "Joseph Bowles"
+      - "Ivan Šupić"
+      - "Daniel Cavalcanti"
+      - "Antonio Acín"
+    id: "https://doi.org/10.1103/PhysRevA.98.042336"
+    type: paper
+    location: "Phys. Rev. A 98 (2018), 042336 (arXiv:1801.10446v4)"
+    relationship: background
+    note: "Crossref DOI verified and arXiv:1801.10446v4 consulted; analytical 3x6 ratio 6*sqrt(2)/(3*(1+sqrt(3))) approx 1.0353 cited in Designolle et al. (2026) Table III."
+  - title: "Quantum theory based on real numbers can be experimentally falsified"
+    authors:
+      - "Marc-Olivier Renou"
+      - "David Trillo"
+      - "Mirjam Weilenmann"
+      - "Thinh P. Le"
+      - "Armin Tavakoli"
+      - "Nicolas Gisin"
+      - "Antonio Acín"
+      - "Miguel Navascués"
+    id: "https://doi.org/10.1038/s41586-021-04160-4"
+    type: paper
+    location: "Nature 600 (2021), 625-629"
+    relationship: background
+    note: "Bibliographic record verified; contrast between dimension-unbounded network falsification of real quantum theory and two-qubit real-Pauli witnessing."
+  - title: "Heuristic lower bounds on real Grothendieck constants of finite and infinite order"
+    authors:
+      - "Erika Bene"
+      - "Tamás Vértesi"
+    id: "https://arxiv.org/abs/2609.35399"
+    type: paper
+    location: "arXiv:2609.35399v1 (2026)"
+    relationship: background
+    note: "arXiv abstract and OpenAlex record verified; heuristic binary-LHV lower-bound constructions for classical K_G(d) and K_G (distinct from K_G(3 -> 2))."
+  - title: "Exact classical bounds of bipartite correlation Bell inequalities using improved branch-and-bound"
+    authors:
+      - "István Márton"
+      - "Erika Bene"
+      - "Péter Diviánszky"
+      - "Tamás Vértesi"
+    id: "https://arxiv.org/abs/2611.22893"
+    type: paper
+    location: "arXiv:2611.22893v1 (2026)"
+    relationship: background
+    note: "arXiv abstract and OpenAlex record verified; exact branch-and-bound algorithms for classical binary-LHV bounds on K_G(d) (distinct from planar S^1 bounds and K_G(3 -> 2))."
+
+related_formalizations: []
+
+status:
+  scope: "All 38 compared statements (11 main theorems [3 formalizing the real-vs-complex planar separation criterion and Platonic spatial optimum + 8 new certified bounds/bifurcation/suboptimality/non-factorization/unsharp thresholds] and 27 supporting propositions/lemmas across seven theorem groups) in Challenge.lean/Solution.lean/comparator.json (151 audited public declarations in Verify.lean, 101 Sanity theorems covering 29/29 binder-bearing compared theorems and 36/36 public definitions, 0 sorry in Solution.lean and the proved library, 0 native_decide, standard axioms only; theorem6_strict_submultiplicativity_gap takes an explicit atomic hypothesis K3 <= 1455/1000)."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Automated research and Lean 4 formalization workflow using AI systems paired with the Lean 4 kernel (lake build, Verify.lean) and Palomar Comparator, under author problem framing, verification standards, and audit review; individual AI model versions and session logs are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud and local machines"
+      prompting_notes: "Generated and checked by AI systems, under author problem framing, verification standards, and audit review; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while mechanical verification was performed by the Lean 4 kernel and Palomar Comparator."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems, under author problem framing, verification standards, and audit review. Role split: the human author defined the problem framing, verification standards, and audit review without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build and Verify.lean axiom checks) and Palomar Comparator performed mechanical proof checking. Specific discovery/formalization model details and prompt transcripts are unrecorded in this repository (models: []), and internal audit-session metadata are omitted from the public repository export. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None across the 38 compared propositions in Challenge.lean and the companion archive (https://mathdiscoveries.org/results/icosahedral-bloch-planar-grothendieck-bound); statement-fidelity claim mappings are recorded in the alignment ledger below."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Checked via IcosahedralGrothendieck/Verify.lean (151 audited public declarations across 14 library modules plus Verify.lean, Sanity.lean, Challenge.lean, and Solution.lean; 18 .lean files total) and IcosahedralGrothendieck/Sanity.lean (101 Sanity theorems: 29 non-vacuity witnesses matching all 29/29 binder-bearing compared theorems, 36 affirmative definition tests, and 36 negative definition tests covering all 36/36 public definitions; 38 compared theorems in Challenge.lean/Solution.lean/comparator.json; zero sorry in Solution.lean and the proved library, while Challenge.lean contains 38 specification placeholders; zero native_decide, standard axioms only). Pure-kernel Lean 4 build and axiom checks are recorded in IcosahedralGrothendieck/receipt.json and IcosahedralGrothendieck/axioms.out, Palomar Comparator checks Challenge.lean against Solution.lean via comparator.json (38/38 compared theorems); this package has not yet been submitted to the external Palomar Registry. An automated statement-fidelity assessment mapped all 38 formal Lean theorem statements against their informal mathematical statements in the alignment ledger below (internal audit-session records are omitted from public exports). No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "IcosahedralGrothendieck"
+  theorems:
+    - name: "pauliObs_conjTranspose"
+      informal: "C01 (supporting): For every u : Fin 3 -> R, (pauliObs u).conjTranspose = pauliObs u."
+    - name: "pauliObs_trace"
+      informal: "C02 (supporting): For every u : Fin 3 -> R, Matrix.trace (pauliObs u) = 0."
+    - name: "pauliObs_sq"
+      informal: "C03 (supporting): For every unit vector u : Fin 3 -> R (unitVec3 u), pauliObs u * pauliObs u = I_2."
+    - name: "theorem1_pauliObs_real_iff"
+      informal: "C04 (supporting, Group 1): For every u : Fin 3 -> R, (forall k l, Im A(u)_{kl} = 0) <-> u_1 = 0."
+    - name: "wernerState_trace"
+      informal: "C05 (supporting): For every V : R, Matrix.trace (wernerState V) = 1."
+    - name: "wernerState_conjTranspose"
+      informal: "C06 (supporting): For every V : R, (wernerState V).conjTranspose = wernerState V."
+    - name: "theorem1_wernerState_posSemidef_iff"
+      informal: "C07 (supporting, Group 1): For every V : R, Hermitian quadratic-form nonnegativity and zero imaginary part of wernerState V across all psi : Fin 4 -> C holds iff -1/3 <= V <= 1."
+    - name: "theorem1_werner_pauli_born_trace"
+      informal: "C08 (supporting, Group 1): For every V : R and u, v : Fin 3 -> R, Tr[(A(u) otimes A(v)) rho_V] = -(V * dot3 u v) in C."
+    - name: "unsharp_werner_pauli_born_trace"
+      informal: "C09 (supporting): For all V, etaA, etaB : R and u, v : Fin 3 -> R, Tr[(A_{etaA}(u) otimes A_{etaB}(v)) rho_V] = -(V * etaA * etaB * dot3 u v) in C."
+    - name: "wernerBellCorr_eq_quantum3"
+      informal: "C10 (supporting): For every real m x n matrix M, V : R, and arrays u, v, wernerBellCorr M V u v = V * quantum3BellVal M u (-v)."
+    - name: "unsharpWernerBellCorr_eq_quantum3"
+      informal: "C11 (supporting): For every real m x n matrix M, V, etaA, etaB : R, and arrays u, v, unsharpWernerBellCorr M V etaA etaB u v = (V * etaA * etaB) * quantum3BellVal M u (-v)."
+    - name: "coplanar_quantum3_le_planarBound"
+      informal: "C12 (supporting): If B_2 bounds all planar unit strategies for M, every jointly coplanar pair of pointwise-unit spatial families u, v satisfies quantum3BellVal M u v <= B_2."
+    - name: "real_pauli_areCoplanar"
+      informal: "C13 (supporting): Entrywise real Pauli observables for u and v imply AreCoplanarInR3 u (-v)."
+    - name: "theorem1_complex_over_real_witness"
+      informal: "C14 (main, Group 1): If V > 0, HasPlanarBound M B_2, and B_2 < quantum3BellVal M u v on pointwise-unit spatial families u, v, then wernerBellCorr M V u (-v) > V * B_2, joint Pauli reality fails at (u, -v), and AreCoplanarInR3 u v fails."
+    - name: "seidelS_transpose"
+      informal: "C15 (supporting): Symmetry seidelS.transpose = seidelS."
+    - name: "seidelS_sq"
+      informal: "C16 (supporting): Conference identity seidelS * seidelS = 5 * I_6."
+    - name: "theorem2_matrix_square_identity"
+      informal: "C17 (supporting, Group 2): For every mu : R, ((sqrt(5) + mu)^2) I_6 - M_mu^2 = (mu / sqrt(5)) (sqrt(5) I_6 - S)^2."
+    - name: "theorem2_universal_tsirelson_upper"
+      informal: "C18 (main, Group 2): For every natural d, mu >= 0, and pointwise-unit families u, v : Fin 6 -> Fin d -> R, quantumDBellVal (S + mu I_6) u v <= 6(sqrt(5) + mu)."
+    - name: "theorem2_universal_tsirelson_attained"
+      informal: "C19 (main, Group 2): For every d >= 3 and every mu : R, some pointwise-unit families u, v : Fin 6 -> Fin d -> R attain quantumDBellVal (S + mu I_6) u v = 6(sqrt(5) + mu)."
+    - name: "theorem2_spatial_tsirelson_bound"
+      informal: "C20 (supporting): For mu >= 0 and pointwise-unit spatial families u, v : Fin 6 -> Fin 3 -> R, quantum3BellVal (S + mu I_6) u v <= 6(sqrt(5) + mu)."
+    - name: "theorem3_classical_lhv_bound"
+      informal: "C21 (supporting, Group 3): For mu >= 0 and all Boolean assignments a, b : Fin 6 -> Bool, |classicalBellVal (S + mu I_6) a b| <= max(12, 10 + 6 mu)."
+    - name: "theorem3_classical_lhv_attained_and_crossover"
+      informal: "C22 (main, Group 3): For mu >= 0, HasClassicalBound (S + mu I_6) (max 12 (10 + 6 mu)) holds, is attained by some Boolean assignments, equals 12 for mu <= 1/3, and equals 10 + 6 mu for 1/3 <= mu."
+    - name: "theorem3_icosahedral52_classical_exact"
+      informal: "C23 (supporting, Group 3): HasClassicalBound (5 S + 2 I_6) 62 holds and classicalBellVal (5 S + 2 I_6) a b = 62 at a = b = ![true, true, true, false, false, true]."
+    - name: "theorem4_planar_witness_attained"
+      informal: "C24 (main, Group 4): For every mu >= 0, there exist pointwise-unit planar families a, b : Fin 6 -> Fin 2 -> R achieving quantum2BellVal (S + mu I_6) a b = planarWitnessCurve mu."
+    - name: "theorem4_bifurcation_at_sqrt2_sub_one"
+      informal: "C25 (supporting, Group 4): At mu_* = sqrt(2) - 1 the two branch expressions of planarWitnessCurve agree, and for all mu : R the scalar 2 - 2 sqrt(2) + 2 mu is < 0 iff mu < sqrt(2) - 1, = 0 iff mu = sqrt(2) - 1, and > 0 iff sqrt(2) - 1 < mu."
+    - name: "theorem4_degree6_ceiling"
+      informal: "C26 (main, Group 4): Unique root r_ico in [1, 5] of r^6 - 52 r^4 + 48 r^2 + 16 = 0 (1098251/1000000 < r_ico < 1098252/1000000) bounding quantum3BellVal (S + mu I_6) u v <= r_ico * B_2 for every mu >= 0, every admissible planar bound B_2, and every pair of pointwise-unit spatial families u and v."
+    - name: "theorem4_planar_witness_suboptimal_at_3_10"
+      informal: "C27 (main, Group 4): At mu = 3/10, there exist planar unit-circle strategies a, b : Fin 6 -> Fin 2 -> R obeying planarWitnessCurve (3/10) < quantum2BellVal (icosahedralBellMat (3/10)) a b."
+    - name: "rotBy_self"
+      informal: "C28 (supporting): For unit c (unitVec2 c), rotBy c c = ![1, 0]."
+    - name: "rotBy_unitVec2"
+      informal: "C29 (supporting): For unit c and unit w, rotBy c w is unit."
+    - name: "rotBy_dot2"
+      informal: "C30 (supporting): For unit c and arbitrary planar w, z, dot2 (rotBy c w) (rotBy c z) = dot2 w z."
+    - name: "uWit_unitVec3"
+      informal: "C31 (supporting): Each of the six rational triples uWit i (i : Fin 6) satisfies unitVec3 (uWit i)."
+    - name: "theorem5_uWit_quantum3_exact"
+      informal: "C32 (supporting, Group 5): Exact rational spatial value quantum3BellVal (5 S + 2 I_6) uWit uWit = 113047216673478716847534 / 1429492989054183294457."
+    - name: "theorem5_icosahedral52_planar_bound"
+      informal: "C33 (main, Group 5): For every pair of pointwise-unit planar families a, b : Fin 6 -> Fin 2 -> R, quantum2BellVal (5 S + 2 I_6) a b <= 226029 / 3125."
+    - name: "theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq"
+      informal: "C34 (supporting, Group 5): HasPlanarBound (5 S + 2 I_6) (226029/3125) and forall i, unitVec3 (uWit i) hold, and Q_{3,Q}/(226029/3125) > 109336/100000 > 32/(3 pi^2) and > sqrt(3)(sqrt(5)-1)/2."
+    - name: "theorem5_kg3to2_supremum_lower"
+      informal: "C35 (main, Group 5): 109336/100000 < kgFixed3to2 6 6 <= kg3to2, and kgFixed3to2 6 6 strictly exceeds both 32/(3 pi^2) and sqrt(3)(sqrt(5)-1)/2."
+    - name: "theorem6_chsh_planar_ratio_sqrt2"
+      informal: "C36 (supporting, Group 6): HasClassicalBound chshMat 2 holds and some pointwise-unit planar families a, b : Fin 2 -> Fin 2 -> R achieve quantum2BellVal chshMat a b = 2 sqrt(2)."
+    - name: "theorem6_strict_submultiplicativity_gap"
+      informal: "C37 (main, Group 6): For every real K3 <= 1455/1000, K3 < 154624/100000 < kg2 * kgFixed3to2 6 6 <= kg2 * kg3to2."
+    - name: "theorem7_unsharp_three_tier_hierarchy"
+      informal: "C38 (main, Group 7): For V, etaA, etaB in [0, 1] and pointwise-unit spatial families u, v, W <= 30 sqrt(5) + 12; shared coplanarity of (u, -v) or simultaneous Pauli reality of (u, v) implies W <= 226029/3125; if W > 226029/3125, then V etaA etaB > (226029/3125)/(30 sqrt(5) + 12) and both properties fail; at V = etaA = etaB = 1 the settings (uWit, -uWit) give W > 226029/3125."

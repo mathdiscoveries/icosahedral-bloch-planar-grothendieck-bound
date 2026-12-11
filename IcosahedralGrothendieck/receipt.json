@@ -1,0 +1,4189 @@
+{
+  "status": "PASS",
+  "verify_file": "IcosahedralGrothendieck/Verify.lean",
+  "print_axioms_statements": 151,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 220,
+      "kind": "division_operator",
+      "declaration": "IcosahedralGrothendieck.kg2",
+      "snippet": "sSup {r : ℝ | ∃ (m n : ℕ) (M : Matrix (Fin m) (Fin n) ℝ), M ≠ 0 ∧ sdp2 M / sdp1 M = r}",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 220,
+      "kind": "junk_value_api",
+      "declaration": "IcosahedralGrothendieck.kg2",
+      "api": "sSup",
+      "snippet": "sSup {r : ℝ | ∃ (m n : ℕ) (M : Matrix (Fin m) (Fin n) ℝ), M ≠ 0 ∧ sdp2 M / sdp1 M = r}",
+      "details": [
+        "sSup",
+        "SupSet.sSup"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 215,
+      "kind": "division_operator",
+      "declaration": "IcosahedralGrothendieck.kg3to2",
+      "snippet": "sSup {r : ℝ | ∃ (m n : ℕ) (M : Matrix (Fin m) (Fin n) ℝ), M ≠ 0 ∧ sdp3 M / sdp2 M = r}",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 215,
+      "kind": "junk_value_api",
+      "declaration": "IcosahedralGrothendieck.kg3to2",
+      "api": "sSup",
+      "snippet": "sSup {r : ℝ | ∃ (m n : ℕ) (M : Matrix (Fin m) (Fin n) ℝ), M ≠ 0 ∧ sdp3 M / sdp2 M = r}",
+      "details": [
+        "sSup",
+        "SupSet.sSup"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 210,
+      "kind": "division_operator",
+      "declaration": "IcosahedralGrothendieck.kgFixed3to2",
+      "snippet": "sSup {r : ℝ | ∃ (M : Matrix (Fin m) (Fin n) ℝ), M ≠ 0 ∧ sdp3 M / sdp2 M = r}",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 210,
+      "kind": "junk_value_api",
+      "declaration": "IcosahedralGrothendieck.kgFixed3to2",
+      "api": "sSup",
+      "snippet": "sSup {r : ℝ | ∃ (M : Matrix (Fin m) (Fin n) ℝ), M ≠ 0 ∧ sdp3 M / sdp2 M = r}",
+      "details": [
+        "sSup",
+        "SupSet.sSup"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 139,
+      "kind": "nat_truncating_sub",
+      "declaration": "IcosahedralGrothendieck.pauliObs",
+      "snippet": "!![(u 2 : ℂ), (u 0 : ℂ) - Complex.I * (u 1 : ℂ);",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 181,
+      "kind": "division_operator",
+      "declaration": "IcosahedralGrothendieck.planarWitnessCurve",
+      "snippet": "6 * Real.sqrt ((5 - μ ^ 2) / (1 - μ ^ 2))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 180,
+      "kind": "junk_value_api",
+      "declaration": "IcosahedralGrothendieck.planarWitnessCurve",
+      "api": "Real.sqrt",
+      "snippet": "if μ ≤ Real.sqrt 2 - 1 then",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 195,
+      "kind": "junk_value_api",
+      "declaration": "IcosahedralGrothendieck.sdp1",
+      "api": "sSup",
+      "snippet": "sSup {x : ℝ | ∃ (a : Fin m → Bool) (b : Fin n → Bool), classicalBellVal M a b = x}",
+      "details": [
+        "sSup",
+        "SupSet.sSup"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 199,
+      "kind": "junk_value_api",
+      "declaration": "IcosahedralGrothendieck.sdp2",
+      "api": "sSup",
+      "snippet": "sSup {x : ℝ | ∃ (a : Fin m → Fin 2 → ℝ) (b : Fin n → Fin 2 → ℝ),",
+      "details": [
+        "sSup",
+        "SupSet.sSup"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 204,
+      "kind": "junk_value_api",
+      "declaration": "IcosahedralGrothendieck.sdp3",
+      "api": "sSup",
+      "snippet": "sSup {x : ℝ | ∃ (u : Fin m → Fin 3 → ℝ) (v : Fin n → Fin 3 → ℝ),",
+      "details": [
+        "sSup",
+        "SupSet.sSup"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 156,
+      "kind": "division_operator",
+      "declaration": "IcosahedralGrothendieck.singletProj",
+      "snippet": "0, (1 / 2 : ℂ), -(1 / 2 : ℂ), 0;",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 262,
+      "kind": "division_operator",
+      "declaration": "IcosahedralGrothendieck.theorem1_wernerState_posSemidef_iff",
+      "snippet": "(-1 / 3 : ℝ) ≤ V ∧ V ≤ 1",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 341,
+      "kind": "division_operator",
+      "declaration": "IcosahedralGrothendieck.theorem2_matrix_square_identity",
+      "snippet": "(μ / Real.sqrt 5) •",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 339,
+      "kind": "junk_value_api",
+      "declaration": "IcosahedralGrothendieck.theorem2_matrix_square_identity",
+      "api": "Real.sqrt",
+      "snippet": "((Real.sqrt 5 + μ) ^ 2) • (1 : Matrix (Fin 6) (Fin 6) ℝ) -",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 339,
+      "kind": "nat_truncating_sub",
+      "declaration": "IcosahedralGrothendieck.theorem2_matrix_square_identity",
+      "snippet": "((Real.sqrt 5 + μ) ^ 2) • (1 : Matrix (Fin 6) (Fin 6) ℝ) -",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 367,
+      "kind": "junk_value_api",
+      "declaration": "IcosahedralGrothendieck.theorem2_spatial_tsirelson_bound",
+      "api": "Real.sqrt",
+      "snippet": "quantum3BellVal (icosahedralBellMat μ) u v ≤ 6 * (Real.sqrt 5 + μ)",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 361,
+      "kind": "junk_value_api",
+      "declaration": "IcosahedralGrothendieck.theorem2_universal_tsirelson_attained",
+      "api": "Real.sqrt",
+      "snippet": "quantumDBellVal (icosahedralBellMat μ) u v = 6 * (Real.sqrt 5 + μ)",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 351,
+      "kind": "junk_value_api",
+      "declaration": "IcosahedralGrothendieck.theorem2_universal_tsirelson_upper",
+      "api": "Real.sqrt",
+      "snippet": "quantumDBellVal (icosahedralBellMat μ) u v ≤ 6 * (Real.sqrt 5 + μ)",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 384,
+      "kind": "division_operator",
+      "declaration": "IcosahedralGrothendieck.theorem3_classical_lhv_attained_and_crossover",
+      "snippet": "(μ ≤ 1 / 3 → max 12 (10 + 6 * μ) = 12) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 411,
+      "kind": "division_operator",
+      "declaration": "IcosahedralGrothendieck.theorem4_bifurcation_at_sqrt2_sub_one",
+      "snippet": "6 * Real.sqrt ((5 - (Real.sqrt 2 - 1) ^ 2) / (1 - (Real.sqrt 2 - 1) ^ 2)) =",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 411,
+      "kind": "junk_value_api",
+      "declaration": "IcosahedralGrothendieck.theorem4_bifurcation_at_sqrt2_sub_one",
+      "api": "Real.sqrt",
+      "snippet": "6 * Real.sqrt ((5 - (Real.sqrt 2 - 1) ^ 2) / (1 - (Real.sqrt 2 - 1) ^ 2)) =",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 426,
+      "kind": "division_operator",
+      "declaration": "IcosahedralGrothendieck.theorem4_degree6_ceiling",
+      "snippet": "(1098251 / 1000000 : ℝ) < r_ico ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 446,
+      "kind": "division_operator",
+      "declaration": "IcosahedralGrothendieck.theorem4_planar_witness_suboptimal_at_3_10",
+      "snippet": "planarWitnessCurve (3 / 10) < quantum2BellVal (icosahedralBellMat (3 / 10)) a b",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 479,
+      "kind": "division_operator",
+      "declaration": "IcosahedralGrothendieck.theorem5_icosahedral52_planar_bound",
+      "snippet": "quantum2BellVal icosahedral52Mat a b ≤ (226029 / 3125 : ℝ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 488,
+      "kind": "division_operator",
+      "declaration": "IcosahedralGrothendieck.theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq",
+      "snippet": "HasPlanarBound icosahedral52Mat (226029 / 3125 : ℝ) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 493,
+      "kind": "junk_value_api",
+      "declaration": "IcosahedralGrothendieck.theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq",
+      "api": "Real.sqrt",
+      "snippet": "Real.sqrt 3 * (Real.sqrt 5 - 1) / 2 < (109336 / 100000 : ℝ)",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 493,
+      "kind": "nat_truncating_sub",
+      "declaration": "IcosahedralGrothendieck.theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq",
+      "snippet": "Real.sqrt 3 * (Real.sqrt 5 - 1) / 2 < (109336 / 100000 : ℝ)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 500,
+      "kind": "division_operator",
+      "declaration": "IcosahedralGrothendieck.theorem5_kg3to2_supremum_lower",
+      "snippet": "(109336 / 100000 : ℝ) < kgFixed3to2 6 6 ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 503,
+      "kind": "junk_value_api",
+      "declaration": "IcosahedralGrothendieck.theorem5_kg3to2_supremum_lower",
+      "api": "Real.sqrt",
+      "snippet": "Real.sqrt 3 * (Real.sqrt 5 - 1) / 2 < kgFixed3to2 6 6",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 471,
+      "kind": "division_operator",
+      "declaration": "IcosahedralGrothendieck.theorem5_uWit_quantum3_exact",
+      "snippet": "(113047216673478716847534 / 1429492989054183294457 : ℝ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 512,
+      "kind": "junk_value_api",
+      "declaration": "IcosahedralGrothendieck.theorem6_chsh_planar_ratio_sqrt2",
+      "api": "Real.sqrt",
+      "snippet": "quantum2BellVal chshMat a b = 2 * Real.sqrt 2",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 518,
+      "kind": "division_operator",
+      "declaration": "IcosahedralGrothendieck.theorem6_strict_submultiplicativity_gap",
+      "snippet": "theorem theorem6_strict_submultiplicativity_gap (K3 : ℝ) (hK3 : K3 ≤ 1455 / 1000) :",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 544,
+      "kind": "division_operator",
+      "declaration": "IcosahedralGrothendieck.theorem7_unsharp_three_tier_hierarchy",
+      "snippet": "(AreCoplanarInR3 u vNeg → W ≤ (226029 / 3125 : ℝ)) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 543,
+      "kind": "junk_value_api",
+      "declaration": "IcosahedralGrothendieck.theorem7_unsharp_three_tier_hierarchy",
+      "api": "Real.sqrt",
+      "snippet": "W ≤ 30 * Real.sqrt 5 + 12 ∧",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 131,
+      "kind": "division_operator",
+      "declaration": "IcosahedralGrothendieck.uWit",
+      "snippet": "![25632 / 28657, 0, 12815 / 28657],",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 162,
+      "kind": "division_operator",
+      "declaration": "IcosahedralGrothendieck.wernerState",
+      "snippet": "(V : ℂ) • singletProj + (((1 - V) / 4 : ℝ) : ℂ) • (1 : Matrix (Fin 4) (Fin 4) ℂ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 162,
+      "kind": "nat_truncating_sub",
+      "declaration": "IcosahedralGrothendieck.wernerState",
+      "snippet": "(V : ℂ) • singletProj + (((1 - V) / 4 : ℝ) : ℂ) • (1 : Matrix (Fin 4) (Fin 4) ℂ)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 38,
+    "exact_lean_claims": 38,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 38,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "IcosahedralGrothendieck",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "IcosahedralGrothendieck/Sanity.lean",
+  "source_files": 16,
+  "sources_sha256": "898ff27404b8759ad955289a26f156d1e94b3efe1ae7b67e6145ff2d138361a7",
+  "per_file_sha256": {
+    "IcosahedralGrothendieck.lean": "041d6f2b3aebb1ef4ba373fb06d012a055eb6345af63f6f2bbe28affa1d728f0",
+    "IcosahedralGrothendieck/CertEM.lean": "f9ceac72ea841ff7170eb2926e3b8c6948537f2bb805011d701c8f33d89c2d3d",
+    "IcosahedralGrothendieck/CertEP.lean": "da46a53f6668a92a625a6b7f602be51e6f0fa9bbc1528ab866d83c6d50a69dde",
+    "IcosahedralGrothendieck/CertOM.lean": "855b53f488cf69bc8065ddcf6c5f4b97482089eb0c8b57c5c70a3bf7431bab48",
+    "IcosahedralGrothendieck/CertOP.lean": "b112b3484ca43a264c458b2e1efeeac8231822362817ec44070544df726f09f7",
+    "IcosahedralGrothendieck/CertPoly.lean": "3ebf7514b0ec59ee3342b77e0c479d159eecc0fee7f73b877d074d0df159aa37",
+    "IcosahedralGrothendieck/Defs.lean": "4c49736b404044273697ee17b591bed0b0aad7ecf28baafd0b99d8f355723209",
+    "IcosahedralGrothendieck/GrothendieckBridge.lean": "84b77a28f29b62b7ef55f1c03217d72985b55dc630565e9767c5b077d2d9d80b",
+    "IcosahedralGrothendieck/IcosahedralSpectral.lean": "7df61e9d516f1965b53751238d9dd4330e2e90481944bd8ac05c66d2d5c38b23",
+    "IcosahedralGrothendieck/PlanarBifurcation.lean": "5b61a9ac101ccd698ab6b385d6d14640de3b53ac2b37dbc8692cecef719ce305",
+    "IcosahedralGrothendieck/PlanarSuboptimality.lean": "dfc01ad357a69caf28346111eb5eb73e8b4d9bffdc8f78312e317a9654f56307",
+    "IcosahedralGrothendieck/RationalSOSCertCore.lean": "76a668d556f63c636f0aa57612f1db8384126c871b7e6cf3e172824ee9605b56",
+    "IcosahedralGrothendieck/RationalSOSCertificate.lean": "64e1631da718f6e180d9822155118e828c14199374fc8be93d5ea3a1e0a9d615",
+    "IcosahedralGrothendieck/Sanity.lean": "fddc2ee7c10fa72a679984fc25085f27cb8ab80f3bec3a55841de95d7e5e95fb",
+    "IcosahedralGrothendieck/Verify.lean": "80cd7cbdedf6b2f8bf40dbf2a587465b34048d3b4d62fecef6664830a470c1a1",
+    "IcosahedralGrothendieck/WernerBridge.lean": "01666e733dac0893d81ff5b3a06bc89095719b7b64bfc5872da8cd7f8f6ff8e0"
+  },
+  "inputs_sha256": {
+    "IcosahedralGrothendieck/Verify.lean": "80cd7cbdedf6b2f8bf40dbf2a587465b34048d3b4d62fecef6664830a470c1a1",
+    "IcosahedralGrothendieck.lean": "041d6f2b3aebb1ef4ba373fb06d012a055eb6345af63f6f2bbe28affa1d728f0",
+    "IcosahedralGrothendieck/CertEM.lean": "f9ceac72ea841ff7170eb2926e3b8c6948537f2bb805011d701c8f33d89c2d3d",
+    "IcosahedralGrothendieck/CertEP.lean": "da46a53f6668a92a625a6b7f602be51e6f0fa9bbc1528ab866d83c6d50a69dde",
+    "IcosahedralGrothendieck/CertOM.lean": "855b53f488cf69bc8065ddcf6c5f4b97482089eb0c8b57c5c70a3bf7431bab48",
+    "IcosahedralGrothendieck/CertOP.lean": "b112b3484ca43a264c458b2e1efeeac8231822362817ec44070544df726f09f7",
+    "IcosahedralGrothendieck/CertPoly.lean": "3ebf7514b0ec59ee3342b77e0c479d159eecc0fee7f73b877d074d0df159aa37",
+    "IcosahedralGrothendieck/Defs.lean": "4c49736b404044273697ee17b591bed0b0aad7ecf28baafd0b99d8f355723209",
+    "IcosahedralGrothendieck/GrothendieckBridge.lean": "84b77a28f29b62b7ef55f1c03217d72985b55dc630565e9767c5b077d2d9d80b",
+    "IcosahedralGrothendieck/IcosahedralSpectral.lean": "7df61e9d516f1965b53751238d9dd4330e2e90481944bd8ac05c66d2d5c38b23",
+    "IcosahedralGrothendieck/PlanarBifurcation.lean": "5b61a9ac101ccd698ab6b385d6d14640de3b53ac2b37dbc8692cecef719ce305",
+    "IcosahedralGrothendieck/PlanarSuboptimality.lean": "dfc01ad357a69caf28346111eb5eb73e8b4d9bffdc8f78312e317a9654f56307",
+    "IcosahedralGrothendieck/RationalSOSCertCore.lean": "76a668d556f63c636f0aa57612f1db8384126c871b7e6cf3e172824ee9605b56",
+    "IcosahedralGrothendieck/RationalSOSCertificate.lean": "64e1631da718f6e180d9822155118e828c14199374fc8be93d5ea3a1e0a9d615",
+    "IcosahedralGrothendieck/WernerBridge.lean": "01666e733dac0893d81ff5b3a06bc89095719b7b64bfc5872da8cd7f8f6ff8e0",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "da9f5ab1458f80db5d3430bae5bcc32df62ea02f295fc14a5f5ec22da5b524d2"
+  },
+  "per_file_code_signatures": {
+    "IcosahedralGrothendieck.lean": {
+      "code_sha256": "ac6be35af4ab5b81e6e567bf66bf9c1384e4bf4f19682e918df5c7f0bd137864",
+      "code_lines": 14,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "IcosahedralGrothendieck/CertEM.lean": {
+      "code_sha256": "39e9faaddd1ca5f2b59dfde5f484bbaa9ce3b7a8a5d8ee54e657a48d456da720",
+      "code_lines": 3190,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          185,
+          false,
+          "decl_doc"
+        ],
+        [
+          2227,
+          false,
+          "decl_doc"
+        ],
+        [
+          3180,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "IcosahedralGrothendieck/CertEP.lean": {
+      "code_sha256": "9ebb9fbc329c4920e9e6b0746323a517371c020fefd51ea4a87448d79db4fcf7",
+      "code_lines": 4275,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          168,
+          false,
+          "decl_doc"
+        ],
+        [
+          248,
+          false,
+          "decl_doc"
+        ],
+        [
+          3073,
+          false,
+          "decl_doc"
+        ],
+        [
+          4265,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "IcosahedralGrothendieck/CertOM.lean": {
+      "code_sha256": "68ef6a047a14572ca2a9dd413f72df97911f2b8e75fb42cc30c2535446f8c561",
+      "code_lines": 3329,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ],
+        [
+          197,
+          false,
+          "decl_doc"
+        ],
+        [
+          2381,
+          false,
+          "decl_doc"
+        ],
+        [
+          3319,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "IcosahedralGrothendieck/CertOP.lean": {
+      "code_sha256": "58cb14d3ffba80401668fee0150f04b3fb75f18292d3252fef33c319d77d5b33",
+      "code_lines": 3844,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          158,
+          false,
+          "decl_doc"
+        ],
+        [
+          233,
+          false,
+          "decl_doc"
+        ],
+        [
+          2799,
+          false,
+          "decl_doc"
+        ],
+        [
+          3834,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "IcosahedralGrothendieck/CertPoly.lean": {
+      "code_sha256": "1ca747a51b4a8c2d3270bc6e80b047fc98c9dc7acfb6df317628db657396dd4b",
+      "code_lines": 85,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "IcosahedralGrothendieck/Defs.lean": {
+      "code_sha256": "5ae5dc4873e4b4537f7022a81fb193952880c219eab7a5501ce09150a778db0b",
+      "code_lines": 125,
+      "doc_slots": [
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          106,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          120,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "IcosahedralGrothendieck/GrothendieckBridge.lean": {
+      "code_sha256": "f0d8a92dd93c946f0db57234397547862ba63b3ead31d28b6bb147849e52753a",
+      "code_lines": 334,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          274,
+          false,
+          "decl_doc"
+        ],
+        [
+          310,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "IcosahedralGrothendieck/IcosahedralSpectral.lean": {
+      "code_sha256": "5d891708f15688ca20da3c9049c02bcbee236a0e1d6688a826fff210ff6b6184",
+      "code_lines": 413,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          199,
+          false,
+          "decl_doc"
+        ],
+        [
+          258,
+          false,
+          "decl_doc"
+        ],
+        [
+          262,
+          false,
+          "mod_doc"
+        ],
+        [
+          330,
+          false,
+          "decl_doc"
+        ],
+        [
+          365,
+          false,
+          "decl_doc"
+        ],
+        [
+          387,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "IcosahedralGrothendieck/PlanarBifurcation.lean": {
+      "code_sha256": "28a00ba4d791f092d0010a6336d7cceb042eb0c684d4bc6256f23b710fe369d4",
+      "code_lines": 505,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "decl_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ],
+        [
+          256,
+          false,
+          "decl_doc"
+        ],
+        [
+          278,
+          false,
+          "mod_doc"
+        ],
+        [
+          339,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "IcosahedralGrothendieck/PlanarSuboptimality.lean": {
+      "code_sha256": "b7945fdcaf3f77f5a2b22ef4ffaa408208b3e48a5e3949338b3062bf58b3f136",
+      "code_lines": 68,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "IcosahedralGrothendieck/RationalSOSCertCore.lean": {
+      "code_sha256": "9e4a140596b36cc36800d63c4e6672d707db291718705146396caeefd9ed95a1",
+      "code_lines": 215,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "mod_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          138,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          149,
+          false,
+          "decl_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ],
+        [
+          163,
+          false,
+          "decl_doc"
+        ],
+        [
+          165,
+          false,
+          "mod_doc"
+        ],
+        [
+          165,
+          false,
+          "decl_doc"
+        ],
+        [
+          168,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ],
+        [
+          175,
+          false,
+          "decl_doc"
+        ],
+        [
+          180,
+          false,
+          "decl_doc"
+        ],
+        [
+          183,
+          false,
+          "decl_doc"
+        ],
+        [
+          186,
+          false,
+          "decl_doc"
+        ],
+        [
+          193,
+          false,
+          "decl_doc"
+        ],
+        [
+          197,
+          false,
+          "decl_doc"
+        ],
+        [
+          210,
+          false,
+          "decl_doc"
+        ],
+        [
+          212,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "IcosahedralGrothendieck/RationalSOSCertificate.lean": {
+      "code_sha256": "27cdd47a5627491fcb559858a3d9826ed82008268e76feab53c073ab57844bcf",
+      "code_lines": 861,
+      "doc_slots": [
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          17,
+          false,
+          "mod_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "mod_doc"
+        ],
+        [
+          288,
+          false,
+          "mod_doc"
+        ],
+        [
+          604,
+          false,
+          "mod_doc"
+        ],
+        [
+          604,
+          false,
+          "decl_doc"
+        ],
+        [
+          606,
+          false,
+          "decl_doc"
+        ],
+        [
+          615,
+          false,
+          "decl_doc"
+        ],
+        [
+          689,
+          false,
+          "decl_doc"
+        ],
+        [
+          713,
+          false,
+          "mod_doc"
+        ],
+        [
+          713,
+          false,
+          "decl_doc"
+        ],
+        [
+          743,
+          false,
+          "decl_doc"
+        ],
+        [
+          765,
+          false,
+          "mod_doc"
+        ],
+        [
+          765,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "IcosahedralGrothendieck/Sanity.lean": {
+      "code_sha256": "4719d052d2019daf7460a3e8c7d605f53d002e2e57d1a3ce84c0f455a6432fc0",
+      "code_lines": 391,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          268,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "IcosahedralGrothendieck/Verify.lean": {
+      "code_sha256": "0c5d167a998262c14ef7557f8b09ad8cdcba7d05749cd376aebb9a5b9fed1c1c",
+      "code_lines": 155,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "IcosahedralGrothendieck/WernerBridge.lean": {
+      "code_sha256": "6617859f392dc1680fe07108e8ca12ae949f0f451f190006c6f2b9acb04dc4ea",
+      "code_lines": 223,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          178,
+          false,
+          "decl_doc"
+        ],
+        [
+          197,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "da9f5ab1458f80db5d3430bae5bcc32df62ea02f295fc14a5f5ec22da5b524d2",
+    "lakefile.toml": "2ecd845bcdab4db8d08b2d27727f6c41457d35b7a13c7b1bcdfbff161160081a"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "IcosahedralGrothendieck.Sanity.theorem1_pauliObs_real_iff_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.rotBy_self_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.rotBy_pos",
+      "IcosahedralGrothendieck.Sanity.unsharpPauliObs_neg",
+      "IcosahedralGrothendieck.Sanity.quantum3BellVal_pos",
+      "IcosahedralGrothendieck.Sanity.kron2_neg",
+      "IcosahedralGrothendieck.Sanity.hasPlanarBound_neg",
+      "IcosahedralGrothendieck.Sanity.kgFixed3to2_neg",
+      "IcosahedralGrothendieck.Sanity.dotD_neg",
+      "IcosahedralGrothendieck.Sanity.uWit_neg",
+      "IcosahedralGrothendieck.Sanity.wernerState_pos",
+      "IcosahedralGrothendieck.Sanity.theorem4_bifurcation_at_sqrt2_sub_one_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.rotBy_dot2_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.uWit_pos",
+      "IcosahedralGrothendieck.Sanity.kg3to2_pos",
+      "IcosahedralGrothendieck.Sanity.kg2_neg",
+      "IcosahedralGrothendieck.Sanity.signVal_neg",
+      "IcosahedralGrothendieck.Sanity.sdp3_pos",
+      "IcosahedralGrothendieck.Sanity.rotBy_unitVec2_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.seidelS_pos",
+      "IcosahedralGrothendieck.Sanity.rotBy_neg",
+      "IcosahedralGrothendieck.Sanity.icoCubicT_neg",
+      "IcosahedralGrothendieck.Sanity.icoDegree6Poly_pos",
+      "IcosahedralGrothendieck.Sanity.hasPlanarBound_pos",
+      "IcosahedralGrothendieck.Sanity.theorem2_spatial_tsirelson_bound_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.classicalBellVal_pos",
+      "IcosahedralGrothendieck.Sanity.wernerState_neg",
+      "IcosahedralGrothendieck.Sanity.unsharp_werner_pauli_born_trace_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.pauliObs_conjTranspose_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.quantumDBellVal_neg",
+      "IcosahedralGrothendieck.Sanity.sdp2_neg",
+      "IcosahedralGrothendieck.Sanity.unsharpWernerBellCorr_eq_quantum3_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.pauliObs_pos",
+      "IcosahedralGrothendieck.Sanity.unitVec2_pos",
+      "IcosahedralGrothendieck.Sanity.hasClassicalBound_neg",
+      "IcosahedralGrothendieck.Sanity.singletProj_pos",
+      "IcosahedralGrothendieck.Sanity.hasClassicalBound_pos",
+      "IcosahedralGrothendieck.Sanity.unitVecD_pos",
+      "IcosahedralGrothendieck.Sanity.dot3_neg",
+      "IcosahedralGrothendieck.Sanity.pauliObs_neg",
+      "IcosahedralGrothendieck.Sanity.unsharpPauliObs_pos",
+      "IcosahedralGrothendieck.Sanity.coplanar_quantum3_le_planarBound_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.classicalBellVal_neg",
+      "IcosahedralGrothendieck.Sanity.theorem1_wernerState_posSemidef_iff_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.theorem5_icosahedral52_planar_bound_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.seidelS_neg",
+      "IcosahedralGrothendieck.Sanity.theorem2_matrix_square_identity_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.areCoplanarInR3_pos",
+      "IcosahedralGrothendieck.Sanity.wernerState_conjTranspose_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.sdp1_pos",
+      "IcosahedralGrothendieck.Sanity.sdp1_neg",
+      "IcosahedralGrothendieck.Sanity.kg2_pos",
+      "IcosahedralGrothendieck.Sanity.uWit_unitVec3_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.kron2_pos",
+      "IcosahedralGrothendieck.Sanity.theorem3_classical_lhv_attained_and_crossover_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.quantumDBellVal_pos",
+      "IcosahedralGrothendieck.Sanity.pauliObs_trace_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.theorem6_strict_submultiplicativity_gap_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.dot3_pos",
+      "IcosahedralGrothendieck.Sanity.dot2_pos",
+      "IcosahedralGrothendieck.Sanity.icosahedral52Mat_neg",
+      "IcosahedralGrothendieck.Sanity.icosahedralBellMat_neg",
+      "IcosahedralGrothendieck.Sanity.kg3to2_neg",
+      "IcosahedralGrothendieck.Sanity.signVal_pos",
+      "IcosahedralGrothendieck.Sanity.wernerBellCorr_neg",
+      "IcosahedralGrothendieck.Sanity.icoDegree6Poly_neg",
+      "IcosahedralGrothendieck.Sanity.sdp3_neg",
+      "IcosahedralGrothendieck.Sanity.areCoplanarInR3_neg",
+      "IcosahedralGrothendieck.Sanity.theorem2_universal_tsirelson_upper_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.theorem1_complex_over_real_witness_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.theorem2_universal_tsirelson_attained_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.icosahedralBellMat_pos",
+      "IcosahedralGrothendieck.Sanity.icosahedral52Mat_pos",
+      "IcosahedralGrothendieck.Sanity.theorem1_werner_pauli_born_trace_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.wernerBellCorr_eq_quantum3_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.planarWitnessCurve_neg",
+      "IcosahedralGrothendieck.Sanity.unitVec3_neg",
+      "IcosahedralGrothendieck.Sanity.chshMat_neg",
+      "IcosahedralGrothendieck.Sanity.theorem7_unsharp_three_tier_hierarchy_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.singletProj_neg",
+      "IcosahedralGrothendieck.Sanity.unsharpWernerBellCorr_pos",
+      "IcosahedralGrothendieck.Sanity.theorem4_planar_witness_attained_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.theorem3_classical_lhv_bound_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.quantum2BellVal_neg",
+      "IcosahedralGrothendieck.Sanity.unitVec3_pos",
+      "IcosahedralGrothendieck.Sanity.icoCubicT_pos",
+      "IcosahedralGrothendieck.Sanity.real_pauli_areCoplanar_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.wernerBellCorr_pos",
+      "IcosahedralGrothendieck.Sanity.dotD_pos",
+      "IcosahedralGrothendieck.Sanity.unsharpWernerBellCorr_neg",
+      "IcosahedralGrothendieck.Sanity.quantum2BellVal_pos",
+      "IcosahedralGrothendieck.Sanity.unitVecD_neg",
+      "IcosahedralGrothendieck.Sanity.pauliObs_sq_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.wernerState_trace_nonvacuous",
+      "IcosahedralGrothendieck.Sanity.unitVec2_neg",
+      "IcosahedralGrothendieck.Sanity.sdp2_pos",
+      "IcosahedralGrothendieck.Sanity.dot2_neg",
+      "IcosahedralGrothendieck.Sanity.planarWitnessCurve_pos",
+      "IcosahedralGrothendieck.Sanity.kgFixed3to2_pos",
+      "IcosahedralGrothendieck.Sanity.quantum3BellVal_neg",
+      "IcosahedralGrothendieck.Sanity.chshMat_pos"
+    ],
+    "nonvacuous_witnesses": 29,
+    "positive_tests": 35,
+    "negative_tests": 35,
+    "errors": []
+  },
+  "declarations_verified": 151,
+  "axioms_stdout_sha256": "d518f35185d871b1d60173680a7ca4f63e44e855bf02dc22976dce583eb63760",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "IcosahedralGrothendieck.CertCore.basisEM": "List IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.qEM": "List (List Int)",
+      "IcosahedralGrothendieck.CertCore.rEM": "List (List Int)",
+      "IcosahedralGrothendieck.CertCore.valEM": "IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.basisEP": "List IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.qEP": "List (List Int)",
+      "IcosahedralGrothendieck.CertCore.rEP": "List (List Int)",
+      "IcosahedralGrothendieck.CertCore.valEP": "IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.basisOM": "List IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.qOM": "List (List Int)",
+      "IcosahedralGrothendieck.CertCore.rOM": "List (List Int)",
+      "IcosahedralGrothendieck.CertCore.valOM": "IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.basisOP": "List IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.qOP": "List (List Int)",
+      "IcosahedralGrothendieck.CertCore.rOP": "List (List Int)",
+      "IcosahedralGrothendieck.CertCore.valOP": "IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.negTargetPoly": "IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.strictInt": "Int → Int",
+      "IcosahedralGrothendieck.CertCore.absInt": "Int → Int",
+      "IcosahedralGrothendieck.CertCore.nonnegInt": "Int → Bool",
+      "IcosahedralGrothendieck.CertCore.Monom": "Type",
+      "IcosahedralGrothendieck.CertCore.Poly": "Type",
+      "IcosahedralGrothendieck.CertCore.appendPoly": "IcosahedralGrothendieck.CertCore.Poly → IcosahedralGrothendieck.CertCore.Poly → IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.cmpListNat": "List Nat → List Nat → Ordering",
+      "IcosahedralGrothendieck.CertCore.cmpMonom": "IcosahedralGrothendieck.CertCore.Monom → IcosahedralGrothendieck.CertCore.Monom → Ordering",
+      "IcosahedralGrothendieck.CertCore.insertX": "Nat → List Nat → List Nat",
+      "IcosahedralGrothendieck.CertCore.insertXs": "List Nat → List Nat → List Nat",
+      "IcosahedralGrothendieck.CertCore.toggleY": "Nat → List Nat → Prod Bool (List Nat)",
+      "IcosahedralGrothendieck.CertCore.applyXsTerms": "List Nat → IcosahedralGrothendieck.CertCore.Poly → List IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.splitAtList": "{α : Type} → Nat → List α → Prod (List α) (List α)",
+      "IcosahedralGrothendieck.CertCore.nthSlice": "{α : Type} → Nat → Nat → List α → List α",
+      "IcosahedralGrothendieck.CertCore.afterSlices": "{α : Type} → Nat → Nat → List α → List α",
+      "IcosahedralGrothendieck.CertCore.scaleRow": "Int → List Int → List Int",
+      "IcosahedralGrothendieck.CertCore.scaleMat": "Int → List (List Int) → List (List Int)",
+      "IcosahedralGrothendieck.CertCore.sumAbs": "List Int → Int",
+      "IcosahedralGrothendieck.CertCore.splitFirstCol": "List (List Int) → Option (Prod (List Int) (List (List Int)))",
+      "IcosahedralGrothendieck.CertCore.addAbsList": "List Int → List Int → List Int",
+      "IcosahedralGrothendieck.CertCore.psd_EM": "Eq   (IcosahedralGrothendieck.CertCore.checkBlockPSD (Int.ofNat 40000) IcosahedralGrothendieck.CertCore.qEM     IcosahedralGrothendieck.CertCore.rEM)   Bool.true",
+      "IcosahedralGrothendieck.CertCore.polyEM_eq": "Eq   (IcosahedralGrothendieck.CertCore.expandQuadPoly IcosahedralGrothendieck.CertCore.basisEM     IcosahedralGrothendieck.CertCore.qEM)   IcosahedralGrothendieck.CertCore.valEM",
+      "IcosahedralGrothendieck.CertCore.psd_EP": "Eq   (IcosahedralGrothendieck.CertCore.checkBlockPSD (Int.ofNat 40000) IcosahedralGrothendieck.CertCore.qEP     IcosahedralGrothendieck.CertCore.rEP)   Bool.true",
+      "IcosahedralGrothendieck.CertCore.polyEP_eq": "Eq   (IcosahedralGrothendieck.CertCore.expandQuadPoly IcosahedralGrothendieck.CertCore.basisEP     IcosahedralGrothendieck.CertCore.qEP)   IcosahedralGrothendieck.CertCore.valEP",
+      "IcosahedralGrothendieck.CertCore.psd_OM": "Eq   (IcosahedralGrothendieck.CertCore.checkBlockPSD (Int.ofNat 40000) IcosahedralGrothendieck.CertCore.qOM     IcosahedralGrothendieck.CertCore.rOM)   Bool.true",
+      "IcosahedralGrothendieck.CertCore.polyOM_eq": "Eq   (IcosahedralGrothendieck.CertCore.expandQuadPoly IcosahedralGrothendieck.CertCore.basisOM     IcosahedralGrothendieck.CertCore.qOM)   IcosahedralGrothendieck.CertCore.valOM",
+      "IcosahedralGrothendieck.CertCore.psd_OP": "Eq   (IcosahedralGrothendieck.CertCore.checkBlockPSD (Int.ofNat 40000) IcosahedralGrothendieck.CertCore.qOP     IcosahedralGrothendieck.CertCore.rOP)   Bool.true",
+      "IcosahedralGrothendieck.CertCore.polyOP_eq": "Eq   (IcosahedralGrothendieck.CertCore.expandQuadPoly IcosahedralGrothendieck.CertCore.basisOP     IcosahedralGrothendieck.CertCore.qOP)   IcosahedralGrothendieck.CertCore.valOP",
+      "IcosahedralGrothendieck.CertCore.sos_poly_identity": "Eq   (IcosahedralGrothendieck.CertCore.sumPolyList     (List.cons IcosahedralGrothendieck.CertCore.valEP       (List.cons IcosahedralGrothendieck.CertCore.valEM         (List.cons IcosahedralGrothendieck.CertCore.valOP           (List.cons IcosahedralGrothendieck.CertCore.valOM             (List.cons (IcosahedralGrothendieck.CertCore.normPoly IcosahedralGrothendieck.CertCore.negTargetPoly)               List.nil))))))   List.nil",
+      "IcosahedralGrothendieck.unitVecD": "{d : Nat} → (Fin d → Real) → Prop",
+      "IcosahedralGrothendieck.dotD": "{d : Nat} → (Fin d → Real) → (Fin d → Real) → Real",
+      "IcosahedralGrothendieck.unitVec3": "(Fin 3 → Real) → Prop",
+      "IcosahedralGrothendieck.dot3": "(Fin 3 → Real) → (Fin 3 → Real) → Real",
+      "IcosahedralGrothendieck.unitVec2": "(Fin 2 → Real) → Prop",
+      "IcosahedralGrothendieck.dot2": "(Fin 2 → Real) → (Fin 2 → Real) → Real",
+      "IcosahedralGrothendieck.signVal": "Bool → Real",
+      "IcosahedralGrothendieck.classicalBellVal": "{m n : Nat} → Matrix (Fin m) (Fin n) Real → (Fin m → Bool) → (Fin n → Bool) → Real",
+      "IcosahedralGrothendieck.quantum2BellVal": "{m n : Nat} → Matrix (Fin m) (Fin n) Real → (Fin m → Fin 2 → Real) → (Fin n → Fin 2 → Real) → Real",
+      "IcosahedralGrothendieck.quantum3BellVal": "{m n : Nat} → Matrix (Fin m) (Fin n) Real → (Fin m → Fin 3 → Real) → (Fin n → Fin 3 → Real) → Real",
+      "IcosahedralGrothendieck.quantumDBellVal": "{d m n : Nat} → Matrix (Fin m) (Fin n) Real → (Fin m → Fin d → Real) → (Fin n → Fin d → Real) → Real",
+      "IcosahedralGrothendieck.HasClassicalBound": "{m n : Nat} → Matrix (Fin m) (Fin n) Real → Real → Prop",
+      "IcosahedralGrothendieck.HasPlanarBound": "{m n : Nat} → Matrix (Fin m) (Fin n) Real → Real → Prop",
+      "IcosahedralGrothendieck.AreCoplanarInR3": "{m n : Nat} → (Fin m → Fin 3 → Real) → (Fin n → Fin 3 → Real) → Prop",
+      "IcosahedralGrothendieck.rotBy": "(Fin 2 → Real) → (Fin 2 → Real) → Fin 2 → Real",
+      "IcosahedralGrothendieck.seidelS": "Matrix (Fin 6) (Fin 6) Real",
+      "IcosahedralGrothendieck.icosahedralBellMat": "Real → Matrix (Fin 6) (Fin 6) Real",
+      "IcosahedralGrothendieck.icosahedral52Mat": "Matrix (Fin 6) (Fin 6) Real",
+      "IcosahedralGrothendieck.chshMat": "Matrix (Fin 2) (Fin 2) Real",
+      "IcosahedralGrothendieck.uWit": "Fin 6 → Fin 3 → Real",
+      "IcosahedralGrothendieck.pauliObs": "(Fin 3 → Real) → Matrix (Fin 2) (Fin 2) Complex",
+      "IcosahedralGrothendieck.unsharpPauliObs": "Real → (Fin 3 → Real) → Matrix (Fin 2) (Fin 2) Complex",
+      "IcosahedralGrothendieck.kron2": "Matrix (Fin 2) (Fin 2) Complex → Matrix (Fin 2) (Fin 2) Complex → Matrix (Fin 4) (Fin 4) Complex",
+      "IcosahedralGrothendieck.singletProj": "Matrix (Fin 4) (Fin 4) Complex",
+      "IcosahedralGrothendieck.wernerState": "Real → Matrix (Fin 4) (Fin 4) Complex",
+      "IcosahedralGrothendieck.wernerBellCorr": "{m n : Nat} → Matrix (Fin m) (Fin n) Real → Real → (Fin m → Fin 3 → Real) → (Fin n → Fin 3 → Real) → Real",
+      "IcosahedralGrothendieck.unsharpWernerBellCorr": "{m n : Nat} → Matrix (Fin m) (Fin n) Real → Real → Real → Real → (Fin m → Fin 3 → Real) → (Fin n → Fin 3 → Real) → Real",
+      "IcosahedralGrothendieck.planarWitnessCurve": "Real → Real",
+      "IcosahedralGrothendieck.icoCubicT": "Real → Real",
+      "IcosahedralGrothendieck.icoDegree6Poly": "Real → Real",
+      "IcosahedralGrothendieck.sdp1": "{m n : Nat} → Matrix (Fin m) (Fin n) Real → Real",
+      "IcosahedralGrothendieck.sdp2": "{m n : Nat} → Matrix (Fin m) (Fin n) Real → Real",
+      "IcosahedralGrothendieck.sdp3": "{m n : Nat} → Matrix (Fin m) (Fin n) Real → Real",
+      "IcosahedralGrothendieck.kgFixed3to2": "Nat → Nat → Real",
+      "IcosahedralGrothendieck.kg3to2": "Real",
+      "IcosahedralGrothendieck.kg2": "Real",
+      "IcosahedralGrothendieck.seidelS_transpose": "Eq IcosahedralGrothendieck.seidelS.transpose IcosahedralGrothendieck.seidelS",
+      "IcosahedralGrothendieck.seidelS_sq": "Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul IcosahedralGrothendieck.seidelS IcosahedralGrothendieck.seidelS)   (instHSMul.hSMul 5 1)",
+      "IcosahedralGrothendieck.theorem2_matrix_square_identity": "∀ (μ : Real),   Eq     (instHSub.hSub (instHSMul.hSMul (instHPow.hPow (instHAdd.hAdd (Real.sqrt 5) μ) 2) 1)       (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (IcosahedralGrothendieck.icosahedralBellMat μ)         (IcosahedralGrothendieck.icosahedralBellMat μ)))     (instHSMul.hSMul (instHDiv.hDiv μ (Real.sqrt 5))       (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul         (instHSub.hSub (instHSMul.hSMul (Real.sqrt 5) 1) IcosahedralGrothendieck.seidelS)         (instHSub.hSub (instHSMul.hSMul (Real.sqrt 5) 1) IcosahedralGrothendieck.seidelS)))",
+      "IcosahedralGrothendieck.theorem2_universal_tsirelson_upper": "∀ (d : Nat) (μ : Real),   Real.instLE.le 0 μ →     ∀ (u v : Fin 6 → Fin d → Real),       (∀ (i : Fin 6), IcosahedralGrothendieck.unitVecD (u i)) →         (∀ (j : Fin 6), IcosahedralGrothendieck.unitVecD (v j)) →           Real.instLE.le (IcosahedralGrothendieck.quantumDBellVal (IcosahedralGrothendieck.icosahedralBellMat μ) u v)             (instHMul.hMul 6 (instHAdd.hAdd (Real.sqrt 5) μ))",
+      "IcosahedralGrothendieck.theorem2_universal_tsirelson_attained": "∀ (d : Nat),   instLENat.le 3 d →     ∀ (μ : Real),       Exists fun u =>         Exists fun v =>           And (∀ (i : Fin 6), IcosahedralGrothendieck.unitVecD (u i))             (And (∀ (j : Fin 6), IcosahedralGrothendieck.unitVecD (v j))               (Eq (IcosahedralGrothendieck.quantumDBellVal (IcosahedralGrothendieck.icosahedralBellMat μ) u v)                 (instHMul.hMul 6 (instHAdd.hAdd (Real.sqrt 5) μ))))",
+      "IcosahedralGrothendieck.theorem2_spatial_tsirelson_bound": "∀ (μ : Real),   Real.instLE.le 0 μ →     ∀ (u v : Fin 6 → Fin 3 → Real),       (∀ (i : Fin 6), IcosahedralGrothendieck.unitVec3 (u i)) →         (∀ (j : Fin 6), IcosahedralGrothendieck.unitVec3 (v j)) →           Real.instLE.le (IcosahedralGrothendieck.quantum3BellVal (IcosahedralGrothendieck.icosahedralBellMat μ) u v)             (instHMul.hMul 6 (instHAdd.hAdd (Real.sqrt 5) μ))",
+      "IcosahedralGrothendieck.theorem3_classical_lhv_bound": "∀ (μ : Real),   Real.instLE.le 0 μ →     ∀ (a b : Fin 6 → Bool),       Real.instLE.le (abs (IcosahedralGrothendieck.classicalBellVal (IcosahedralGrothendieck.icosahedralBellMat μ) a b))         (Real.instMax.max 12 (instHAdd.hAdd 10 (instHMul.hMul 6 μ)))",
+      "IcosahedralGrothendieck.theorem3_classical_lhv_attained_and_crossover": "∀ (μ : Real),   Real.instLE.le 0 μ →     And       (IcosahedralGrothendieck.HasClassicalBound (IcosahedralGrothendieck.icosahedralBellMat μ)         (Real.instMax.max 12 (instHAdd.hAdd 10 (instHMul.hMul 6 μ))))       (And         (Exists fun a =>           Exists fun b =>             Eq (IcosahedralGrothendieck.classicalBellVal (IcosahedralGrothendieck.icosahedralBellMat μ) a b)               (Real.instMax.max 12 (instHAdd.hAdd 10 (instHMul.hMul 6 μ))))         (And (Real.instLE.le μ (1 / 3) → Eq (Real.instMax.max 12 (instHAdd.hAdd 10 (instHMul.hMul 6 μ))) 12)           (Real.instLE.le (1 / 3) μ →             Eq (Real.instMax.max 12 (instHAdd.hAdd 10 (instHMul.hMul 6 μ))) (instHAdd.hAdd 10 (instHMul.hMul 6 μ)))))",
+      "IcosahedralGrothendieck.theorem3_icosahedral52_classical_exact": "And (IcosahedralGrothendieck.HasClassicalBound IcosahedralGrothendieck.icosahedral52Mat 62)   (Eq     (IcosahedralGrothendieck.classicalBellVal IcosahedralGrothendieck.icosahedral52Mat       (Matrix.vecCons Bool.true         (Matrix.vecCons Bool.true           (Matrix.vecCons Bool.true             (Matrix.vecCons Bool.false (Matrix.vecCons Bool.false (Matrix.vecCons Bool.true Matrix.vecEmpty))))))       (Matrix.vecCons Bool.true         (Matrix.vecCons Bool.true           (Matrix.vecCons Bool.true             (Matrix.vecCons Bool.false (Matrix.vecCons Bool.false (Matrix.vecCons Bool.true Matrix.vecEmpty)))))))     62)",
+      "IcosahedralGrothendieck.theorem4_planar_witness_attained": "∀ (μ : Real),   Real.instLE.le 0 μ →     Exists fun a =>       Exists fun b =>         And (∀ (i : Fin 6), IcosahedralGrothendieck.unitVec2 (a i))           (And (∀ (j : Fin 6), IcosahedralGrothendieck.unitVec2 (b j))             (Eq (IcosahedralGrothendieck.quantum2BellVal (IcosahedralGrothendieck.icosahedralBellMat μ) a b)               (IcosahedralGrothendieck.planarWitnessCurve μ)))",
+      "IcosahedralGrothendieck.theorem4_bifurcation_at_sqrt2_sub_one": "∀ (μ : Real),   And     (Eq       (instHMul.hMul 6         (instHDiv.hDiv (instHSub.hSub 5 (instHPow.hPow (instHSub.hSub (Real.sqrt 2) 1) 2))             (instHSub.hSub 1 (instHPow.hPow (instHSub.hSub (Real.sqrt 2) 1) 2))).sqrt)       (instHAdd.hAdd 12 (instHMul.hMul 6 (instHSub.hSub (Real.sqrt 2) 1))))     (And       (Iff (Real.instLT.lt (instHAdd.hAdd (instHSub.hSub 2 (instHMul.hMul 2 (Real.sqrt 2))) (instHMul.hMul 2 μ)) 0)         (Real.instLT.lt μ (instHSub.hSub (Real.sqrt 2) 1)))       (And         (Iff (Eq (instHAdd.hAdd (instHSub.hSub 2 (instHMul.hMul 2 (Real.sqrt 2))) (instHMul.hMul 2 μ)) 0)           (Eq μ (instHSub.hSub (Real.sqrt 2) 1)))         (Iff (Real.instLT.lt 0 (instHAdd.hAdd (instHSub.hSub 2 (instHMul.hMul 2 (Real.sqrt 2))) (instHMul.hMul 2 μ)))           (Real.instLT.lt (instHSub.hSub (Real.sqrt 2) 1) μ))))",
+      "IcosahedralGrothendieck.theorem4_degree6_ceiling": "Exists fun r_ico =>   And (Set.instMembership.mem (Set.Icc 1 5) r_ico)     (And (Real.instLT.lt (1098251 / 1000000) r_ico)       (And (Real.instLT.lt r_ico (1098252 / 1000000))         (And (Eq (IcosahedralGrothendieck.icoDegree6Poly r_ico) 0)           (And             (∀ (r : Real),               Set.instMembership.mem (Set.Icc 1 5) r → Eq (IcosahedralGrothendieck.icoDegree6Poly r) 0 → Eq r r_ico)             (∀ (μ B₂ : Real) (u v : Fin 6 → Fin 3 → Real),               Real.instLE.le 0 μ →                 IcosahedralGrothendieck.HasPlanarBound (IcosahedralGrothendieck.icosahedralBellMat μ) B₂ →                   (∀ (i : Fin 6), IcosahedralGrothendieck.unitVec3 (u i)) →                     (∀ (j : Fin 6), IcosahedralGrothendieck.unitVec3 (v j)) →                       Real.instLE.le                         (IcosahedralGrothendieck.quantum3BellVal (IcosahedralGrothendieck.icosahedralBellMat μ) u v)                         (instHMul.hMul r_ico B₂))))))",
+      "IcosahedralGrothendieck.theorem4_planar_witness_suboptimal_at_3_10": "Exists fun a =>   Exists fun b =>     And (∀ (i : Fin 6), IcosahedralGrothendieck.unitVec2 (a i))       (And (∀ (j : Fin 6), IcosahedralGrothendieck.unitVec2 (b j))         (Real.instLT.lt (IcosahedralGrothendieck.planarWitnessCurve (3 / 10))           (IcosahedralGrothendieck.quantum2BellVal (IcosahedralGrothendieck.icosahedralBellMat (3 / 10)) a b)))",
+      "IcosahedralGrothendieck.CertCore.isZeroInt": "Int → Bool",
+      "IcosahedralGrothendieck.CertCore.eqInt": "Int → Int → Bool",
+      "IcosahedralGrothendieck.CertCore.eqListInt": "List Int → List Int → Bool",
+      "IcosahedralGrothendieck.CertCore.mergePolyAux": "Nat →   IcosahedralGrothendieck.CertCore.Poly → IcosahedralGrothendieck.CertCore.Poly → IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.mergePoly": "IcosahedralGrothendieck.CertCore.Poly → IcosahedralGrothendieck.CertCore.Poly → IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.sumPolyList": "List IcosahedralGrothendieck.CertCore.Poly → IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.mergePolyPairs": "List IcosahedralGrothendieck.CertCore.Poly → List IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.sumPolyTree": "Nat → List IcosahedralGrothendieck.CertCore.Poly → IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.mulTermY": "Nat → IcosahedralGrothendieck.CertCore.Monom → Int → IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.mulPolyYTerms": "Nat → IcosahedralGrothendieck.CertCore.Poly → List IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.mulPolyY": "Nat → IcosahedralGrothendieck.CertCore.Poly → IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.applyYsPoly": "List Nat → IcosahedralGrothendieck.CertCore.Poly → IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.applyXsPoly": "List Nat → IcosahedralGrothendieck.CertCore.Poly → IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.normPoly": "IcosahedralGrothendieck.CertCore.Poly → IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.scalePoly": "Int → IcosahedralGrothendieck.CertCore.Poly → IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.mulByMonom": "List Nat → List Nat → Int → IcosahedralGrothendieck.CertCore.Poly → IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.mulByBasisPoly": "IcosahedralGrothendieck.CertCore.Poly → IcosahedralGrothendieck.CertCore.Poly → IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.rowPolyTerms": "List IcosahedralGrothendieck.CertCore.Poly → List Int → List IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.quadSliceRowTerms": "List IcosahedralGrothendieck.CertCore.Poly →   List IcosahedralGrothendieck.CertCore.Poly → List (List Int) → List IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.expandQuadSlice": "List IcosahedralGrothendieck.CertCore.Poly →   List IcosahedralGrothendieck.CertCore.Poly → List (List Int) → IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.quadSlice": "Nat → Nat → List IcosahedralGrothendieck.CertCore.Poly → List (List Int) → IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.quadTailSlice": "Nat → Nat → List IcosahedralGrothendieck.CertCore.Poly → List (List Int) → IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.quadSlicesAux": "List IcosahedralGrothendieck.CertCore.Poly →   Nat → Nat → List IcosahedralGrothendieck.CertCore.Poly → List (List Int) → List IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.expandQuadPoly": "List IcosahedralGrothendieck.CertCore.Poly → List (List Int) → IcosahedralGrothendieck.CertCore.Poly",
+      "IcosahedralGrothendieck.CertCore.subMulRow": "Int → List Int → List Int → List Int",
+      "IcosahedralGrothendieck.CertCore.subOuter": "List Int → List Int → List (List Int) → List (List Int)",
+      "IcosahedralGrothendieck.CertCore.computeDelta": "Int → List (List Int) → List (List Int) → List (List Int)",
+      "IcosahedralGrothendieck.CertCore.checkSymDiagDomAux": "Nat → List Int → List (List Int) → Bool",
+      "IcosahedralGrothendieck.CertCore.checkSymDiagDom": "List (List Int) → Bool",
+      "IcosahedralGrothendieck.CertCore.checkBlockPSD": "Int → List (List Int) → List (List Int) → Bool",
+      "IcosahedralGrothendieck.rotBy_self": "∀ (c : Fin 2 → Real),   IcosahedralGrothendieck.unitVec2 c →     Eq (IcosahedralGrothendieck.rotBy c c) (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty))",
+      "IcosahedralGrothendieck.rotBy_unitVec2": "∀ (c w : Fin 2 → Real),   IcosahedralGrothendieck.unitVec2 c →     IcosahedralGrothendieck.unitVec2 w → IcosahedralGrothendieck.unitVec2 (IcosahedralGrothendieck.rotBy c w)",
+      "IcosahedralGrothendieck.rotBy_dot2": "∀ (c w z : Fin 2 → Real),   IcosahedralGrothendieck.unitVec2 c →     Eq (IcosahedralGrothendieck.dot2 (IcosahedralGrothendieck.rotBy c w) (IcosahedralGrothendieck.rotBy c z))       (IcosahedralGrothendieck.dot2 w z)",
+      "IcosahedralGrothendieck.uWit_unitVec3": "∀ (i : Fin 6), IcosahedralGrothendieck.unitVec3 (IcosahedralGrothendieck.uWit i)",
+      "IcosahedralGrothendieck.theorem5_uWit_quantum3_exact": "Eq   (IcosahedralGrothendieck.quantum3BellVal IcosahedralGrothendieck.icosahedral52Mat IcosahedralGrothendieck.uWit     IcosahedralGrothendieck.uWit)   (113047216673478716847534 / 1429492989054183294457)",
+      "IcosahedralGrothendieck.theorem5_icosahedral52_planar_bound": "∀ (a b : Fin 6 → Fin 2 → Real),   (∀ (i : Fin 6), IcosahedralGrothendieck.unitVec2 (a i)) →     (∀ (j : Fin 6), IcosahedralGrothendieck.unitVec2 (b j)) →       Real.instLE.le (IcosahedralGrothendieck.quantum2BellVal IcosahedralGrothendieck.icosahedral52Mat a b)         (226029 / 3125)",
+      "IcosahedralGrothendieck.theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq": "And (IcosahedralGrothendieck.HasPlanarBound IcosahedralGrothendieck.icosahedral52Mat (226029 / 3125))   (And (∀ (i : Fin 6), IcosahedralGrothendieck.unitVec3 (IcosahedralGrothendieck.uWit i))     (And       (Real.instLT.lt (109336 / 100000)         (instHDiv.hDiv           (IcosahedralGrothendieck.quantum3BellVal IcosahedralGrothendieck.icosahedral52Mat IcosahedralGrothendieck.uWit             IcosahedralGrothendieck.uWit)           (226029 / 3125)))       (And (Real.instLT.lt (instHDiv.hDiv 32 (instHMul.hMul 3 (instHPow.hPow Real.pi 2))) (109336 / 100000))         (Real.instLT.lt (instHDiv.hDiv (instHMul.hMul (Real.sqrt 3) (instHSub.hSub (Real.sqrt 5) 1)) 2)           (109336 / 100000)))))",
+      "IcosahedralGrothendieck.theorem5_kg3to2_supremum_lower": "And (Real.instLT.lt (109336 / 100000) (IcosahedralGrothendieck.kgFixed3to2 6 6))   (And (Real.instLE.le (IcosahedralGrothendieck.kgFixed3to2 6 6) IcosahedralGrothendieck.kg3to2)     (And       (Real.instLT.lt (instHDiv.hDiv 32 (instHMul.hMul 3 (instHPow.hPow Real.pi 2)))         (IcosahedralGrothendieck.kgFixed3to2 6 6))       (Real.instLT.lt (instHDiv.hDiv (instHMul.hMul (Real.sqrt 3) (instHSub.hSub (Real.sqrt 5) 1)) 2)         (IcosahedralGrothendieck.kgFixed3to2 6 6))))",
+      "IcosahedralGrothendieck.theorem6_chsh_planar_ratio_sqrt2": "And (IcosahedralGrothendieck.HasClassicalBound IcosahedralGrothendieck.chshMat 2)   (Exists fun a =>     Exists fun b =>       And (∀ (i : Fin 2), IcosahedralGrothendieck.unitVec2 (a i))         (And (∀ (j : Fin 2), IcosahedralGrothendieck.unitVec2 (b j))           (Eq (IcosahedralGrothendieck.quantum2BellVal IcosahedralGrothendieck.chshMat a b)             (instHMul.hMul 2 (Real.sqrt 2)))))",
+      "IcosahedralGrothendieck.theorem6_chsh_times_witness_product": "And   (Real.instLT.lt (154624 / 100000)     (instHMul.hMul (Real.sqrt 2)       (instHDiv.hDiv         (IcosahedralGrothendieck.quantum3BellVal IcosahedralGrothendieck.icosahedral52Mat IcosahedralGrothendieck.uWit           IcosahedralGrothendieck.uWit)         (226029 / 3125))))   (And (Real.instLT.lt (15163 / 10000) (154624 / 100000)) (Real.instLT.lt (14546 / 10000) (15163 / 10000)))",
+      "IcosahedralGrothendieck.theorem6_strict_submultiplicativity_gap": "∀ (K3 : Real),   Real.instLE.le K3 (1455 / 1000) →     And (Real.instLT.lt K3 (154624 / 100000))       (And         (Real.instLT.lt (154624 / 100000)           (instHMul.hMul IcosahedralGrothendieck.kg2 (IcosahedralGrothendieck.kgFixed3to2 6 6)))         (Real.instLE.le (instHMul.hMul IcosahedralGrothendieck.kg2 (IcosahedralGrothendieck.kgFixed3to2 6 6))           (instHMul.hMul IcosahedralGrothendieck.kg2 IcosahedralGrothendieck.kg3to2)))",
+      "IcosahedralGrothendieck.theorem7_unsharp_three_tier_hierarchy": "∀ (V ηA ηB : Real),   Real.instLE.le 0 V →     Real.instLE.le V 1 →       Real.instLE.le 0 ηA →         Real.instLE.le ηA 1 →           Real.instLE.le 0 ηB →             Real.instLE.le ηB 1 →               ∀ (u v : Fin 6 → Fin 3 → Real),                 (∀ (i : Fin 6), IcosahedralGrothendieck.unitVec3 (u i)) →                   (∀ (j : Fin 6), IcosahedralGrothendieck.unitVec3 (v j)) →                     have vNeg := fun j k => Real.instNeg.neg (v j k);                     have W :=                       IcosahedralGrothendieck.unsharpWernerBellCorr IcosahedralGrothendieck.icosahedral52Mat V ηA ηB u                         v;                     And (Real.instLE.le W (instHAdd.hAdd (instHMul.hMul 30 (Real.sqrt 5)) 12))                       (And (IcosahedralGrothendieck.AreCoplanarInR3 u vNeg → Real.instLE.le W (226029 / 3125))                         (And                           (And (∀ (i : Fin 6) (k l : Fin 2), Eq (IcosahedralGrothendieck.pauliObs (u i) k l).im 0)                               (∀ (j : Fin 6) (k l : Fin 2), Eq (IcosahedralGrothendieck.pauliObs (v j) k l).im 0) →                             Real.instLE.le W (226029 / 3125))                           (And                             (Real.instLT.lt (226029 / 3125) W →                               And                                 (Real.instLT.lt                                   (instHDiv.hDiv (226029 / 3125) (instHAdd.hAdd (instHMul.hMul 30 (Real.sqrt 5)) 12))                                   (instHMul.hMul (instHMul.hMul V ηA) ηB))                                 (And (Not (IcosahedralGrothendieck.AreCoplanarInR3 u vNeg))                                   (Not                                     (And                                       (∀ (i : Fin 6) (k l : Fin 2),                                         Eq (IcosahedralGrothendieck.pauliObs (u i) k l).im 0)                                       (∀ (j : Fin 6) (k l : Fin 2),                                         Eq (IcosahedralGrothendieck.pauliObs (v j) k l).im 0)))))                             (Real.instLT.lt (226029 / 3125)                               (IcosahedralGrothendieck.unsharpWernerBellCorr IcosahedralGrothendieck.icosahedral52Mat 1                                 1 1 IcosahedralGrothendieck.uWit fun j k =>                                 Real.instNeg.neg (IcosahedralGrothendieck.uWit j k))))))",
+      "IcosahedralGrothendieck.pauliObs_conjTranspose": "∀ (u : Fin 3 → Real), Eq (IcosahedralGrothendieck.pauliObs u).conjTranspose (IcosahedralGrothendieck.pauliObs u)",
+      "IcosahedralGrothendieck.pauliObs_trace": "∀ (u : Fin 3 → Real), Eq (IcosahedralGrothendieck.pauliObs u).trace 0",
+      "IcosahedralGrothendieck.pauliObs_sq": "∀ (u : Fin 3 → Real),   IcosahedralGrothendieck.unitVec3 u →     Eq       (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (IcosahedralGrothendieck.pauliObs u)         (IcosahedralGrothendieck.pauliObs u))       1",
+      "IcosahedralGrothendieck.theorem1_pauliObs_real_iff": "∀ (u : Fin 3 → Real), Iff (∀ (k l : Fin 2), Eq (IcosahedralGrothendieck.pauliObs u k l).im 0) (Eq (u 1) 0)",
+      "IcosahedralGrothendieck.wernerState_trace": "∀ (V : Real), Eq (IcosahedralGrothendieck.wernerState V).trace 1",
+      "IcosahedralGrothendieck.wernerState_conjTranspose": "∀ (V : Real), Eq (IcosahedralGrothendieck.wernerState V).conjTranspose (IcosahedralGrothendieck.wernerState V)",
+      "IcosahedralGrothendieck.theorem1_wernerState_posSemidef_iff": "∀ (V : Real),   Iff     (∀ (ψ : Fin 4 → Complex),       And         (Real.instLE.le 0           (Finset.univ.sum fun i =>               Finset.univ.sum fun j =>                 instHMul.hMul                   (instHMul.hMul (StarRing.toStarAddMonoid.star (ψ i)) (IcosahedralGrothendieck.wernerState V i j))                   (ψ j)).re)         (Eq           (Finset.univ.sum fun i =>               Finset.univ.sum fun j =>                 instHMul.hMul                   (instHMul.hMul (StarRing.toStarAddMonoid.star (ψ i)) (IcosahedralGrothendieck.wernerState V i j))                   (ψ j)).im           0))     (And (Real.instLE.le (-1 / 3) V) (Real.instLE.le V 1))",
+      "IcosahedralGrothendieck.theorem1_werner_pauli_born_trace": "∀ (V : Real) (u v : Fin 3 → Real),   Eq     (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul         (IcosahedralGrothendieck.kron2 (IcosahedralGrothendieck.pauliObs u) (IcosahedralGrothendieck.pauliObs v))         (IcosahedralGrothendieck.wernerState V)).trace     (Complex.instNeg.neg (Complex.ofReal (instHMul.hMul V (IcosahedralGrothendieck.dot3 u v))))",
+      "IcosahedralGrothendieck.unsharp_werner_pauli_born_trace": "∀ (V ηA ηB : Real) (u v : Fin 3 → Real),   Eq     (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul         (IcosahedralGrothendieck.kron2 (IcosahedralGrothendieck.unsharpPauliObs ηA u)           (IcosahedralGrothendieck.unsharpPauliObs ηB v))         (IcosahedralGrothendieck.wernerState V)).trace     (Complex.instNeg.neg       (Complex.ofReal (instHMul.hMul (instHMul.hMul (instHMul.hMul V ηA) ηB) (IcosahedralGrothendieck.dot3 u v))))",
+      "IcosahedralGrothendieck.wernerBellCorr_eq_quantum3": "∀ {m n : Nat} (M : Matrix (Fin m) (Fin n) Real) (V : Real) (u : Fin m → Fin 3 → Real) (v : Fin n → Fin 3 → Real),   Eq (IcosahedralGrothendieck.wernerBellCorr M V u v)     (instHMul.hMul V (IcosahedralGrothendieck.quantum3BellVal M u fun j k => Real.instNeg.neg (v j k)))",
+      "IcosahedralGrothendieck.unsharpWernerBellCorr_eq_quantum3": "∀ {m n : Nat} (M : Matrix (Fin m) (Fin n) Real) (V ηA ηB : Real) (u : Fin m → Fin 3 → Real) (v : Fin n → Fin 3 → Real),   Eq (IcosahedralGrothendieck.unsharpWernerBellCorr M V ηA ηB u v)     (instHMul.hMul (instHMul.hMul (instHMul.hMul V ηA) ηB)       (IcosahedralGrothendieck.quantum3BellVal M u fun j k => Real.instNeg.neg (v j k)))",
+      "IcosahedralGrothendieck.coplanar_quantum3_le_planarBound": "∀ {m n : Nat} (M : Matrix (Fin m) (Fin n) Real) (B₂ : Real),   IcosahedralGrothendieck.HasPlanarBound M B₂ →     ∀ (u : Fin m → Fin 3 → Real) (v : Fin n → Fin 3 → Real),       (∀ (i : Fin m), IcosahedralGrothendieck.unitVec3 (u i)) →         (∀ (j : Fin n), IcosahedralGrothendieck.unitVec3 (v j)) →           IcosahedralGrothendieck.AreCoplanarInR3 u v →             Real.instLE.le (IcosahedralGrothendieck.quantum3BellVal M u v) B₂",
+      "IcosahedralGrothendieck.real_pauli_areCoplanar": "∀ {m n : Nat} (u : Fin m → Fin 3 → Real) (v : Fin n → Fin 3 → Real),   (∀ (i : Fin m) (k l : Fin 2), Eq (IcosahedralGrothendieck.pauliObs (u i) k l).im 0) →     (∀ (j : Fin n) (k l : Fin 2), Eq (IcosahedralGrothendieck.pauliObs (v j) k l).im 0) →       IcosahedralGrothendieck.AreCoplanarInR3 u fun j k => Real.instNeg.neg (v j k)",
+      "IcosahedralGrothendieck.theorem1_complex_over_real_witness": "∀ {m n : Nat} (M : Matrix (Fin m) (Fin n) Real) (B₂ V : Real),   Real.instLT.lt 0 V →     IcosahedralGrothendieck.HasPlanarBound M B₂ →       ∀ (u : Fin m → Fin 3 → Real) (v : Fin n → Fin 3 → Real),         (∀ (i : Fin m), IcosahedralGrothendieck.unitVec3 (u i)) →           (∀ (j : Fin n), IcosahedralGrothendieck.unitVec3 (v j)) →             Real.instLT.lt B₂ (IcosahedralGrothendieck.quantum3BellVal M u v) →               And                 (Real.instLT.lt (instHMul.hMul V B₂)                   (IcosahedralGrothendieck.wernerBellCorr M V u fun j k => Real.instNeg.neg (v j k)))                 (And                   (Not                     (And (∀ (i : Fin m) (k l : Fin 2), Eq (IcosahedralGrothendieck.pauliObs (u i) k l).im 0)                       (∀ (j : Fin n) (k l : Fin 2),                         Eq (IcosahedralGrothendieck.pauliObs (fun k' => Real.instNeg.neg (v j k')) k l).im 0)))                   (Not (IcosahedralGrothendieck.AreCoplanarInR3 u v)))"
+    },
+    "trusted_definition_surface": [],
+    "custom_definition_count": 0,
+    "spec_comparator_checked": 73,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "IcosahedralGrothendieck.pauliObs_conjTranspose": "∀ (u : Fin 3 → ℝ), (IcosahedralGrothendieck.pauliObs u).conjTranspose = IcosahedralGrothendieck.pauliObs u",
+      "IcosahedralGrothendieck.pauliObs_trace": "∀ (u : Fin 3 → ℝ), (IcosahedralGrothendieck.pauliObs u).trace = 0",
+      "IcosahedralGrothendieck.pauliObs_sq": "∀ (u : Fin 3 → ℝ), IcosahedralGrothendieck.unitVec3 u → IcosahedralGrothendieck.pauliObs u * IcosahedralGrothendieck.pauliObs u = 1",
+      "IcosahedralGrothendieck.theorem1_pauliObs_real_iff": "∀ (u : Fin 3 → ℝ), (∀ (k l : Fin 2), (IcosahedralGrothendieck.pauliObs u k l).im = 0) ↔ u 1 = 0",
+      "IcosahedralGrothendieck.wernerState_trace": "∀ (V : ℝ), (IcosahedralGrothendieck.wernerState V).trace = 1",
+      "IcosahedralGrothendieck.wernerState_conjTranspose": "∀ (V : ℝ), (IcosahedralGrothendieck.wernerState V).conjTranspose = IcosahedralGrothendieck.wernerState V",
+      "IcosahedralGrothendieck.theorem1_wernerState_posSemidef_iff": "∀ (V : ℝ), (∀ (ψ : Fin 4 → ℂ), 0 ≤ (∑ i : Fin 4, ∑ j : Fin 4, star (ψ i) * IcosahedralGrothendieck.wernerState V i j * ψ j).re ∧ (∑ i : Fin 4, ∑ j : Fin 4, star (ψ i) * IcosahedralGrothendieck.wernerState V i j * ψ j).im = 0) ↔ -1 / 3 ≤ V ∧ V ≤ 1",
+      "IcosahedralGrothendieck.theorem1_werner_pauli_born_trace": "∀ (V : ℝ) (u v : Fin 3 → ℝ), (IcosahedralGrothendieck.kron2 (IcosahedralGrothendieck.pauliObs u) (IcosahedralGrothendieck.pauliObs v) * IcosahedralGrothendieck.wernerState V).trace = -↑(V * IcosahedralGrothendieck.dot3 u v)",
+      "IcosahedralGrothendieck.unsharp_werner_pauli_born_trace": "∀ (V ηA ηB : ℝ) (u v : Fin 3 → ℝ), (IcosahedralGrothendieck.kron2 (IcosahedralGrothendieck.unsharpPauliObs ηA u) (IcosahedralGrothendieck.unsharpPauliObs ηB v) * IcosahedralGrothendieck.wernerState V).trace = -↑(V * ηA * ηB * IcosahedralGrothendieck.dot3 u v)",
+      "IcosahedralGrothendieck.wernerBellCorr_eq_quantum3": "∀ {m n : ℕ} (M : Matrix (Fin m) (Fin n) ℝ) (V : ℝ) (u : Fin m → Fin 3 → ℝ) (v : Fin n → Fin 3 → ℝ), IcosahedralGrothendieck.wernerBellCorr M V u v = V * IcosahedralGrothendieck.quantum3BellVal M u fun (j : Fin n) (k : Fin 3) => -v j k",
+      "IcosahedralGrothendieck.unsharpWernerBellCorr_eq_quantum3": "∀ {m n : ℕ} (M : Matrix (Fin m) (Fin n) ℝ) (V ηA ηB : ℝ) (u : Fin m → Fin 3 → ℝ) (v : Fin n → Fin 3 → ℝ), IcosahedralGrothendieck.unsharpWernerBellCorr M V ηA ηB u v = V * ηA * ηB * IcosahedralGrothendieck.quantum3BellVal M u fun (j : Fin n) (k : Fin 3) => -v j k",
+      "IcosahedralGrothendieck.coplanar_quantum3_le_planarBound": "∀ {m n : ℕ} (M : Matrix (Fin m) (Fin n) ℝ) (B₂ : ℝ), IcosahedralGrothendieck.HasPlanarBound M B₂ → ∀ (u : Fin m → Fin 3 → ℝ) (v : Fin n → Fin 3 → ℝ), (∀ (i : Fin m), IcosahedralGrothendieck.unitVec3 (u i)) → (∀ (j : Fin n), IcosahedralGrothendieck.unitVec3 (v j)) → IcosahedralGrothendieck.AreCoplanarInR3 u v → IcosahedralGrothendieck.quantum3BellVal M u v ≤ B₂",
+      "IcosahedralGrothendieck.real_pauli_areCoplanar": "∀ {m n : ℕ} (u : Fin m → Fin 3 → ℝ) (v : Fin n → Fin 3 → ℝ), (∀ (i : Fin m) (k l : Fin 2), (IcosahedralGrothendieck.pauliObs (u i) k l).im = 0) → (∀ (j : Fin n) (k l : Fin 2), (IcosahedralGrothendieck.pauliObs (v j) k l).im = 0) → IcosahedralGrothendieck.AreCoplanarInR3 u fun (j : Fin n) (k : Fin 3) => -v j k",
+      "IcosahedralGrothendieck.theorem1_complex_over_real_witness": "∀ {m n : ℕ} (M : Matrix (Fin m) (Fin n) ℝ) (B₂ V : ℝ), 0 < V → IcosahedralGrothendieck.HasPlanarBound M B₂ → ∀ (u : Fin m → Fin 3 → ℝ) (v : Fin n → Fin 3 → ℝ), (∀ (i : Fin m), IcosahedralGrothendieck.unitVec3 (u i)) → (∀ (j : Fin n), IcosahedralGrothendieck.unitVec3 (v j)) → B₂ < IcosahedralGrothendieck.quantum3BellVal M u v → (V * B₂ < IcosahedralGrothendieck.wernerBellCorr M V u fun (j : Fin n) (k : Fin 3) => -v j k) ∧ ¬((∀ (i : Fin m) (k l : Fin 2), (IcosahedralGrothendieck.pauliObs (u i) k l).im = 0) ∧ ∀ (j : Fin n) (k l : Fin 2), (IcosahedralGrothendieck.pauliObs (fun (k' : Fin 3) => -v j k') k l).im = 0) ∧ ¬IcosahedralGrothendieck.AreCoplanarInR3 u v",
+      "IcosahedralGrothendieck.seidelS_transpose": "IcosahedralGrothendieck.seidelS.transpose = IcosahedralGrothendieck.seidelS",
+      "IcosahedralGrothendieck.seidelS_sq": "IcosahedralGrothendieck.seidelS * IcosahedralGrothendieck.seidelS = 5 • 1",
+      "IcosahedralGrothendieck.theorem2_matrix_square_identity": "∀ (μ : ℝ), (√5 + μ) ^ 2 • 1 - IcosahedralGrothendieck.icosahedralBellMat μ * IcosahedralGrothendieck.icosahedralBellMat μ = (μ / √5) • ((√5 • 1 - IcosahedralGrothendieck.seidelS) * (√5 • 1 - IcosahedralGrothendieck.seidelS))",
+      "IcosahedralGrothendieck.theorem2_universal_tsirelson_upper": "∀ (d : ℕ) (μ : ℝ), 0 ≤ μ → ∀ (u v : Fin 6 → Fin d → ℝ), (∀ (i : Fin 6), IcosahedralGrothendieck.unitVecD (u i)) → (∀ (j : Fin 6), IcosahedralGrothendieck.unitVecD (v j)) → IcosahedralGrothendieck.quantumDBellVal (IcosahedralGrothendieck.icosahedralBellMat μ) u v ≤ 6 * (√5 + μ)",
+      "IcosahedralGrothendieck.theorem2_universal_tsirelson_attained": "∀ (d : ℕ), 3 ≤ d → ∀ (μ : ℝ), ∃ (u : Fin 6 → Fin d → ℝ) (v : Fin 6 → Fin d → ℝ), (∀ (i : Fin 6), IcosahedralGrothendieck.unitVecD (u i)) ∧ (∀ (j : Fin 6), IcosahedralGrothendieck.unitVecD (v j)) ∧ IcosahedralGrothendieck.quantumDBellVal (IcosahedralGrothendieck.icosahedralBellMat μ) u v = 6 * (√5 + μ)",
+      "IcosahedralGrothendieck.theorem2_spatial_tsirelson_bound": "∀ (μ : ℝ), 0 ≤ μ → ∀ (u v : Fin 6 → Fin 3 → ℝ), (∀ (i : Fin 6), IcosahedralGrothendieck.unitVec3 (u i)) → (∀ (j : Fin 6), IcosahedralGrothendieck.unitVec3 (v j)) → IcosahedralGrothendieck.quantum3BellVal (IcosahedralGrothendieck.icosahedralBellMat μ) u v ≤ 6 * (√5 + μ)",
+      "IcosahedralGrothendieck.theorem3_classical_lhv_bound": "∀ (μ : ℝ), 0 ≤ μ → ∀ (a b : Fin 6 → Bool), |IcosahedralGrothendieck.classicalBellVal (IcosahedralGrothendieck.icosahedralBellMat μ) a b| ≤ max 12 (10 + 6 * μ)",
+      "IcosahedralGrothendieck.theorem3_classical_lhv_attained_and_crossover": "∀ (μ : ℝ), 0 ≤ μ → IcosahedralGrothendieck.HasClassicalBound (IcosahedralGrothendieck.icosahedralBellMat μ) (max 12 (10 + 6 * μ)) ∧ (∃ (a : Fin 6 → Bool) (b : Fin 6 → Bool), IcosahedralGrothendieck.classicalBellVal (IcosahedralGrothendieck.icosahedralBellMat μ) a b = max 12 (10 + 6 * μ)) ∧ (μ ≤ 1 / 3 → max 12 (10 + 6 * μ) = 12) ∧ (1 / 3 ≤ μ → max 12 (10 + 6 * μ) = 10 + 6 * μ)",
+      "IcosahedralGrothendieck.theorem3_icosahedral52_classical_exact": "IcosahedralGrothendieck.HasClassicalBound IcosahedralGrothendieck.icosahedral52Mat 62 ∧ IcosahedralGrothendieck.classicalBellVal IcosahedralGrothendieck.icosahedral52Mat ![true, true, true, false, false, true] ![true, true, true, false, false, true] = 62",
+      "IcosahedralGrothendieck.theorem4_planar_witness_attained": "∀ (μ : ℝ), 0 ≤ μ → ∃ (a : Fin 6 → Fin 2 → ℝ) (b : Fin 6 → Fin 2 → ℝ), (∀ (i : Fin 6), IcosahedralGrothendieck.unitVec2 (a i)) ∧ (∀ (j : Fin 6), IcosahedralGrothendieck.unitVec2 (b j)) ∧ IcosahedralGrothendieck.quantum2BellVal (IcosahedralGrothendieck.icosahedralBellMat μ) a b = IcosahedralGrothendieck.planarWitnessCurve μ",
+      "IcosahedralGrothendieck.theorem4_bifurcation_at_sqrt2_sub_one": "∀ (μ : ℝ), 6 * √((5 - (√2 - 1) ^ 2) / (1 - (√2 - 1) ^ 2)) = 12 + 6 * (√2 - 1) ∧ (2 - 2 * √2 + 2 * μ < 0 ↔ μ < √2 - 1) ∧ (2 - 2 * √2 + 2 * μ = 0 ↔ μ = √2 - 1) ∧ (0 < 2 - 2 * √2 + 2 * μ ↔ √2 - 1 < μ)",
+      "IcosahedralGrothendieck.theorem4_degree6_ceiling": "∃ r_ico ∈ Set.Icc 1 5, 1098251 / 1000000 < r_ico ∧ r_ico < 1098252 / 1000000 ∧ IcosahedralGrothendieck.icoDegree6Poly r_ico = 0 ∧ (∀ r ∈ Set.Icc 1 5, IcosahedralGrothendieck.icoDegree6Poly r = 0 → r = r_ico) ∧ ∀ (μ B₂ : ℝ) (u v : Fin 6 → Fin 3 → ℝ), 0 ≤ μ → IcosahedralGrothendieck.HasPlanarBound (IcosahedralGrothendieck.icosahedralBellMat μ) B₂ → (∀ (i : Fin 6), IcosahedralGrothendieck.unitVec3 (u i)) → (∀ (j : Fin 6), IcosahedralGrothendieck.unitVec3 (v j)) → IcosahedralGrothendieck.quantum3BellVal (IcosahedralGrothendieck.icosahedralBellMat μ) u v ≤ r_ico * B₂",
+      "IcosahedralGrothendieck.theorem4_planar_witness_suboptimal_at_3_10": "∃ (a : Fin 6 → Fin 2 → ℝ) (b : Fin 6 → Fin 2 → ℝ), (∀ (i : Fin 6), IcosahedralGrothendieck.unitVec2 (a i)) ∧ (∀ (j : Fin 6), IcosahedralGrothendieck.unitVec2 (b j)) ∧ IcosahedralGrothendieck.planarWitnessCurve (3 / 10) < IcosahedralGrothendieck.quantum2BellVal (IcosahedralGrothendieck.icosahedralBellMat (3 / 10)) a b",
+      "IcosahedralGrothendieck.rotBy_self": "∀ (c : Fin 2 → ℝ), IcosahedralGrothendieck.unitVec2 c → IcosahedralGrothendieck.rotBy c c = ![1, 0]",
+      "IcosahedralGrothendieck.rotBy_unitVec2": "∀ (c w : Fin 2 → ℝ), IcosahedralGrothendieck.unitVec2 c → IcosahedralGrothendieck.unitVec2 w → IcosahedralGrothendieck.unitVec2 (IcosahedralGrothendieck.rotBy c w)",
+      "IcosahedralGrothendieck.rotBy_dot2": "∀ (c w z : Fin 2 → ℝ), IcosahedralGrothendieck.unitVec2 c → IcosahedralGrothendieck.dot2 (IcosahedralGrothendieck.rotBy c w) (IcosahedralGrothendieck.rotBy c z) = IcosahedralGrothendieck.dot2 w z",
+      "IcosahedralGrothendieck.uWit_unitVec3": "∀ (i : Fin 6), IcosahedralGrothendieck.unitVec3 (IcosahedralGrothendieck.uWit i)",
+      "IcosahedralGrothendieck.theorem5_uWit_quantum3_exact": "IcosahedralGrothendieck.quantum3BellVal IcosahedralGrothendieck.icosahedral52Mat IcosahedralGrothendieck.uWit IcosahedralGrothendieck.uWit = 113047216673478716847534 / 1429492989054183294457",
+      "IcosahedralGrothendieck.theorem5_icosahedral52_planar_bound": "∀ (a b : Fin 6 → Fin 2 → ℝ), (∀ (i : Fin 6), IcosahedralGrothendieck.unitVec2 (a i)) → (∀ (j : Fin 6), IcosahedralGrothendieck.unitVec2 (b j)) → IcosahedralGrothendieck.quantum2BellVal IcosahedralGrothendieck.icosahedral52Mat a b ≤ 226029 / 3125",
+      "IcosahedralGrothendieck.theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq": "IcosahedralGrothendieck.HasPlanarBound IcosahedralGrothendieck.icosahedral52Mat (226029 / 3125) ∧ (∀ (i : Fin 6), IcosahedralGrothendieck.unitVec3 (IcosahedralGrothendieck.uWit i)) ∧ 109336 / 100000 < IcosahedralGrothendieck.quantum3BellVal IcosahedralGrothendieck.icosahedral52Mat IcosahedralGrothendieck.uWit IcosahedralGrothendieck.uWit / (226029 / 3125) ∧ 32 / (3 * Real.pi ^ 2) < 109336 / 100000 ∧ √3 * (√5 - 1) / 2 < 109336 / 100000",
+      "IcosahedralGrothendieck.theorem5_kg3to2_supremum_lower": "109336 / 100000 < IcosahedralGrothendieck.kgFixed3to2 6 6 ∧ IcosahedralGrothendieck.kgFixed3to2 6 6 ≤ IcosahedralGrothendieck.kg3to2 ∧ 32 / (3 * Real.pi ^ 2) < IcosahedralGrothendieck.kgFixed3to2 6 6 ∧ √3 * (√5 - 1) / 2 < IcosahedralGrothendieck.kgFixed3to2 6 6",
+      "IcosahedralGrothendieck.theorem6_chsh_planar_ratio_sqrt2": "IcosahedralGrothendieck.HasClassicalBound IcosahedralGrothendieck.chshMat 2 ∧ ∃ (a : Fin 2 → Fin 2 → ℝ) (b : Fin 2 → Fin 2 → ℝ), (∀ (i : Fin 2), IcosahedralGrothendieck.unitVec2 (a i)) ∧ (∀ (j : Fin 2), IcosahedralGrothendieck.unitVec2 (b j)) ∧ IcosahedralGrothendieck.quantum2BellVal IcosahedralGrothendieck.chshMat a b = 2 * √2",
+      "IcosahedralGrothendieck.theorem6_strict_submultiplicativity_gap": "∀ K3 ≤ 1455 / 1000, K3 < 154624 / 100000 ∧ 154624 / 100000 < IcosahedralGrothendieck.kg2 * IcosahedralGrothendieck.kgFixed3to2 6 6 ∧ IcosahedralGrothendieck.kg2 * IcosahedralGrothendieck.kgFixed3to2 6 6 ≤ IcosahedralGrothendieck.kg2 * IcosahedralGrothendieck.kg3to2",
+      "IcosahedralGrothendieck.theorem7_unsharp_three_tier_hierarchy": "∀ (V ηA ηB : ℝ),\n  0 ≤ V →\n    V ≤ 1 →\n      0 ≤ ηA →\n        ηA ≤ 1 →\n          0 ≤ ηB →\n            ηB ≤ 1 →\n              ∀ (u v : Fin 6 → Fin 3 → ℝ),\n                (∀ (i : Fin 6), IcosahedralGrothendieck.unitVec3 (u i)) →\n                  (∀ (j : Fin 6), IcosahedralGrothendieck.unitVec3 (v j)) →\n                    have vNeg := fun (j : Fin 6) (k : Fin 3) => -v j k;\n                    have W := IcosahedralGrothendieck.unsharpWernerBellCorr IcosahedralGrothendieck.icosahedral52Mat V ηA ηB u v;\n                    W ≤ 30 * √5 + 12 ∧ (IcosahedralGrothendieck.AreCoplanarInR3 u vNeg → W ≤ 226029 / 3125) ∧ (((∀ (i : Fin 6) (k l : Fin 2), (IcosahedralGrothendieck.pauliObs (u i) k l).im = 0) ∧ ∀ (j : Fin 6) (k l : Fin 2), (IcosahedralGrothendieck.pauliObs (v j) k l).im = 0) → W ≤ 226029 / 3125) ∧ (226029 / 3125 < W → 226029 / 3125 / (30 * √5 + 12) < V * ηA * ηB ∧ ¬IcosahedralGrothendieck.AreCoplanarInR3 u vNeg ∧ ¬((∀ (i : Fin 6) (k l : Fin 2), (IcosahedralGrothendieck.pauliObs (u i) k l).im = 0) ∧ ∀ (j : Fin 6) (k l : Fin 2), (IcosahedralGrothendieck.pauliObs (v j) k l).im = 0)) ∧ 226029 / 3125 < IcosahedralGrothendieck.unsharpWernerBellCorr IcosahedralGrothendieck.icosahedral52Mat 1 1 1 IcosahedralGrothendieck.uWit fun (j : Fin 6) (k : Fin 3) => -IcosahedralGrothendieck.uWit j k"
+    },
+    "statement_sha256": {
+      "IcosahedralGrothendieck.pauliObs_conjTranspose": "8a5a793d47cd685748f0925a34f68653099c43879c2e48bd5659273be3efd659",
+      "IcosahedralGrothendieck.pauliObs_trace": "bc8cef78aeca955aeaea7ac5a73d834c085cf1381821d652b5c24827593a3aa9",
+      "IcosahedralGrothendieck.pauliObs_sq": "96a79eec486b27e53c34a8b083f491be4f8fe01bd9f8f4195794045447f42e46",
+      "IcosahedralGrothendieck.theorem1_pauliObs_real_iff": "6de2a259f5c8e01ae21fa659afbb046d49c359aaeb04dfd95a9b540648905ff3",
+      "IcosahedralGrothendieck.wernerState_trace": "9532d72580c0d75f27d6b3cc058eaf9fb59f2c621d0627304f0ef9c2ebf54b28",
+      "IcosahedralGrothendieck.wernerState_conjTranspose": "519fd1f08c6d8d1f224ebb22bace92a257404bdc623859442871146aaa778bfa",
+      "IcosahedralGrothendieck.theorem1_wernerState_posSemidef_iff": "bcd05d9675dea081766835d3a23b05801129a117324840b439d8d1bb42074f5d",
+      "IcosahedralGrothendieck.theorem1_werner_pauli_born_trace": "2f47f4d06b833b242a7d181257297f57dc400b5460abc8af480b0bac4b3e299f",
+      "IcosahedralGrothendieck.unsharp_werner_pauli_born_trace": "6fc56ef5f5a63a861b17a0d0fe53687941bd098020826bf6b496346a1c3bdb61",
+      "IcosahedralGrothendieck.wernerBellCorr_eq_quantum3": "bfa21cc256c1374482a1e37d08ea44eb2eaf37919d03b55f0c501939459544d7",
+      "IcosahedralGrothendieck.unsharpWernerBellCorr_eq_quantum3": "787c073a6e09b2ede001795da3afc116c8afc6b509a881f16603c3fc163495fe",
+      "IcosahedralGrothendieck.coplanar_quantum3_le_planarBound": "f87787af678b525940003e4865f8c0935014355c74b87f865e83dfa98bff94a3",
+      "IcosahedralGrothendieck.real_pauli_areCoplanar": "7790e16ed307b40697a9302708dfb470f8f699b1b76266a299ef12044fccf966",
+      "IcosahedralGrothendieck.theorem1_complex_over_real_witness": "5d30ae7c58e59cf1cbc1ebda3514eabb3caede4bf335e377135bb3c6551d3d70",
+      "IcosahedralGrothendieck.seidelS_transpose": "92fe05ff71ee5c0a315ada091ba7dd2f8a7be8576bf2d0ef9f50bfd234557bac",
+      "IcosahedralGrothendieck.seidelS_sq": "950e7818b2679017b949877b30986cd6e1b64751326e6a7417ce28d7aeaa3f27",
+      "IcosahedralGrothendieck.theorem2_matrix_square_identity": "069be053e0854fdd9ca0c5cb7a1f1b7577f49fd6fa7115b061fcd49d9e29b55e",
+      "IcosahedralGrothendieck.theorem2_universal_tsirelson_upper": "b75772eb41345ba3bf216e0d11daf53eb5969cfaa530c31ae0dd130438d7fc9e",
+      "IcosahedralGrothendieck.theorem2_universal_tsirelson_attained": "4b0234f8077f20635158a0e47cd165baa0718224f19ba2f462e98372400f401d",
+      "IcosahedralGrothendieck.theorem2_spatial_tsirelson_bound": "21309b21f61990dba084264ab69fa92959d3a1ae564b6bbc0255da85eb9ce76c",
+      "IcosahedralGrothendieck.theorem3_classical_lhv_bound": "b08e20fb4316f7a6cc365c6c2eb384720e4c6c79fb2efc5e73d4a18034bd74b0",
+      "IcosahedralGrothendieck.theorem3_classical_lhv_attained_and_crossover": "117cb7da3c6576c6315296f7fa8f15116d441663fa0f8be541445a9992ffd5e8",
+      "IcosahedralGrothendieck.theorem3_icosahedral52_classical_exact": "6ee94dda7d565a34c996b009ba3c957436a1c79cfef3b717fd0ac96e804792ee",
+      "IcosahedralGrothendieck.theorem4_planar_witness_attained": "838a47b85b8c3b81deafaba8becbdd728394fc994b4243b0c12fb58e291764ec",
+      "IcosahedralGrothendieck.theorem4_bifurcation_at_sqrt2_sub_one": "ce7fdc58f3e4c55dbe6dc9c1f503bd09b74a72fb28a28d15c923f783cc1065c7",
+      "IcosahedralGrothendieck.theorem4_degree6_ceiling": "0872f24c9c2889910550998674b670be5353e26ad2a0aa30382cbc9133c205b2",
+      "IcosahedralGrothendieck.theorem4_planar_witness_suboptimal_at_3_10": "748497fe72579dadcc13a8e9075d50142349a07ba3eb05275df74d106ad91c79",
+      "IcosahedralGrothendieck.rotBy_self": "0a4158e43b812a291f2c80ffaa76b68fbe4b35d3e3472343d60e2a8b453651dc",
+      "IcosahedralGrothendieck.rotBy_unitVec2": "05a81279171c66d939b917163973b6338e29caca91e65e0194e8138a5ae6dbb5",
+      "IcosahedralGrothendieck.rotBy_dot2": "ab7b14fc6d58350d57205289addf1aed1127892e7b58c30355332538471e5c83",
+      "IcosahedralGrothendieck.uWit_unitVec3": "297cdfec48d73cfc4bb58ba98b3e3c393e08273703622d5c2633a5f44ea1d9e6",
+      "IcosahedralGrothendieck.theorem5_uWit_quantum3_exact": "c19456db40c37e0957d36c337d5316e7695099707aff12c44b9fb073f777584b",
+      "IcosahedralGrothendieck.theorem5_icosahedral52_planar_bound": "6fbad920732f4b4589d0bae25c6fa9c0368c75cab168f4ab930260287e1baa94",
+      "IcosahedralGrothendieck.theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq": "7309e35c24917dcfc00c94c82078a20b5db24e3328ff1440f2d1052827f58528",
+      "IcosahedralGrothendieck.theorem5_kg3to2_supremum_lower": "44b1eb03d8e3a9bd2245e288a188e14eb3067c302129eec408f529bcf28df387",
+      "IcosahedralGrothendieck.theorem6_chsh_planar_ratio_sqrt2": "9462b2f929f51ab59f5269f48b3b4ff2ba5ab5a1271f8bd4eaeafa92d4612f5c",
+      "IcosahedralGrothendieck.theorem6_strict_submultiplicativity_gap": "1a286dd9e748330a705b3da8bee0fdd26c93cf61aacbf15f424496e12b5dce1f",
+      "IcosahedralGrothendieck.theorem7_unsharp_three_tier_hierarchy": "0f9948d643c278d9670d8388e37b4b3ca956f2497220631af67300aa5e072f2b"
+    },
+    "binders": {
+      "IcosahedralGrothendieck.pauliObs_conjTranspose": 1,
+      "IcosahedralGrothendieck.pauliObs_trace": 1,
+      "IcosahedralGrothendieck.pauliObs_sq": 2,
+      "IcosahedralGrothendieck.theorem1_pauliObs_real_iff": 1,
+      "IcosahedralGrothendieck.wernerState_trace": 1,
+      "IcosahedralGrothendieck.wernerState_conjTranspose": 1,
+      "IcosahedralGrothendieck.theorem1_wernerState_posSemidef_iff": 1,
+      "IcosahedralGrothendieck.theorem1_werner_pauli_born_trace": 3,
+      "IcosahedralGrothendieck.unsharp_werner_pauli_born_trace": 5,
+      "IcosahedralGrothendieck.wernerBellCorr_eq_quantum3": 6,
+      "IcosahedralGrothendieck.unsharpWernerBellCorr_eq_quantum3": 8,
+      "IcosahedralGrothendieck.coplanar_quantum3_le_planarBound": 10,
+      "IcosahedralGrothendieck.real_pauli_areCoplanar": 6,
+      "IcosahedralGrothendieck.theorem1_complex_over_real_witness": 12,
+      "IcosahedralGrothendieck.seidelS_transpose": 0,
+      "IcosahedralGrothendieck.seidelS_sq": 0,
+      "IcosahedralGrothendieck.theorem2_matrix_square_identity": 1,
+      "IcosahedralGrothendieck.theorem2_universal_tsirelson_upper": 7,
+      "IcosahedralGrothendieck.theorem2_universal_tsirelson_attained": 3,
+      "IcosahedralGrothendieck.theorem2_spatial_tsirelson_bound": 6,
+      "IcosahedralGrothendieck.theorem3_classical_lhv_bound": 4,
+      "IcosahedralGrothendieck.theorem3_classical_lhv_attained_and_crossover": 2,
+      "IcosahedralGrothendieck.theorem3_icosahedral52_classical_exact": 0,
+      "IcosahedralGrothendieck.theorem4_planar_witness_attained": 2,
+      "IcosahedralGrothendieck.theorem4_bifurcation_at_sqrt2_sub_one": 1,
+      "IcosahedralGrothendieck.theorem4_degree6_ceiling": 0,
+      "IcosahedralGrothendieck.theorem4_planar_witness_suboptimal_at_3_10": 0,
+      "IcosahedralGrothendieck.rotBy_self": 2,
+      "IcosahedralGrothendieck.rotBy_unitVec2": 4,
+      "IcosahedralGrothendieck.rotBy_dot2": 4,
+      "IcosahedralGrothendieck.uWit_unitVec3": 1,
+      "IcosahedralGrothendieck.theorem5_uWit_quantum3_exact": 0,
+      "IcosahedralGrothendieck.theorem5_icosahedral52_planar_bound": 4,
+      "IcosahedralGrothendieck.theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq": 0,
+      "IcosahedralGrothendieck.theorem5_kg3to2_supremum_lower": 0,
+      "IcosahedralGrothendieck.theorem6_chsh_planar_ratio_sqrt2": 0,
+      "IcosahedralGrothendieck.theorem6_strict_submultiplicativity_gap": 2,
+      "IcosahedralGrothendieck.theorem7_unsharp_three_tier_hierarchy": 13
+    },
+    "nonvacuity": {
+      "IcosahedralGrothendieck.pauliObs_conjTranspose": "∃ (u : Fin 3 → ℝ), True",
+      "IcosahedralGrothendieck.pauliObs_trace": "∃ (u : Fin 3 → ℝ), True",
+      "IcosahedralGrothendieck.pauliObs_sq": "∃ (u : Fin 3 → ℝ) (_ : IcosahedralGrothendieck.unitVec3 u), True",
+      "IcosahedralGrothendieck.theorem1_pauliObs_real_iff": "∃ (u : Fin 3 → ℝ), True",
+      "IcosahedralGrothendieck.wernerState_trace": "∃ (V : ℝ), True",
+      "IcosahedralGrothendieck.wernerState_conjTranspose": "∃ (V : ℝ), True",
+      "IcosahedralGrothendieck.theorem1_wernerState_posSemidef_iff": "∃ (V : ℝ), True",
+      "IcosahedralGrothendieck.theorem1_werner_pauli_born_trace": "∃ (V : ℝ) (u : Fin 3 → ℝ) (v : Fin 3 → ℝ), True",
+      "IcosahedralGrothendieck.unsharp_werner_pauli_born_trace": "∃ (V : ℝ) (ηA : ℝ) (ηB : ℝ) (u : Fin 3 → ℝ) (v : Fin 3 → ℝ), True",
+      "IcosahedralGrothendieck.wernerBellCorr_eq_quantum3": "∃ (m : ℕ) (n : ℕ) (M : Matrix (Fin m) (Fin n) ℝ) (V : ℝ) (u : Fin m → Fin 3 → ℝ) (v : Fin n → Fin 3 → ℝ), True",
+      "IcosahedralGrothendieck.unsharpWernerBellCorr_eq_quantum3": "∃ (m : ℕ) (n : ℕ) (M : Matrix (Fin m) (Fin n) ℝ) (V : ℝ) (ηA : ℝ) (ηB : ℝ) (u : Fin m → Fin 3 → ℝ) (v : Fin n → Fin 3 → ℝ), True",
+      "IcosahedralGrothendieck.coplanar_quantum3_le_planarBound": "∃ (m : ℕ) (n : ℕ) (M : Matrix (Fin m) (Fin n) ℝ) (B₂ : ℝ) (_ : IcosahedralGrothendieck.HasPlanarBound M B₂) (u : Fin m → Fin 3 → ℝ) (v : Fin n → Fin 3 → ℝ) (_ : ∀ (i : Fin m), IcosahedralGrothendieck.unitVec3 (u i)) (_ : ∀ (j : Fin n), IcosahedralGrothendieck.unitVec3 (v j)) (_ : IcosahedralGrothendieck.AreCoplanarInR3 u v), True",
+      "IcosahedralGrothendieck.real_pauli_areCoplanar": "∃ (m : ℕ) (n : ℕ) (u : Fin m → Fin 3 → ℝ) (v : Fin n → Fin 3 → ℝ) (_ : ∀ (i : Fin m) (k l : Fin 2), (IcosahedralGrothendieck.pauliObs (u i) k l).im = 0) (_ : ∀ (j : Fin n) (k l : Fin 2), (IcosahedralGrothendieck.pauliObs (v j) k l).im = 0), True",
+      "IcosahedralGrothendieck.theorem1_complex_over_real_witness": "∃ (m : ℕ) (n : ℕ) (M : Matrix (Fin m) (Fin n) ℝ) (B₂ : ℝ) (V : ℝ) (_ : 0 < V) (_ : IcosahedralGrothendieck.HasPlanarBound M B₂) (u : Fin m → Fin 3 → ℝ) (v : Fin n → Fin 3 → ℝ) (_ : ∀ (i : Fin m), IcosahedralGrothendieck.unitVec3 (u i)) (_ : ∀ (j : Fin n), IcosahedralGrothendieck.unitVec3 (v j)) (_ : B₂ < IcosahedralGrothendieck.quantum3BellVal M u v), True",
+      "IcosahedralGrothendieck.seidelS_transpose": "True",
+      "IcosahedralGrothendieck.seidelS_sq": "True",
+      "IcosahedralGrothendieck.theorem2_matrix_square_identity": "∃ (μ : ℝ), True",
+      "IcosahedralGrothendieck.theorem2_universal_tsirelson_upper": "∃ (d : ℕ) (μ : ℝ) (_ : 0 ≤ μ) (u : Fin 6 → Fin d → ℝ) (v : Fin 6 → Fin d → ℝ) (_ : ∀ (i : Fin 6), IcosahedralGrothendieck.unitVecD (u i)) (_ : ∀ (j : Fin 6), IcosahedralGrothendieck.unitVecD (v j)), True",
+      "IcosahedralGrothendieck.theorem2_universal_tsirelson_attained": "∃ (d : ℕ) (_ : 3 ≤ d) (μ : ℝ), True",
+      "IcosahedralGrothendieck.theorem2_spatial_tsirelson_bound": "∃ (μ : ℝ) (_ : 0 ≤ μ) (u : Fin 6 → Fin 3 → ℝ) (v : Fin 6 → Fin 3 → ℝ) (_ : ∀ (i : Fin 6), IcosahedralGrothendieck.unitVec3 (u i)) (_ : ∀ (j : Fin 6), IcosahedralGrothendieck.unitVec3 (v j)), True",
+      "IcosahedralGrothendieck.theorem3_classical_lhv_bound": "∃ (μ : ℝ) (_ : 0 ≤ μ) (a : Fin 6 → Bool) (b : Fin 6 → Bool), True",
+      "IcosahedralGrothendieck.theorem3_classical_lhv_attained_and_crossover": "∃ (μ : ℝ) (_ : 0 ≤ μ), True",
+      "IcosahedralGrothendieck.theorem3_icosahedral52_classical_exact": "True",
+      "IcosahedralGrothendieck.theorem4_planar_witness_attained": "∃ (μ : ℝ) (_ : 0 ≤ μ), True",
+      "IcosahedralGrothendieck.theorem4_bifurcation_at_sqrt2_sub_one": "∃ (μ : ℝ), True",
+      "IcosahedralGrothendieck.theorem4_degree6_ceiling": "True",
+      "IcosahedralGrothendieck.theorem4_planar_witness_suboptimal_at_3_10": "True",
+      "IcosahedralGrothendieck.rotBy_self": "∃ (c : Fin 2 → ℝ) (_ : IcosahedralGrothendieck.unitVec2 c), True",
+      "IcosahedralGrothendieck.rotBy_unitVec2": "∃ (c : Fin 2 → ℝ) (w : Fin 2 → ℝ) (_ : IcosahedralGrothendieck.unitVec2 c) (_ : IcosahedralGrothendieck.unitVec2 w), True",
+      "IcosahedralGrothendieck.rotBy_dot2": "∃ (c : Fin 2 → ℝ) (w : Fin 2 → ℝ) (z : Fin 2 → ℝ) (_ : IcosahedralGrothendieck.unitVec2 c), True",
+      "IcosahedralGrothendieck.uWit_unitVec3": "∃ (i : Fin 6), True",
+      "IcosahedralGrothendieck.theorem5_uWit_quantum3_exact": "True",
+      "IcosahedralGrothendieck.theorem5_icosahedral52_planar_bound": "∃ (a : Fin 6 → Fin 2 → ℝ) (b : Fin 6 → Fin 2 → ℝ) (_ : ∀ (i : Fin 6), IcosahedralGrothendieck.unitVec2 (a i)) (_ : ∀ (j : Fin 6), IcosahedralGrothendieck.unitVec2 (b j)), True",
+      "IcosahedralGrothendieck.theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq": "True",
+      "IcosahedralGrothendieck.theorem5_kg3to2_supremum_lower": "True",
+      "IcosahedralGrothendieck.theorem6_chsh_planar_ratio_sqrt2": "True",
+      "IcosahedralGrothendieck.theorem6_strict_submultiplicativity_gap": "∃ (K3 : ℝ) (_ : K3 ≤ 1455 / 1000), True",
+      "IcosahedralGrothendieck.theorem7_unsharp_three_tier_hierarchy": "∃ (V : ℝ) (ηA : ℝ) (ηB : ℝ) (_ : 0 ≤ V) (_ : V ≤ 1) (_ : 0 ≤ ηA) (_ : ηA ≤ 1) (_ : 0 ≤ ηB) (_ : ηB ≤ 1) (u : Fin 6 → Fin 3 → ℝ) (v : Fin 6 → Fin 3 → ℝ) (_ : ∀ (i : Fin 6), IcosahedralGrothendieck.unitVec3 (u i)) (_ : ∀ (j : Fin 6), IcosahedralGrothendieck.unitVec3 (v j)), True"
+    },
+    "witnesses": {
+      "IcosahedralGrothendieck.coplanar_quantum3_le_planarBound": [
+        "IcosahedralGrothendieck.Sanity.coplanar_quantum3_le_planarBound_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.pauliObs_conjTranspose": [
+        "IcosahedralGrothendieck.Sanity.pauliObs_conjTranspose_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.pauliObs_trace_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.theorem1_pauliObs_real_iff_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.pauliObs_sq": [
+        "IcosahedralGrothendieck.Sanity.pauliObs_sq_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.pauliObs_trace": [
+        "IcosahedralGrothendieck.Sanity.pauliObs_conjTranspose_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.pauliObs_trace_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.theorem1_pauliObs_real_iff_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.real_pauli_areCoplanar": [
+        "IcosahedralGrothendieck.Sanity.real_pauli_areCoplanar_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.rotBy_dot2": [
+        "IcosahedralGrothendieck.Sanity.rotBy_dot2_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.rotBy_self": [
+        "IcosahedralGrothendieck.Sanity.rotBy_self_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.rotBy_unitVec2": [
+        "IcosahedralGrothendieck.Sanity.rotBy_unitVec2_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.seidelS_sq": [],
+      "IcosahedralGrothendieck.seidelS_transpose": [],
+      "IcosahedralGrothendieck.theorem1_complex_over_real_witness": [
+        "IcosahedralGrothendieck.Sanity.theorem1_complex_over_real_witness_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.theorem1_pauliObs_real_iff": [
+        "IcosahedralGrothendieck.Sanity.pauliObs_conjTranspose_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.pauliObs_trace_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.theorem1_pauliObs_real_iff_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.theorem1_wernerState_posSemidef_iff": [
+        "IcosahedralGrothendieck.Sanity.theorem1_wernerState_posSemidef_iff_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.theorem2_matrix_square_identity_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.theorem4_bifurcation_at_sqrt2_sub_one_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.wernerState_conjTranspose_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.wernerState_trace_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.theorem1_werner_pauli_born_trace": [
+        "IcosahedralGrothendieck.Sanity.theorem1_werner_pauli_born_trace_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.theorem2_matrix_square_identity": [
+        "IcosahedralGrothendieck.Sanity.theorem1_wernerState_posSemidef_iff_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.theorem2_matrix_square_identity_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.theorem4_bifurcation_at_sqrt2_sub_one_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.wernerState_conjTranspose_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.wernerState_trace_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.theorem2_spatial_tsirelson_bound": [
+        "IcosahedralGrothendieck.Sanity.theorem2_spatial_tsirelson_bound_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.theorem2_universal_tsirelson_attained": [
+        "IcosahedralGrothendieck.Sanity.theorem2_universal_tsirelson_attained_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.theorem2_universal_tsirelson_upper": [
+        "IcosahedralGrothendieck.Sanity.theorem2_universal_tsirelson_upper_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.theorem3_classical_lhv_attained_and_crossover": [
+        "IcosahedralGrothendieck.Sanity.theorem3_classical_lhv_attained_and_crossover_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.theorem4_planar_witness_attained_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.theorem3_classical_lhv_bound": [
+        "IcosahedralGrothendieck.Sanity.theorem3_classical_lhv_bound_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.theorem3_icosahedral52_classical_exact": [],
+      "IcosahedralGrothendieck.theorem4_bifurcation_at_sqrt2_sub_one": [
+        "IcosahedralGrothendieck.Sanity.theorem1_wernerState_posSemidef_iff_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.theorem2_matrix_square_identity_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.theorem4_bifurcation_at_sqrt2_sub_one_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.wernerState_conjTranspose_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.wernerState_trace_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.theorem4_degree6_ceiling": [],
+      "IcosahedralGrothendieck.theorem4_planar_witness_attained": [
+        "IcosahedralGrothendieck.Sanity.theorem3_classical_lhv_attained_and_crossover_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.theorem4_planar_witness_attained_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.theorem4_planar_witness_suboptimal_at_3_10": [],
+      "IcosahedralGrothendieck.theorem5_icosahedral52_planar_bound": [
+        "IcosahedralGrothendieck.Sanity.theorem5_icosahedral52_planar_bound_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq": [],
+      "IcosahedralGrothendieck.theorem5_kg3to2_supremum_lower": [],
+      "IcosahedralGrothendieck.theorem5_uWit_quantum3_exact": [],
+      "IcosahedralGrothendieck.theorem6_chsh_planar_ratio_sqrt2": [],
+      "IcosahedralGrothendieck.theorem6_strict_submultiplicativity_gap": [
+        "IcosahedralGrothendieck.Sanity.theorem6_strict_submultiplicativity_gap_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.theorem7_unsharp_three_tier_hierarchy": [
+        "IcosahedralGrothendieck.Sanity.theorem7_unsharp_three_tier_hierarchy_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.uWit_unitVec3": [
+        "IcosahedralGrothendieck.Sanity.uWit_unitVec3_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.unsharpWernerBellCorr_eq_quantum3": [
+        "IcosahedralGrothendieck.Sanity.unsharpWernerBellCorr_eq_quantum3_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.unsharp_werner_pauli_born_trace": [
+        "IcosahedralGrothendieck.Sanity.unsharp_werner_pauli_born_trace_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.wernerBellCorr_eq_quantum3": [
+        "IcosahedralGrothendieck.Sanity.wernerBellCorr_eq_quantum3_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.wernerState_conjTranspose": [
+        "IcosahedralGrothendieck.Sanity.theorem1_wernerState_posSemidef_iff_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.theorem2_matrix_square_identity_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.theorem4_bifurcation_at_sqrt2_sub_one_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.wernerState_conjTranspose_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.wernerState_trace_nonvacuous"
+      ],
+      "IcosahedralGrothendieck.wernerState_trace": [
+        "IcosahedralGrothendieck.Sanity.theorem1_wernerState_posSemidef_iff_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.theorem2_matrix_square_identity_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.theorem4_bifurcation_at_sqrt2_sub_one_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.wernerState_conjTranspose_nonvacuous",
+        "IcosahedralGrothendieck.Sanity.wernerState_trace_nonvacuous"
+      ]
+    },
+    "surface": [
+      "IcosahedralGrothendieck.pauliObs",
+      "IcosahedralGrothendieck.unitVec3",
+      "IcosahedralGrothendieck.wernerState",
+      "IcosahedralGrothendieck.singletProj",
+      "IcosahedralGrothendieck.dot3",
+      "IcosahedralGrothendieck.kron2",
+      "IcosahedralGrothendieck.unsharpPauliObs",
+      "IcosahedralGrothendieck.quantum3BellVal",
+      "IcosahedralGrothendieck.wernerBellCorr",
+      "IcosahedralGrothendieck.unsharpWernerBellCorr",
+      "IcosahedralGrothendieck.AreCoplanarInR3",
+      "IcosahedralGrothendieck.HasPlanarBound",
+      "IcosahedralGrothendieck.quantum2BellVal",
+      "IcosahedralGrothendieck.dot2",
+      "IcosahedralGrothendieck.unitVec2",
+      "IcosahedralGrothendieck.seidelS",
+      "IcosahedralGrothendieck.icosahedralBellMat",
+      "IcosahedralGrothendieck.quantumDBellVal",
+      "IcosahedralGrothendieck.dotD",
+      "IcosahedralGrothendieck.unitVecD",
+      "IcosahedralGrothendieck.classicalBellVal",
+      "IcosahedralGrothendieck.signVal",
+      "IcosahedralGrothendieck.HasClassicalBound",
+      "IcosahedralGrothendieck.icosahedral52Mat",
+      "IcosahedralGrothendieck.planarWitnessCurve",
+      "IcosahedralGrothendieck.icoDegree6Poly",
+      "IcosahedralGrothendieck.rotBy",
+      "IcosahedralGrothendieck.uWit",
+      "IcosahedralGrothendieck.kg3to2",
+      "IcosahedralGrothendieck.sdp2",
+      "IcosahedralGrothendieck.sdp3",
+      "IcosahedralGrothendieck.kgFixed3to2",
+      "IcosahedralGrothendieck.chshMat",
+      "IcosahedralGrothendieck.kg2",
+      "IcosahedralGrothendieck.sdp1"
+    ],
+    "domain_model_surface": [
+      "IcosahedralGrothendieck.pauliObs",
+      "IcosahedralGrothendieck.unitVec3",
+      "IcosahedralGrothendieck.wernerState",
+      "IcosahedralGrothendieck.singletProj",
+      "IcosahedralGrothendieck.dot3",
+      "IcosahedralGrothendieck.kron2",
+      "IcosahedralGrothendieck.unsharpPauliObs",
+      "IcosahedralGrothendieck.quantum3BellVal",
+      "IcosahedralGrothendieck.wernerBellCorr",
+      "IcosahedralGrothendieck.unsharpWernerBellCorr",
+      "IcosahedralGrothendieck.AreCoplanarInR3",
+      "IcosahedralGrothendieck.HasPlanarBound",
+      "IcosahedralGrothendieck.quantum2BellVal",
+      "IcosahedralGrothendieck.dot2",
+      "IcosahedralGrothendieck.unitVec2",
+      "IcosahedralGrothendieck.seidelS",
+      "IcosahedralGrothendieck.icosahedralBellMat",
+      "IcosahedralGrothendieck.quantumDBellVal",
+      "IcosahedralGrothendieck.dotD",
+      "IcosahedralGrothendieck.unitVecD",
+      "IcosahedralGrothendieck.classicalBellVal",
+      "IcosahedralGrothendieck.signVal",
+      "IcosahedralGrothendieck.HasClassicalBound",
+      "IcosahedralGrothendieck.icosahedral52Mat",
+      "IcosahedralGrothendieck.planarWitnessCurve",
+      "IcosahedralGrothendieck.icoDegree6Poly",
+      "IcosahedralGrothendieck.rotBy",
+      "IcosahedralGrothendieck.uWit",
+      "IcosahedralGrothendieck.kg3to2",
+      "IcosahedralGrothendieck.sdp2",
+      "IcosahedralGrothendieck.sdp3",
+      "IcosahedralGrothendieck.kgFixed3to2",
+      "IcosahedralGrothendieck.chshMat",
+      "IcosahedralGrothendieck.kg2",
+      "IcosahedralGrothendieck.sdp1"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "IcosahedralGrothendieck.kg2",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "IcosahedralGrothendieck.kg2",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "IcosahedralGrothendieck.kg3to2",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "IcosahedralGrothendieck.kg3to2",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "IcosahedralGrothendieck.kgFixed3to2",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "IcosahedralGrothendieck.kgFixed3to2",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "IcosahedralGrothendieck.planarWitnessCurve",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "IcosahedralGrothendieck.planarWitnessCurve",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "IcosahedralGrothendieck.sdp1",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "IcosahedralGrothendieck.sdp2",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "IcosahedralGrothendieck.sdp3",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "IcosahedralGrothendieck.singletProj",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "IcosahedralGrothendieck.theorem1_wernerState_posSemidef_iff",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "IcosahedralGrothendieck.theorem2_matrix_square_identity",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "IcosahedralGrothendieck.theorem2_matrix_square_identity",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "IcosahedralGrothendieck.theorem2_spatial_tsirelson_bound",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "IcosahedralGrothendieck.theorem2_universal_tsirelson_attained",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "IcosahedralGrothendieck.theorem2_universal_tsirelson_upper",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "IcosahedralGrothendieck.theorem3_classical_lhv_attained_and_crossover",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "IcosahedralGrothendieck.theorem4_bifurcation_at_sqrt2_sub_one",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "IcosahedralGrothendieck.theorem4_bifurcation_at_sqrt2_sub_one",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "IcosahedralGrothendieck.theorem4_degree6_ceiling",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "IcosahedralGrothendieck.theorem4_planar_witness_suboptimal_at_3_10",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "IcosahedralGrothendieck.theorem5_icosahedral52_planar_bound",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "IcosahedralGrothendieck.theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "IcosahedralGrothendieck.theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "IcosahedralGrothendieck.theorem5_kg3to2_supremum_lower",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "IcosahedralGrothendieck.theorem5_kg3to2_supremum_lower",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "IcosahedralGrothendieck.theorem5_uWit_quantum3_exact",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "IcosahedralGrothendieck.theorem6_chsh_planar_ratio_sqrt2",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "IcosahedralGrothendieck.theorem6_strict_submultiplicativity_gap",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "IcosahedralGrothendieck.theorem7_unsharp_three_tier_hierarchy",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "IcosahedralGrothendieck.theorem7_unsharp_three_tier_hierarchy",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "IcosahedralGrothendieck.uWit",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "IcosahedralGrothendieck.wernerState",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IcosahedralGrothendieck.Sanity.theorem1_pauliObs_real_iff_nonvacuous",
+        "statement": "∃ (_u : Fin 3 → ℝ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.unitVec2"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.rotBy_self_nonvacuous",
+        "statement": "∃ (c : Fin 2 → ℝ) (_ : IcosahedralGrothendieck.unitVec2 c), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.rotBy"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.rotBy_pos",
+        "statement": "IcosahedralGrothendieck.rotBy ![0, 1] ![0, 1] = ![1, 0]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.unsharpPauliObs"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.unsharpPauliObs_neg",
+        "statement": "IcosahedralGrothendieck.unsharpPauliObs 0 ![0, 0, 1] 0 0 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.quantum3BellVal",
+          "IcosahedralGrothendieck.chshMat"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.quantum3BellVal_pos",
+        "statement": "IcosahedralGrothendieck.quantum3BellVal IcosahedralGrothendieck.chshMat ![![1, 0, 0], ![1, 0, 0]] ![![1, 0, 0], ![1, 0, 0]] = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.kron2"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.kron2_neg",
+        "statement": "IcosahedralGrothendieck.kron2 1 1 0 1 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.HasPlanarBound",
+          "IcosahedralGrothendieck.chshMat"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.hasPlanarBound_neg",
+        "statement": "¬IcosahedralGrothendieck.HasPlanarBound IcosahedralGrothendieck.chshMat 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.kgFixed3to2"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.kgFixed3to2_neg",
+        "statement": "IcosahedralGrothendieck.kgFixed3to2 6 6 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.dotD"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.dotD_neg",
+        "statement": "IcosahedralGrothendieck.dotD ![1, 0] ![0, 1] ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.uWit"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.uWit_neg",
+        "statement": "IcosahedralGrothendieck.uWit 2 1 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.wernerState"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.wernerState_pos",
+        "statement": "IcosahedralGrothendieck.wernerState 1 1 1 = 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IcosahedralGrothendieck.Sanity.theorem4_bifurcation_at_sqrt2_sub_one_nonvacuous",
+        "statement": "∃ (_μ : ℝ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.unitVec2"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.rotBy_dot2_nonvacuous",
+        "statement": "∃ (c : Fin 2 → ℝ) (_w : Fin 2 → ℝ) (_z : Fin 2 → ℝ) (_ : IcosahedralGrothendieck.unitVec2 c), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.uWit"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.uWit_pos",
+        "statement": "IcosahedralGrothendieck.uWit 0 2 = 1 ∧ IcosahedralGrothendieck.uWit 1 0 = 25632 / 28657"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.kg3to2"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.kg3to2_pos",
+        "statement": "109336 / 100000 < IcosahedralGrothendieck.kg3to2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.kg2"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.kg2_neg",
+        "statement": "IcosahedralGrothendieck.kg2 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.signVal"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.signVal_neg",
+        "statement": "IcosahedralGrothendieck.signVal false ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.sdp3"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.sdp3_pos",
+        "statement": "IcosahedralGrothendieck.sdp3 !![1] = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.unitVec2"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.rotBy_unitVec2_nonvacuous",
+        "statement": "∃ (c : Fin 2 → ℝ) (w : Fin 2 → ℝ) (_ : IcosahedralGrothendieck.unitVec2 c) (_ : IcosahedralGrothendieck.unitVec2 w), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.seidelS"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.seidelS_pos",
+        "statement": "IcosahedralGrothendieck.seidelS 0 1 = 1 ∧ IcosahedralGrothendieck.seidelS 1 3 = -1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.rotBy"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.rotBy_neg",
+        "statement": "IcosahedralGrothendieck.rotBy ![0, 1] ![1, 0] ≠ ![1, 0]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.icoCubicT"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.icoCubicT_neg",
+        "statement": "IcosahedralGrothendieck.icoCubicT 1 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.icoDegree6Poly"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.icoDegree6Poly_pos",
+        "statement": "IcosahedralGrothendieck.icoDegree6Poly 0 = 16"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.HasPlanarBound",
+          "IcosahedralGrothendieck.icosahedral52Mat"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.hasPlanarBound_pos",
+        "statement": "IcosahedralGrothendieck.HasPlanarBound IcosahedralGrothendieck.icosahedral52Mat (226029 / 3125)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.unitVec3"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.theorem2_spatial_tsirelson_bound_nonvacuous",
+        "statement": "∃ (μ : ℝ) (_ : 0 ≤ μ) (u : Fin 6 → Fin 3 → ℝ) (v : Fin 6 → Fin 3 → ℝ) (_ : ∀ (i : Fin 6), IcosahedralGrothendieck.unitVec3 (u i)) (_ : ∀ (j : Fin 6), IcosahedralGrothendieck.unitVec3 (v j)), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.classicalBellVal",
+          "IcosahedralGrothendieck.chshMat"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.classicalBellVal_pos",
+        "statement": "IcosahedralGrothendieck.classicalBellVal IcosahedralGrothendieck.chshMat ![true, true] ![true, false] = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.wernerState"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.wernerState_neg",
+        "statement": "IcosahedralGrothendieck.wernerState 1 0 0 ≠ 1 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IcosahedralGrothendieck.Sanity.unsharp_werner_pauli_born_trace_nonvacuous",
+        "statement": "∃ (_V : ℝ) (_ηA : ℝ) (_ηB : ℝ) (_u : Fin 3 → ℝ) (_v : Fin 3 → ℝ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IcosahedralGrothendieck.Sanity.pauliObs_conjTranspose_nonvacuous",
+        "statement": "∃ (_u : Fin 3 → ℝ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.quantumDBellVal",
+          "IcosahedralGrothendieck.chshMat"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.quantumDBellVal_neg",
+        "statement": "IcosahedralGrothendieck.quantumDBellVal IcosahedralGrothendieck.chshMat ![![1], ![-1]] ![![1], ![-1]] ≠ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.sdp2"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.sdp2_neg",
+        "statement": "IcosahedralGrothendieck.sdp2 !![1] ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IcosahedralGrothendieck.Sanity.unsharpWernerBellCorr_eq_quantum3_nonvacuous",
+        "statement": "∃ (m : ℕ) (n : ℕ) (_M : Matrix (Fin m) (Fin n) ℝ) (_V : ℝ) (_ηA : ℝ) (_ηB : ℝ) (_u : Fin m → Fin 3 → ℝ) (_v : Fin n → Fin 3 → ℝ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.pauliObs"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.pauliObs_pos",
+        "statement": "IcosahedralGrothendieck.pauliObs ![0, 0, 1] 0 0 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.unitVec2"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.unitVec2_pos",
+        "statement": "IcosahedralGrothendieck.unitVec2 ![3 / 5, 4 / 5]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.HasClassicalBound",
+          "IcosahedralGrothendieck.chshMat"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.hasClassicalBound_neg",
+        "statement": "¬IcosahedralGrothendieck.HasClassicalBound IcosahedralGrothendieck.chshMat 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.singletProj"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.singletProj_pos",
+        "statement": "IcosahedralGrothendieck.singletProj 1 2 = -(1 / 2)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.HasClassicalBound",
+          "IcosahedralGrothendieck.chshMat"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.hasClassicalBound_pos",
+        "statement": "IcosahedralGrothendieck.HasClassicalBound IcosahedralGrothendieck.chshMat 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.unitVecD"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.unitVecD_pos",
+        "statement": "IcosahedralGrothendieck.unitVecD ![1, 0, 0, 0]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.dot3"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.dot3_neg",
+        "statement": "IcosahedralGrothendieck.dot3 ![1, 0, 0] ![0, 1, 0] ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.pauliObs"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.pauliObs_neg",
+        "statement": "(IcosahedralGrothendieck.pauliObs ![0, 1, 0] 0 1).im ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.unsharpPauliObs"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.unsharpPauliObs_pos",
+        "statement": "IcosahedralGrothendieck.unsharpPauliObs (1 / 2) ![0, 0, 1] 0 0 = 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.HasPlanarBound",
+          "IcosahedralGrothendieck.unitVec3",
+          "IcosahedralGrothendieck.AreCoplanarInR3"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.coplanar_quantum3_le_planarBound_nonvacuous",
+        "statement": "∃ (m : ℕ) (n : ℕ) (M : Matrix (Fin m) (Fin n) ℝ) (B₂ : ℝ) (_ : IcosahedralGrothendieck.HasPlanarBound M B₂) (u : Fin m → Fin 3 → ℝ) (v : Fin n → Fin 3 → ℝ) (_ : ∀ (i : Fin m), IcosahedralGrothendieck.unitVec3 (u i)) (_ : ∀ (j : Fin n), IcosahedralGrothendieck.unitVec3 (v j)) (_ : IcosahedralGrothendieck.AreCoplanarInR3 u v), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.classicalBellVal",
+          "IcosahedralGrothendieck.chshMat"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.classicalBellVal_neg",
+        "statement": "IcosahedralGrothendieck.classicalBellVal IcosahedralGrothendieck.chshMat ![true, true] ![true, true] ≠ 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IcosahedralGrothendieck.Sanity.theorem1_wernerState_posSemidef_iff_nonvacuous",
+        "statement": "∃ (_V : ℝ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.unitVec2"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.theorem5_icosahedral52_planar_bound_nonvacuous",
+        "statement": "∃ (a : Fin 6 → Fin 2 → ℝ) (b : Fin 6 → Fin 2 → ℝ) (_ : ∀ (i : Fin 6), IcosahedralGrothendieck.unitVec2 (a i)) (_ : ∀ (j : Fin 6), IcosahedralGrothendieck.unitVec2 (b j)), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.seidelS"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.seidelS_neg",
+        "statement": "IcosahedralGrothendieck.seidelS 0 0 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IcosahedralGrothendieck.Sanity.theorem2_matrix_square_identity_nonvacuous",
+        "statement": "∃ (_μ : ℝ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.AreCoplanarInR3"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.areCoplanarInR3_pos",
+        "statement": "IcosahedralGrothendieck.AreCoplanarInR3 ![![1, 0, 0], ![0, 0, 1]] ![![1, 0, 0], ![0, 0, 1]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IcosahedralGrothendieck.Sanity.wernerState_conjTranspose_nonvacuous",
+        "statement": "∃ (_V : ℝ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.sdp1"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.sdp1_pos",
+        "statement": "IcosahedralGrothendieck.sdp1 !![1] = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.sdp1"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.sdp1_neg",
+        "statement": "IcosahedralGrothendieck.sdp1 !![1] ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.kg2"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.kg2_pos",
+        "statement": "0 < IcosahedralGrothendieck.kg2"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IcosahedralGrothendieck.Sanity.uWit_unitVec3_nonvacuous",
+        "statement": "∃ (_i : Fin 6), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.kron2"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.kron2_pos",
+        "statement": "IcosahedralGrothendieck.kron2 1 1 0 0 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IcosahedralGrothendieck.Sanity.theorem3_classical_lhv_attained_and_crossover_nonvacuous",
+        "statement": "∃ (μ : ℝ) (_ : 0 ≤ μ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.quantumDBellVal",
+          "IcosahedralGrothendieck.chshMat"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.quantumDBellVal_pos",
+        "statement": "IcosahedralGrothendieck.quantumDBellVal IcosahedralGrothendieck.chshMat ![![1], ![1]] ![![1], ![1]] = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IcosahedralGrothendieck.Sanity.pauliObs_trace_nonvacuous",
+        "statement": "∃ (_u : Fin 3 → ℝ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IcosahedralGrothendieck.Sanity.theorem6_strict_submultiplicativity_gap_nonvacuous",
+        "statement": "∃ (K3 : ℝ) (_ : K3 ≤ 1455 / 1000), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.dot3"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.dot3_pos",
+        "statement": "IcosahedralGrothendieck.dot3 ![1, 2, 3] ![4, 5, 6] = 32"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.dot2"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.dot2_pos",
+        "statement": "IcosahedralGrothendieck.dot2 ![2, 3] ![4, 5] = 23"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.icosahedral52Mat"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.icosahedral52Mat_neg",
+        "statement": "IcosahedralGrothendieck.icosahedral52Mat 1 3 ≠ 5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.icosahedralBellMat"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.icosahedralBellMat_neg",
+        "statement": "IcosahedralGrothendieck.icosahedralBellMat 0 0 0 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.kg3to2"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.kg3to2_neg",
+        "statement": "IcosahedralGrothendieck.kg3to2 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.signVal"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.signVal_pos",
+        "statement": "IcosahedralGrothendieck.signVal true = 1 ∧ IcosahedralGrothendieck.signVal false = -1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.wernerBellCorr",
+          "IcosahedralGrothendieck.chshMat"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.wernerBellCorr_neg",
+        "statement": "IcosahedralGrothendieck.wernerBellCorr IcosahedralGrothendieck.chshMat 0 ![![0, 0, 1], ![0, 0, 1]] ![![0, 0, -1], ![0, 0, -1]] ≠ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.icoDegree6Poly"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.icoDegree6Poly_neg",
+        "statement": "IcosahedralGrothendieck.icoDegree6Poly 1 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.sdp3"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.sdp3_neg",
+        "statement": "IcosahedralGrothendieck.sdp3 !![1] ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.AreCoplanarInR3",
+          "IcosahedralGrothendieck.uWit"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.areCoplanarInR3_neg",
+        "statement": "¬IcosahedralGrothendieck.AreCoplanarInR3 IcosahedralGrothendieck.uWit IcosahedralGrothendieck.uWit"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.unitVecD"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.theorem2_universal_tsirelson_upper_nonvacuous",
+        "statement": "∃ (d : ℕ) (μ : ℝ) (_ : 0 ≤ μ) (u : Fin 6 → Fin d → ℝ) (v : Fin 6 → Fin d → ℝ) (_ : ∀ (i : Fin 6), IcosahedralGrothendieck.unitVecD (u i)) (_ : ∀ (j : Fin 6), IcosahedralGrothendieck.unitVecD (v j)), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.HasPlanarBound",
+          "IcosahedralGrothendieck.unitVec3",
+          "IcosahedralGrothendieck.quantum3BellVal"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.theorem1_complex_over_real_witness_nonvacuous",
+        "statement": "∃ (m : ℕ) (n : ℕ) (M : Matrix (Fin m) (Fin n) ℝ) (B₂ : ℝ) (V : ℝ) (_ : 0 < V) (_ : IcosahedralGrothendieck.HasPlanarBound M B₂) (u : Fin m → Fin 3 → ℝ) (v : Fin n → Fin 3 → ℝ) (_ : ∀ (i : Fin m), IcosahedralGrothendieck.unitVec3 (u i)) (_ : ∀ (j : Fin n), IcosahedralGrothendieck.unitVec3 (v j)) (_ : B₂ < IcosahedralGrothendieck.quantum3BellVal M u v), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IcosahedralGrothendieck.Sanity.theorem2_universal_tsirelson_attained_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 3 ≤ d) (_μ : ℝ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.icosahedralBellMat"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.icosahedralBellMat_pos",
+        "statement": "IcosahedralGrothendieck.icosahedralBellMat 3 0 0 = 3 ∧ IcosahedralGrothendieck.icosahedralBellMat 3 0 1 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.icosahedral52Mat"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.icosahedral52Mat_pos",
+        "statement": "IcosahedralGrothendieck.icosahedral52Mat 0 0 = 2 ∧ IcosahedralGrothendieck.icosahedral52Mat 0 1 = 5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IcosahedralGrothendieck.Sanity.theorem1_werner_pauli_born_trace_nonvacuous",
+        "statement": "∃ (_V : ℝ) (_u : Fin 3 → ℝ) (_v : Fin 3 → ℝ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IcosahedralGrothendieck.Sanity.wernerBellCorr_eq_quantum3_nonvacuous",
+        "statement": "∃ (m : ℕ) (n : ℕ) (_M : Matrix (Fin m) (Fin n) ℝ) (_V : ℝ) (_u : Fin m → Fin 3 → ℝ) (_v : Fin n → Fin 3 → ℝ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.planarWitnessCurve"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.planarWitnessCurve_neg",
+        "statement": "IcosahedralGrothendieck.planarWitnessCurve 0 ≠ 12"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.unitVec3"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.unitVec3_neg",
+        "statement": "¬IcosahedralGrothendieck.unitVec3 ![1, 1, 1]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.chshMat"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.chshMat_neg",
+        "statement": "IcosahedralGrothendieck.chshMat 1 1 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.unitVec3"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.theorem7_unsharp_three_tier_hierarchy_nonvacuous",
+        "statement": "∃ (V : ℝ) (ηA : ℝ) (ηB : ℝ) (_ : 0 ≤ V) (_ : V ≤ 1) (_ : 0 ≤ ηA) (_ : ηA ≤ 1) (_ : 0 ≤ ηB) (_ : ηB ≤ 1) (u : Fin 6 → Fin 3 → ℝ) (v : Fin 6 → Fin 3 → ℝ) (_ : ∀ (i : Fin 6), IcosahedralGrothendieck.unitVec3 (u i)) (_ : ∀ (j : Fin 6), IcosahedralGrothendieck.unitVec3 (v j)), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.singletProj"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.singletProj_neg",
+        "statement": "IcosahedralGrothendieck.singletProj 0 0 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.unsharpWernerBellCorr",
+          "IcosahedralGrothendieck.chshMat"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.unsharpWernerBellCorr_pos",
+        "statement": "IcosahedralGrothendieck.unsharpWernerBellCorr IcosahedralGrothendieck.chshMat 1 (1 / 2) 1 ![![0, 0, 1], ![0, 0, 1]] ![![0, 0, -1], ![0, 0, -1]] = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IcosahedralGrothendieck.Sanity.theorem4_planar_witness_attained_nonvacuous",
+        "statement": "∃ (μ : ℝ) (_ : 0 ≤ μ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IcosahedralGrothendieck.Sanity.theorem3_classical_lhv_bound_nonvacuous",
+        "statement": "∃ (μ : ℝ) (_ : 0 ≤ μ) (_a : Fin 6 → Bool) (_b : Fin 6 → Bool), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.quantum2BellVal",
+          "IcosahedralGrothendieck.chshMat"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.quantum2BellVal_neg",
+        "statement": "IcosahedralGrothendieck.quantum2BellVal IcosahedralGrothendieck.chshMat ![![1, 0], ![0, 1]] ![![1, 0], ![0, 1]] ≠ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.unitVec3"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.unitVec3_pos",
+        "statement": "IcosahedralGrothendieck.unitVec3 ![0, 0, 1]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.icoCubicT"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.icoCubicT_pos",
+        "statement": "IcosahedralGrothendieck.icoCubicT 0 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.pauliObs"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.real_pauli_areCoplanar_nonvacuous",
+        "statement": "∃ (m : ℕ) (n : ℕ) (u : Fin m → Fin 3 → ℝ) (v : Fin n → Fin 3 → ℝ) (_ : ∀ (i : Fin m) (k l : Fin 2), (IcosahedralGrothendieck.pauliObs (u i) k l).im = 0) (_ : ∀ (j : Fin n) (k l : Fin 2), (IcosahedralGrothendieck.pauliObs (v j) k l).im = 0), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.wernerBellCorr",
+          "IcosahedralGrothendieck.chshMat"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.wernerBellCorr_pos",
+        "statement": "IcosahedralGrothendieck.wernerBellCorr IcosahedralGrothendieck.chshMat 1 ![![0, 0, 1], ![0, 0, 1]] ![![0, 0, -1], ![0, 0, -1]] = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.dotD"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.dotD_pos",
+        "statement": "IcosahedralGrothendieck.dotD ![1, 2] ![3, 4] = 11"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.unsharpWernerBellCorr",
+          "IcosahedralGrothendieck.chshMat"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.unsharpWernerBellCorr_neg",
+        "statement": "IcosahedralGrothendieck.unsharpWernerBellCorr IcosahedralGrothendieck.chshMat 1 0 1 ![![0, 0, 1], ![0, 0, 1]] ![![0, 0, -1], ![0, 0, -1]] ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.quantum2BellVal",
+          "IcosahedralGrothendieck.chshMat"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.quantum2BellVal_pos",
+        "statement": "IcosahedralGrothendieck.quantum2BellVal IcosahedralGrothendieck.chshMat ![![1, 0], ![1, 0]] ![![1, 0], ![1, 0]] = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.unitVecD"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.unitVecD_neg",
+        "statement": "¬IcosahedralGrothendieck.unitVecD ![1, 1, 0, 0]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.unitVec3"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.pauliObs_sq_nonvacuous",
+        "statement": "∃ (u : Fin 3 → ℝ) (_ : IcosahedralGrothendieck.unitVec3 u), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IcosahedralGrothendieck.Sanity.wernerState_trace_nonvacuous",
+        "statement": "∃ (_V : ℝ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.unitVec2"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.unitVec2_neg",
+        "statement": "¬IcosahedralGrothendieck.unitVec2 ![1, 1]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.sdp2"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.sdp2_pos",
+        "statement": "IcosahedralGrothendieck.sdp2 !![1] = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.dot2"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.dot2_neg",
+        "statement": "IcosahedralGrothendieck.dot2 ![1, 0] ![0, 1] ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.planarWitnessCurve"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.planarWitnessCurve_pos",
+        "statement": "IcosahedralGrothendieck.planarWitnessCurve 1 = 18"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.kgFixed3to2"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.kgFixed3to2_pos",
+        "statement": "109336 / 100000 < IcosahedralGrothendieck.kgFixed3to2 6 6"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IcosahedralGrothendieck.quantum3BellVal",
+          "IcosahedralGrothendieck.chshMat"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.quantum3BellVal_neg",
+        "statement": "IcosahedralGrothendieck.quantum3BellVal IcosahedralGrothendieck.chshMat ![![1, 0, 0], ![0, 1, 0]] ![![1, 0, 0], ![0, 1, 0]] ≠ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IcosahedralGrothendieck.chshMat"
+        ],
+        "name": "IcosahedralGrothendieck.Sanity.chshMat_pos",
+        "statement": "IcosahedralGrothendieck.chshMat 0 0 = 1 ∧ IcosahedralGrothendieck.chshMat 1 1 = -1"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "IcosahedralGrothendieck.Sanity.areCoplanarInR3_pos",
+        "IcosahedralGrothendieck.Sanity.chshMat_pos",
+        "IcosahedralGrothendieck.Sanity.classicalBellVal_pos",
+        "IcosahedralGrothendieck.Sanity.dot2_pos",
+        "IcosahedralGrothendieck.Sanity.dot3_pos",
+        "IcosahedralGrothendieck.Sanity.dotD_pos",
+        "IcosahedralGrothendieck.Sanity.hasClassicalBound_pos",
+        "IcosahedralGrothendieck.Sanity.hasPlanarBound_pos",
+        "IcosahedralGrothendieck.Sanity.icoDegree6Poly_pos",
+        "IcosahedralGrothendieck.Sanity.icosahedral52Mat_pos",
+        "IcosahedralGrothendieck.Sanity.icosahedralBellMat_pos",
+        "IcosahedralGrothendieck.Sanity.kg2_pos",
+        "IcosahedralGrothendieck.Sanity.kg3to2_pos",
+        "IcosahedralGrothendieck.Sanity.kgFixed3to2_pos",
+        "IcosahedralGrothendieck.Sanity.kron2_pos",
+        "IcosahedralGrothendieck.Sanity.pauliObs_pos",
+        "IcosahedralGrothendieck.Sanity.planarWitnessCurve_pos",
+        "IcosahedralGrothendieck.Sanity.quantum2BellVal_pos",
+        "IcosahedralGrothendieck.Sanity.quantum3BellVal_pos",
+        "IcosahedralGrothendieck.Sanity.quantumDBellVal_pos",
+        "IcosahedralGrothendieck.Sanity.rotBy_pos",
+        "IcosahedralGrothendieck.Sanity.sdp1_pos",
+        "IcosahedralGrothendieck.Sanity.sdp2_pos",
+        "IcosahedralGrothendieck.Sanity.sdp3_pos",
+        "IcosahedralGrothendieck.Sanity.seidelS_pos",
+        "IcosahedralGrothendieck.Sanity.signVal_pos",
+        "IcosahedralGrothendieck.Sanity.singletProj_pos",
+        "IcosahedralGrothendieck.Sanity.uWit_pos",
+        "IcosahedralGrothendieck.Sanity.unitVec2_pos",
+        "IcosahedralGrothendieck.Sanity.unitVec3_pos",
+        "IcosahedralGrothendieck.Sanity.unitVecD_pos",
+        "IcosahedralGrothendieck.Sanity.unsharpPauliObs_pos",
+        "IcosahedralGrothendieck.Sanity.unsharpWernerBellCorr_pos",
+        "IcosahedralGrothendieck.Sanity.wernerBellCorr_pos",
+        "IcosahedralGrothendieck.Sanity.wernerState_pos"
+      ],
+      "negative": [
+        "IcosahedralGrothendieck.Sanity.areCoplanarInR3_neg",
+        "IcosahedralGrothendieck.Sanity.chshMat_neg",
+        "IcosahedralGrothendieck.Sanity.classicalBellVal_neg",
+        "IcosahedralGrothendieck.Sanity.dot2_neg",
+        "IcosahedralGrothendieck.Sanity.dot3_neg",
+        "IcosahedralGrothendieck.Sanity.dotD_neg",
+        "IcosahedralGrothendieck.Sanity.hasClassicalBound_neg",
+        "IcosahedralGrothendieck.Sanity.hasPlanarBound_neg",
+        "IcosahedralGrothendieck.Sanity.icoDegree6Poly_neg",
+        "IcosahedralGrothendieck.Sanity.icosahedral52Mat_neg",
+        "IcosahedralGrothendieck.Sanity.icosahedralBellMat_neg",
+        "IcosahedralGrothendieck.Sanity.kg2_neg",
+        "IcosahedralGrothendieck.Sanity.kg3to2_neg",
+        "IcosahedralGrothendieck.Sanity.kgFixed3to2_neg",
+        "IcosahedralGrothendieck.Sanity.kron2_neg",
+        "IcosahedralGrothendieck.Sanity.pauliObs_neg",
+        "IcosahedralGrothendieck.Sanity.planarWitnessCurve_neg",
+        "IcosahedralGrothendieck.Sanity.quantum2BellVal_neg",
+        "IcosahedralGrothendieck.Sanity.quantum3BellVal_neg",
+        "IcosahedralGrothendieck.Sanity.quantumDBellVal_neg",
+        "IcosahedralGrothendieck.Sanity.rotBy_neg",
+        "IcosahedralGrothendieck.Sanity.sdp1_neg",
+        "IcosahedralGrothendieck.Sanity.sdp2_neg",
+        "IcosahedralGrothendieck.Sanity.sdp3_neg",
+        "IcosahedralGrothendieck.Sanity.seidelS_neg",
+        "IcosahedralGrothendieck.Sanity.signVal_neg",
+        "IcosahedralGrothendieck.Sanity.singletProj_neg",
+        "IcosahedralGrothendieck.Sanity.uWit_neg",
+        "IcosahedralGrothendieck.Sanity.unitVec2_neg",
+        "IcosahedralGrothendieck.Sanity.unitVec3_neg",
+        "IcosahedralGrothendieck.Sanity.unitVecD_neg",
+        "IcosahedralGrothendieck.Sanity.unsharpPauliObs_neg",
+        "IcosahedralGrothendieck.Sanity.unsharpWernerBellCorr_neg",
+        "IcosahedralGrothendieck.Sanity.wernerBellCorr_neg",
+        "IcosahedralGrothendieck.Sanity.wernerState_neg"
+      ]
+    }
+  },
+  "reader_copy_rewrites": {
+    "lake-manifest.json": {
+      "source_sha256": "132aae51f967c878edccc61716c0089a3dbbdf8e573777e57c615f7a9b9b2de8",
+      "reader_sha256": "da9f5ab1458f80db5d3430bae5bcc32df62ea02f295fc14a5f5ec22da5b524d2",
+      "reason": "manifest-name-sync"
+    }
+  }
+}

@@ -1,0 +1,1292 @@
+{
+  "schema_version": 2,
+  "target": "IcosahedralGrothendieck",
+  "spec_module": "Challenge",
+  "sources_sha256": "898ff27404b8759ad955289a26f156d1e94b3efe1ae7b67e6145ff2d138361a7",
+  "discipline": "physics",
+  "scope": "38 compared pure-kernel propositions, 11 main and 27 supporting across seven thematic groups on the 6x6 icosahedral Seidel family M_mu = S + mu*I_6 and 5S + 2I_6.",
+  "open_problems": [],
+  "external_hypotheses": [],
+  "blocking_findings": [],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.pauliObs_conjTranspose",
+      "lean_statement_sha256": "8a5a793d47cd685748f0925a34f68653099c43879c2e48bd5659273be3efd659",
+      "informal_statement": "For every vector `u : Fin 3 → ℝ`, the `2 × 2` complex Pauli matrix `pauliObs u` is Hermitian: `(pauliObs u)† = pauliObs u`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.pauliObs_conjTranspose_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C02",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.pauliObs_trace",
+      "lean_statement_sha256": "bc8cef78aeca955aeaea7ac5a73d834c085cf1381821d652b5c24827593a3aa9",
+      "informal_statement": "For every vector `u : Fin 3 → ℝ`, `pauliObs u` has trace zero: `Tr(pauliObs u) = 0`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.pauliObs_trace_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C03",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.pauliObs_sq",
+      "lean_statement_sha256": "96a79eec486b27e53c34a8b083f491be4f8fe01bd9f8f4195794045447f42e46",
+      "informal_statement": "For every Bloch unit vector `u : Fin 3 → ℝ` satisfying `unitVec3 u` (`u_0^2 + u_1^2 + u_2^2 = 1`), `pauliObs u` is an involution: `pauliObs u * pauliObs u = I_2`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.pauliObs_sq_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C04",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.theorem1_pauliObs_real_iff",
+      "lean_statement_sha256": "6de2a259f5c8e01ae21fa659afbb046d49c359aaeb04dfd95a9b540648905ff3",
+      "informal_statement": "For every vector `u : Fin 3 → ℝ`, every entry of `pauliObs u` has zero imaginary part (`∀ k l : Fin 2, (pauliObs u k l).im = 0`) if and only if `u 1 = 0`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.theorem1_pauliObs_real_iff_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C05",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.wernerState_trace",
+      "lean_statement_sha256": "9532d72580c0d75f27d6b3cc058eaf9fb59f2c621d0627304f0ef9c2ebf54b28",
+      "informal_statement": "For every real visibility parameter `V : ℝ`, the `4 × 4` two-qubit Werner matrix `wernerState V = V |ψ⁻⟩⟨ψ⁻| + ((1 - V) / 4) I_4` has unit trace: `Tr(wernerState V) = 1`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.wernerState_trace_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C06",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.wernerState_conjTranspose",
+      "lean_statement_sha256": "519fd1f08c6d8d1f224ebb22bace92a257404bdc623859442871146aaa778bfa",
+      "informal_statement": "For every real visibility parameter `V : ℝ`, `wernerState V` is Hermitian: `(wernerState V)† = wernerState V`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.wernerState_conjTranspose_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C07",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.theorem1_wernerState_posSemidef_iff",
+      "lean_statement_sha256": "bcd05d9675dea081766835d3a23b05801129a117324840b439d8d1bb42074f5d",
+      "informal_statement": "For every `V : ℝ`, the Hermitian quadratic form `∑_{i,j : Fin 4} conj(ψ_i) (wernerState V)_{ij} ψ_j` has nonnegative real part and zero imaginary part for all `ψ : Fin 4 → ℂ` if and only if `-1 / 3 ≤ V ∧ V ≤ 1`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.theorem1_wernerState_posSemidef_iff_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C08",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.theorem1_werner_pauli_born_trace",
+      "lean_statement_sha256": "2f47f4d06b833b242a7d181257297f57dc400b5460abc8af480b0bac4b3e299f",
+      "informal_statement": "For every `V : ℝ` and all `u, v : Fin 3 → ℝ`, the Born-rule trace expectation of `pauliObs u ⊗ pauliObs v` on `wernerState V` equals `Tr[(kron2 (pauliObs u) (pauliObs v)) * wernerState V] = -(V * dot3 u v)` in `ℂ`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.theorem1_werner_pauli_born_trace_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C09",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.unsharp_werner_pauli_born_trace",
+      "lean_statement_sha256": "6fc56ef5f5a63a861b17a0d0fe53687941bd098020826bf6b496346a1c3bdb61",
+      "informal_statement": "For all `V, ηA, ηB : ℝ` and `u, v : Fin 3 → ℝ`, the Born-rule trace expectation of unbiased unsharp Pauli observables `unsharpPauliObs ηA u ⊗ unsharpPauliObs ηB v` on `wernerState V` equals `-(V * ηA * ηB * dot3 u v)` in `ℂ`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.unsharp_werner_pauli_born_trace_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C10",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.wernerBellCorr_eq_quantum3",
+      "lean_statement_sha256": "bfa21cc256c1374482a1e37d08ea44eb2eaf37919d03b55f0c501939459544d7",
+      "informal_statement": "For every real `m × n` matrix `M`, visibility `V : ℝ`, and measurement arrays `u : Fin m → Fin 3 → ℝ`, `v : Fin n → Fin 3 → ℝ`, `wernerBellCorr M V u v = V * quantum3BellVal M u (fun j k => -(v j k))`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.wernerBellCorr_eq_quantum3_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C11",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.unsharpWernerBellCorr_eq_quantum3",
+      "lean_statement_sha256": "787c073a6e09b2ede001795da3afc116c8afc6b509a881f16603c3fc163495fe",
+      "informal_statement": "For every real `m × n` matrix `M`, parameters `V, ηA, ηB : ℝ`, and measurement arrays `u : Fin m → Fin 3 → ℝ`, `v : Fin n → Fin 3 → ℝ`, `unsharpWernerBellCorr M V ηA ηB u v = (V * ηA * ηB) * quantum3BellVal M u (fun j k => -(v j k))`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.unsharpWernerBellCorr_eq_quantum3_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C12",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.coplanar_quantum3_le_planarBound",
+      "lean_statement_sha256": "f87787af678b525940003e4865f8c0935014355c74b87f865e83dfa98bff94a3",
+      "informal_statement": "For every real `m × n` matrix `M` and bound `B₂ : ℝ` satisfying `HasPlanarBound M B₂`, every pair of Bloch unit-vector families `u : Fin m → Fin 3 → ℝ` and `v : Fin n → Fin 3 → ℝ` lying in a common 2D subspace of `ℝ^3` (`AreCoplanarInR3 u v`) satisfies `quantum3BellVal M u v ≤ B₂`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.coplanar_quantum3_le_planarBound_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C13",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.real_pauli_areCoplanar",
+      "lean_statement_sha256": "7790e16ed307b40697a9302708dfb470f8f699b1b76266a299ef12044fccf966",
+      "informal_statement": "For any `u : Fin m → Fin 3 → ℝ` and `v : Fin n → Fin 3 → ℝ` whose Pauli matrices `pauliObs (u i)` and `pauliObs (v j)` have zero imaginary parts in all entries, `u` and `fun j k => -(v j k)` are coplanar in `ℝ^3` (`AreCoplanarInR3 u (fun j k => -(v j k))`).",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.real_pauli_areCoplanar_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C14",
+      "is_main": true,
+      "role": "main",
+      "lean_theorem": "IcosahedralGrothendieck.theorem1_complex_over_real_witness",
+      "lean_statement_sha256": "5d30ae7c58e59cf1cbc1ebda3514eabb3caede4bf335e377135bb3c6551d3d70",
+      "informal_statement": "For every real `m × n` matrix `M`, planar bound `HasPlanarBound M B₂`, visibility `V > 0`, and Bloch unit-vector families `u : Fin m → Fin 3 → ℝ`, `v : Fin n → Fin 3 → ℝ` satisfying `B₂ < quantum3BellVal M u v`, the antipodal setting pair `(u, -v)` achieves `V * B₂ < wernerBellCorr M V u (fun j k => -(v j k))`, rules out simultaneously real Pauli observables for `(u, -v)`, and certifies `¬ AreCoplanarInR3 u v`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.theorem1_complex_over_real_witness_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C15",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.seidelS_transpose",
+      "lean_statement_sha256": "92fe05ff71ee5c0a315ada091ba7dd2f8a7be8576bf2d0ef9f50bfd234557bac",
+      "informal_statement": "The `6 × 6` 5-wheel Seidel conference matrix `seidelS` is symmetric: `seidelSᵀ = seidelS`.",
+      "nonvacuous_witness": null,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C16",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.seidelS_sq",
+      "lean_statement_sha256": "950e7818b2679017b949877b30986cd6e1b64751326e6a7417ce28d7aeaa3f27",
+      "informal_statement": "The `6 × 6` Seidel conference matrix satisfies `seidelS * seidelS = 5 • I_6`.",
+      "nonvacuous_witness": null,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C17",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.theorem2_matrix_square_identity",
+      "lean_statement_sha256": "069be053e0854fdd9ca0c5cb7a1f1b7577f49fd6fa7115b061fcd49d9e29b55e",
+      "informal_statement": "For every `μ : ℝ`, the icosahedral conference Bell matrix `icosahedralBellMat μ = seidelS + μ • I_6` satisfies the exact matrix-square identity `((√5 + μ)^2) • I_6 - (icosahedralBellMat μ)^2 = (μ / √5) • (√5 • I_6 - seidelS)^2`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.theorem2_matrix_square_identity_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C18",
+      "is_main": true,
+      "role": "main",
+      "lean_theorem": "IcosahedralGrothendieck.theorem2_universal_tsirelson_upper",
+      "lean_statement_sha256": "b75772eb41345ba3bf216e0d11daf53eb5969cfaa530c31ae0dd130438d7fc9e",
+      "informal_statement": "For every dimension `d : ℕ`, every `μ ≥ 0`, and all unit-sphere vector families `u, v : Fin 6 → Fin d → ℝ` satisfying `∀ i, unitVecD (u i)` and `∀ j, unitVecD (v j)`, `quantumDBellVal (icosahedralBellMat μ) u v ≤ 6 * (√5 + μ)`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.theorem2_universal_tsirelson_upper_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C19",
+      "is_main": true,
+      "role": "main",
+      "lean_theorem": "IcosahedralGrothendieck.theorem2_universal_tsirelson_attained",
+      "lean_statement_sha256": "4b0234f8077f20635158a0e47cd165baa0718224f19ba2f462e98372400f401d",
+      "informal_statement": "For every dimension `d ≥ 3` and every `μ : ℝ`, there exist unit-sphere vector families `u, v : Fin 6 → Fin d → ℝ` satisfying `∀ i, unitVecD (u i)`, `∀ j, unitVecD (v j)`, and `quantumDBellVal (icosahedralBellMat μ) u v = 6 * (√5 + μ)`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.theorem2_universal_tsirelson_attained_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C20",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.theorem2_spatial_tsirelson_bound",
+      "lean_statement_sha256": "21309b21f61990dba084264ab69fa92959d3a1ae564b6bbc0255da85eb9ce76c",
+      "informal_statement": "In dimension `d = 3`, for every `μ ≥ 0` and all Bloch unit-vector families `u, v : Fin 6 → Fin 3 → ℝ`, `quantum3BellVal (icosahedralBellMat μ) u v ≤ 6 * (√5 + μ)`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.theorem2_spatial_tsirelson_bound_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C21",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.theorem3_classical_lhv_bound",
+      "lean_statement_sha256": "b08e20fb4316f7a6cc365c6c2eb384720e4c6c79fb2efc5e73d4a18034bd74b0",
+      "informal_statement": "For every `μ ≥ 0` and all deterministic Boolean sign assignments `a, b : Fin 6 → Bool`, `|classicalBellVal (icosahedralBellMat μ) a b| ≤ max 12 (10 + 6 * μ)`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.theorem3_classical_lhv_bound_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C22",
+      "is_main": true,
+      "role": "main",
+      "lean_theorem": "IcosahedralGrothendieck.theorem3_classical_lhv_attained_and_crossover",
+      "lean_statement_sha256": "117cb7da3c6576c6315296f7fa8f15116d441663fa0f8be541445a9992ffd5e8",
+      "informal_statement": "For every `μ ≥ 0`, `HasClassicalBound (icosahedralBellMat μ) (max 12 (10 + 6 * μ))` holds and is attained by some Boolean assignments `(a, b : Fin 6 → Bool)`, with regime crossover `max 12 (10 + 6 * μ) = 12` for `μ ≤ 1 / 3` and `max 12 (10 + 6 * μ) = 10 + 6 * μ` for `1 / 3 ≤ μ`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.theorem3_classical_lhv_attained_and_crossover_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C23",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.theorem3_icosahedral52_classical_exact",
+      "lean_statement_sha256": "6ee94dda7d565a34c996b009ba3c957436a1c79cfef3b717fd0ac96e804792ee",
+      "informal_statement": "The integer matrix `icosahedral52Mat = 5 • seidelS + 2 • I_6` satisfies `HasClassicalBound icosahedral52Mat 62`, and the explicit sign assignment `a = b = ![true, true, true, false, false, true]` achieves `classicalBellVal icosahedral52Mat a b = 62`.",
+      "nonvacuous_witness": null,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C24",
+      "is_main": true,
+      "role": "main",
+      "lean_theorem": "IcosahedralGrothendieck.theorem4_planar_witness_attained",
+      "lean_statement_sha256": "838a47b85b8c3b81deafaba8becbdd728394fc994b4243b0c12fb58e291764ec",
+      "informal_statement": "For every `μ ≥ 0`, there exist unit-circle configurations `a, b : Fin 6 → Fin 2 → ℝ` satisfying `∀ i, unitVec2 (a i)` and `∀ j, unitVec2 (b j)` that achieve `quantum2BellVal (icosahedralBellMat μ) a b = planarWitnessCurve μ` (`6 * √((5 - μ^2) / (1 - μ^2))` for `μ ≤ √2 - 1`, and `12 + 6 * μ` for `μ > √2 - 1`).",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.theorem4_planar_witness_attained_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C25",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.theorem4_bifurcation_at_sqrt2_sub_one",
+      "lean_statement_sha256": "ce7fdc58f3e4c55dbe6dc9c1f503bd09b74a72fb28a28d15c923f783cc1065c7",
+      "informal_statement": "At `μ_* = √2 - 1`, the two branches of `planarWitnessCurve` agree (`6 * √((5 - (√2 - 1)^2) / (1 - (√2 - 1)^2)) = 12 + 6 * (√2 - 1)`), and for every `μ : ℝ`, the scalar `2 - 2 * √2 + 2 * μ` satisfies `< 0 ↔ μ < √2 - 1`, `= 0 ↔ μ = √2 - 1`, and `> 0 ↔ √2 - 1 < μ`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.theorem4_bifurcation_at_sqrt2_sub_one_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C26",
+      "is_main": true,
+      "role": "main",
+      "lean_theorem": "IcosahedralGrothendieck.theorem4_degree6_ceiling",
+      "lean_statement_sha256": "0872f24c9c2889910550998674b670be5353e26ad2a0aa30382cbc9133c205b2",
+      "informal_statement": "There exists a unique root `r_ico ∈ [1, 5]` of `icoDegree6Poly r = r^6 - 52 * r^4 + 48 * r^2 + 16 = 0`, satisfying `1098251 / 1000000 < r_ico < 1098252 / 1000000`, such that for every `μ ≥ 0`, every planar bound `HasPlanarBound (icosahedralBellMat μ) B₂`, and all Bloch unit vectors `u, v : Fin 6 → Fin 3 → ℝ`, `quantum3BellVal (icosahedralBellMat μ) u v ≤ r_ico * B₂`.",
+      "nonvacuous_witness": null,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C27",
+      "is_main": true,
+      "role": "main",
+      "lean_theorem": "IcosahedralGrothendieck.theorem4_planar_witness_suboptimal_at_3_10",
+      "lean_statement_sha256": "748497fe72579dadcc13a8e9075d50142349a07ba3eb05275df74d106ad91c79",
+      "informal_statement": "At `μ = 3 / 10`, there exist planar unit-circle strategies `a, b : Fin 6 → Fin 2 → ℝ` satisfying `∀ i, unitVec2 (a i)` and `∀ j, unitVec2 (b j)` with `planarWitnessCurve (3 / 10) < quantum2BellVal (icosahedralBellMat (3 / 10)) a b`.",
+      "nonvacuous_witness": null,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C28",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.rotBy_self",
+      "lean_statement_sha256": "0a4158e43b812a291f2c80ffaa76b68fbe4b35d3e3472343d60e2a8b453651dc",
+      "informal_statement": "For every unit vector `c : Fin 2 → ℝ` satisfying `unitVec2 c`, the algebraic `SO(2)` gauge map satisfies `rotBy c c = ![1, 0]`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.rotBy_self_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C29",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.rotBy_unitVec2",
+      "lean_statement_sha256": "05a81279171c66d939b917163973b6338e29caca91e65e0194e8138a5ae6dbb5",
+      "informal_statement": "For all unit vectors `c, w : Fin 2 → ℝ` satisfying `unitVec2 c` and `unitVec2 w`, `rotBy c w` satisfies `unitVec2 (rotBy c w)`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.rotBy_unitVec2_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C30",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.rotBy_dot2",
+      "lean_statement_sha256": "ab7b14fc6d58350d57205289addf1aed1127892e7b58c30355332538471e5c83",
+      "informal_statement": "For every unit vector `c : Fin 2 → ℝ` satisfying `unitVec2 c` and all `w, z : Fin 2 → ℝ`, `dot2 (rotBy c w) (rotBy c z) = dot2 w z`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.rotBy_dot2_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C31",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.uWit_unitVec3",
+      "lean_statement_sha256": "297cdfec48d73cfc4bb58ba98b3e3c393e08273703622d5c2633a5f44ea1d9e6",
+      "informal_statement": "Each of the six rational stereographic vectors `uWit i` (`i : Fin 6`) satisfies `unitVec3 (uWit i)`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.uWit_unitVec3_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C32",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.theorem5_uWit_quantum3_exact",
+      "lean_statement_sha256": "c19456db40c37e0957d36c337d5316e7695099707aff12c44b9fb073f777584b",
+      "informal_statement": "Evaluating `quantum3BellVal icosahedral52Mat uWit uWit` on the six rational Bloch unit vectors `uWit` yields the exact rational value `113047216673478716847534 / 1429492989054183294457`.",
+      "nonvacuous_witness": null,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C33",
+      "is_main": true,
+      "role": "main",
+      "lean_theorem": "IcosahedralGrothendieck.theorem5_icosahedral52_planar_bound",
+      "lean_statement_sha256": "6fbad920732f4b4589d0bae25c6fa9c0368c75cab168f4ab930260287e1baa94",
+      "informal_statement": "Every planar unit-circle strategy `a, b : Fin 6 → Fin 2 → ℝ` satisfying `∀ i, unitVec2 (a i)` and `∀ j, unitVec2 (b j)` obeys the exact rational sum-of-squares upper bound `quantum2BellVal icosahedral52Mat a b ≤ 226029 / 3125`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.theorem5_icosahedral52_planar_bound_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C34",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq",
+      "lean_statement_sha256": "7309e35c24917dcfc00c94c82078a20b5db24e3328ff1440f2d1052827f58528",
+      "informal_statement": "`HasPlanarBound icosahedral52Mat (226029 / 3125)` and `∀ i, unitVec3 (uWit i)` hold, and the resulting six-setting spatial-to-planar ratio `quantum3BellVal icosahedral52Mat uWit uWit / (226029 / 3125)` strictly exceeds `109336 / 100000`, which in turn strictly exceeds both `32 / (3 * π^2)` and `√3 * (√5 - 1) / 2`.",
+      "nonvacuous_witness": null,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C35",
+      "is_main": true,
+      "role": "main",
+      "lean_theorem": "IcosahedralGrothendieck.theorem5_kg3to2_supremum_lower",
+      "lean_statement_sha256": "44b1eb03d8e3a9bd2245e288a188e14eb3067c302129eec408f529bcf28df387",
+      "informal_statement": "The canonical six-setting and general spatial-to-planar Grothendieck suprema satisfy `109336 / 100000 < kgFixed3to2 6 6 ≤ kg3to2`, and `kgFixed3to2 6 6` strictly exceeds both `32 / (3 * π^2)` and `√3 * (√5 - 1) / 2`.",
+      "nonvacuous_witness": null,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C36",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "IcosahedralGrothendieck.theorem6_chsh_planar_ratio_sqrt2",
+      "lean_statement_sha256": "9462b2f929f51ab59f5269f48b3b4ff2ba5ab5a1271f8bd4eaeafa92d4612f5c",
+      "informal_statement": "The `2 × 2` CHSH matrix `chshMat` satisfies `HasClassicalBound chshMat 2`, and there exist planar unit vectors `a, b : Fin 2 → Fin 2 → ℝ` on `S¹` achieving `quantum2BellVal chshMat a b = 2 * √2`.",
+      "nonvacuous_witness": null,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C37",
+      "is_main": true,
+      "role": "main",
+      "lean_theorem": "IcosahedralGrothendieck.theorem6_strict_submultiplicativity_gap",
+      "lean_statement_sha256": "1a286dd9e748330a705b3da8bee0fdd26c93cf61aacbf15f424496e12b5dce1f",
+      "informal_statement": "For every real number `K3 ≤ 1455 / 1000` (in particular, the published outward upper bound `K_G(3) ≤ 1.455`), `K3 < 154624 / 100000 < kg2 * kgFixed3to2 6 6 ≤ kg2 * kg3to2`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.theorem6_strict_submultiplicativity_gap_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C38",
+      "is_main": true,
+      "role": "main",
+      "lean_theorem": "IcosahedralGrothendieck.theorem7_unsharp_three_tier_hierarchy",
+      "lean_statement_sha256": "0f9948d643c278d9670d8388e37b4b3ca956f2497220631af67300aa5e072f2b",
+      "informal_statement": "For all physical visibilities `0 ≤ V ≤ 1`, measurement sharpnesses `0 ≤ ηA ≤ 1`, `0 ≤ ηB ≤ 1`, and Bloch unit vectors `u, v : Fin 6 → Fin 3 → ℝ`, `W = unsharpWernerBellCorr icosahedral52Mat V ηA ηB u v` satisfies `W ≤ 30 * √5 + 12`; obeys `W ≤ 226029 / 3125` whenever `AreCoplanarInR3 u (-v)` or all Pauli entries of `u, v` are real; whenever `226029 / 3125 < W`, certifies `(226029 / 3125) / (30 * √5 + 12) < V * ηA * ηB` while ruling out both `AreCoplanarInR3 u (-v)` and real Pauli observables; and achieves `unsharpWernerBellCorr icosahedral52Mat 1 1 1 uWit (-uWit) > 226029 / 3125`.",
+      "nonvacuous_witness": "IcosahedralGrothendieck.Sanity.theorem7_unsharp_three_tier_hierarchy_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "IcosahedralGrothendieck.kg2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator",
+      "sources": [
+        "static"
+      ],
+      "justification": "A nonzero entry is the sign average of the classical form weighted by its two signs. Hence some signed value is nonzero and flipping a party gives a positive value, so sdp1>0."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.kg2",
+      "details": [
+        "SupSet.sSup",
+        "sSup"
+      ],
+      "kind": "junk_value_api",
+      "sources": [
+        "static"
+      ],
+      "justification": "The 1-by-1 identity gives ratio one. Each of two coordinate contributions lies below sdp1 by bilinearity on the sign cube, so the ratios are bounded by two."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.kg3to2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator",
+      "sources": [
+        "static"
+      ],
+      "justification": "Collinear planar sign strategies contain the classical assignments. A nonzero coefficient gives positive classical optimum by independent sign averaging, so sdp2>0."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.kg3to2",
+      "details": [
+        "SupSet.sSup",
+        "sSup"
+      ],
+      "kind": "junk_value_api",
+      "sources": [
+        "static"
+      ],
+      "justification": "The singleton identity supplies a ratio. Splitting the spatial score into three coordinate bilinear forms on the sign cube bounds sdp3 by three times sdp1, hence three times sdp2."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.kgFixed3to2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator",
+      "sources": [
+        "static"
+      ],
+      "justification": "For positive sizes and nonzero M, sign averaging recovers each coefficient. A sign flip makes a nonzero classical value positive, and collinear planar strategies realize it."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.kgFixed3to2",
+      "details": [
+        "SupSet.sSup",
+        "sSup"
+      ],
+      "kind": "junk_value_api",
+      "sources": [
+        "static"
+      ],
+      "justification": "At positive sizes a matrix with one nonzero entry gives ratio one and the coordinate bound gives at most three. At zero size there is no nonzero matrix and the real empty supremum is zero. C35 and C37 use size six."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 139,
+      "kind": "nat_truncating_sub",
+      "declaration": "IcosahedralGrothendieck.pauliObs",
+      "snippet": "!![(u 2 : ℂ), (u 0 : ℂ) - Complex.I * (u 1 : ℂ);",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "The imaginary off-diagonal subtraction is complex and diagonal negation is complex. Natural numerals here index coordinates."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.planarWitnessCurve",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator",
+      "sources": [
+        "static"
+      ],
+      "justification": "On the attained lower branch, 0 ≤ μ ≤ √2−1 < 1 gives 1−μ²>0. The totalized value at μ=−1 is outside the claimed attainment domain."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.planarWitnessCurve",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api",
+      "sources": [
+        "static"
+      ],
+      "justification": "On that branch 5−μ² and 1−μ² are positive. Above the switch the expression is linear. Negative shifts outside the application can invoke a totalized square root."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.sdp1",
+      "details": [
+        "SupSet.sSup",
+        "sSup"
+      ],
+      "kind": "junk_value_api",
+      "sources": [
+        "static"
+      ],
+      "justification": "The finite Boolean strategy set is inhabited even for empty index sets. Each value is bounded in magnitude by the sum of absolute entries."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.sdp2",
+      "details": [
+        "SupSet.sSup",
+        "sSup"
+      ],
+      "kind": "junk_value_api",
+      "sources": [
+        "static"
+      ],
+      "justification": "Constant planar axis directions provide an admissible pair and Cauchy–Schwarz bounds every score above by the sum of absolute entries."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.sdp3",
+      "details": [
+        "SupSet.sSup",
+        "sSup"
+      ],
+      "kind": "junk_value_api",
+      "sources": [
+        "static"
+      ],
+      "justification": "Constant spatial unit directions inhabit the set. Dot products of unit vectors have magnitude at most one, bounding the finite sum."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.singletProj",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "kind": "division_operator",
+      "sources": [
+        "static"
+      ],
+      "justification": "The complex scalar two is nonzero and each half is an exact normalized singlet coefficient."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem1_wernerState_posSemidef_iff",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator",
+      "sources": [
+        "static"
+      ],
+      "justification": "The endpoint is negative one third in the reals. Three is nonzero."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem2_matrix_square_identity",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator",
+      "sources": [
+        "static"
+      ],
+      "justification": "The divisor is the positive real square root of five, independent of the shift."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem2_matrix_square_identity",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api",
+      "sources": [
+        "static"
+      ],
+      "justification": "The only square-root input is five and its real square root is positive."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 339,
+      "kind": "nat_truncating_sub",
+      "declaration": "IcosahedralGrothendieck.theorem2_matrix_square_identity",
+      "snippet": "((Real.sqrt 5 + μ) ^ 2) • (1 : Matrix (Fin 6) (Fin 6) ℝ) -",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "The differences are in the real matrix algebra. Numerals indexing the six rows do not change that subtraction type."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem2_spatial_tsirelson_bound",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api",
+      "sources": [
+        "static"
+      ],
+      "justification": "The dimension-three upper bound uses only the square root of the positive constant five."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem2_universal_tsirelson_attained",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api",
+      "sources": [
+        "static"
+      ],
+      "justification": "The radicand is five for every real shift. A negative shift changes the sum outside the square root."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem2_universal_tsirelson_upper",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api",
+      "sources": [
+        "static"
+      ],
+      "justification": "The radicand is positive five in every dimension, independently of whether unit inputs exist."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem3_classical_lhv_attained_and_crossover",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator",
+      "sources": [
+        "static"
+      ],
+      "justification": "The switch uses real one third. The nonzero positive divisor preserves both weak endpoint comparisons."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem4_bifurcation_at_sqrt2_sub_one",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator",
+      "sources": [
+        "static"
+      ],
+      "justification": "At t=√2−1 one has 0<t<1, so 1−t² is strictly positive."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem4_bifurcation_at_sqrt2_sub_one",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api",
+      "sources": [
+        "static"
+      ],
+      "justification": "Two is positive and (5−t²)/(1−t²)>0 at t=√2−1. Both radical expressions use their ordinary real values."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem4_degree6_ceiling",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator",
+      "sources": [
+        "static"
+      ],
+      "justification": "Both strict isolating endpoints have the positive real denominator one million."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem4_planar_witness_suboptimal_at_3_10",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator",
+      "sources": [
+        "static"
+      ],
+      "justification": "The specified real shift uses positive denominator ten, and 3/10 lies below the switch with 1−(3/10)² positive."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem5_icosahedral52_planar_bound",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator",
+      "sources": [
+        "static"
+      ],
+      "justification": "The planar cap has positive denominator 3125 and is independent of strategy."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator",
+      "sources": [
+        "static"
+      ],
+      "justification": "Both rational constants and the cap used as divisor are positive. The other divisors are 3π²>0 and two."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api",
+      "sources": [
+        "static"
+      ],
+      "justification": "Both radicands three and five are positive and √5−1 is positive."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 493,
+      "kind": "nat_truncating_sub",
+      "declaration": "IcosahedralGrothendieck.theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq",
+      "snippet": "Real.sqrt 3 * (Real.sqrt 5 - 1) / 2 < (109336 / 100000 : ℝ)",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "The benchmark difference √5−1 is real subtraction. Fin 6 appears only as the vector index."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem5_kg3to2_supremum_lower",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator",
+      "sources": [
+        "static"
+      ],
+      "justification": "The rational floor uses positive 100000. The two benchmarks divide by positive 3π² and two respectively."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem5_kg3to2_supremum_lower",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api",
+      "sources": [
+        "static"
+      ],
+      "justification": "The benchmark square roots take the positive real inputs three and five."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem5_uWit_quantum3_exact",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator",
+      "sources": [
+        "static"
+      ],
+      "justification": "The exact denominator 1429492989054183294457 is a positive integer embedded in the reals."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem6_chsh_planar_ratio_sqrt2",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api",
+      "sources": [
+        "static"
+      ],
+      "justification": "The signed CHSH value uses the real square root of two, whose input is positive."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem6_strict_submultiplicativity_gap",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator",
+      "sources": [
+        "static"
+      ],
+      "justification": "The input ceiling and strict product floor use positive denominators 1000 and 100000 in the reals."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem7_unsharp_three_tier_hierarchy",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator",
+      "sources": [
+        "static"
+      ],
+      "justification": "The cap divides by positive 3125. The necessary threshold divides by 30√5+12, strictly positive regardless of any vanishing sharpness."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem7_unsharp_three_tier_hierarchy",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api",
+      "sources": [
+        "static"
+      ],
+      "justification": "The only radical is √5 with positive argument, including at zero visibility or sharpness."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.uWit",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator",
+      "sources": [
+        "static"
+      ],
+      "justification": "The coordinate denominators 28657, 18827 and 11863 are all positive. The signed numerators are real."
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.wernerState",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator",
+      "sources": [
+        "static"
+      ],
+      "justification": "The mixing coefficient divides the real difference 1−V by four before casting to the complex field."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 162,
+      "kind": "nat_truncating_sub",
+      "declaration": "IcosahedralGrothendieck.wernerState",
+      "snippet": "(V : ℂ) • singletProj + (((1 - V) / 4 : ℝ) : ℂ) • (1 : Matrix (Fin 4) (Fin 4) ℂ)",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "Visibility is real, so 1−V can be negative for V>1. No natural-number subtraction truncates it."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "IcosahedralGrothendieck.AreCoplanarInR3",
+      "discipline": "physics",
+      "canonical_reference": "Coplanar Bloch directions in a common linear subspace",
+      "notes": "A single orthonormal pair spans all vectors on both sides. Collinear and zero inputs are allowed.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.HasClassicalBound",
+      "discipline": "physics",
+      "canonical_reference": "Two-sided correlation Bell inequality",
+      "notes": "Absolute value ranges over both independent Boolean families.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.HasPlanarBound",
+      "discipline": "physics",
+      "canonical_reference": "Upper bound on the real rank-two correlation optimum",
+      "notes": "Every row and column vector is independently unit. Negating one family realizes the opposite score.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.chshMat",
+      "discipline": "physics",
+      "canonical_reference": "Clauser–Horne–Shimony–Holt correlation matrix",
+      "notes": "Three positive coefficients and one negative coefficient fix the usual labeling.",
+      "restrictions": [
+        "2 × 2"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.classicalBellVal",
+      "discipline": "physics",
+      "canonical_reference": "Deterministic local correlation Bell functional",
+      "notes": "Independent signs per setting give the extremal local correlations. Convex mixtures preserve linear bounds.",
+      "restrictions": [
+        "deterministic"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.dot2",
+      "discipline": "physics",
+      "canonical_reference": "Euclidean scalar product in two dimensions",
+      "notes": "Sum of coordinatewise real products over the full finite index.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.dot3",
+      "discipline": "physics",
+      "canonical_reference": "Euclidean scalar product in three dimensions",
+      "notes": "Sum of coordinatewise real products over the full finite index.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.dotD",
+      "discipline": "physics",
+      "canonical_reference": "Euclidean scalar product in d dimensions",
+      "notes": "Sum of coordinatewise real products over the full finite index.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.icoCubicT",
+      "discipline": "physics",
+      "canonical_reference": "Stationary-shift cubic of the icosahedral witness family",
+      "notes": "The cubic 5t^3 - 5t^2 - 5t + 1 is defined for every real t.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.icoDegree6Poly",
+      "discipline": "physics",
+      "canonical_reference": "Icosahedral family ceiling polynomial in C26",
+      "notes": "Even polynomial with coefficients 1, -52, 48, 16 in powers six, four, two, zero.",
+      "restrictions": [
+        "icosahedral ceiling"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.icosahedral52Mat",
+      "discipline": "physics",
+      "canonical_reference": "Integer Bell witness in C23 and C32–C35",
+      "notes": "Diagonal two and off-diagonal signed fives select one matrix.",
+      "restrictions": [
+        "Explicit integer Bell witness matrix"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.icosahedralBellMat",
+      "discipline": "physics",
+      "canonical_reference": "Diagonally shifted icosahedral conference matrix in C17",
+      "notes": "The shift changes only the diagonal. The formula accepts every real shift.",
+      "restrictions": [
+        "One-parameter icosahedral conference Bell family"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.kg2",
+      "discipline": "physics",
+      "canonical_reference": "Planar-to-classical Grothendieck constant",
+      "notes": "All finite real nonzero matrices contribute their planar over classical optimum.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.kg3to2",
+      "discipline": "physics",
+      "canonical_reference": "Generalized Grothendieck constant of ranks three and two",
+      "notes": "A single supremum ranges over all finite sizes and nonzero real matrices.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.kgFixed3to2",
+      "discipline": "physics",
+      "canonical_reference": "Fixed-setting rank-three over rank-two Grothendieck constant",
+      "notes": "Sizes are arguments. Only nonzero matrices enter, and the advertised six-by-six problem is inhabited.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.kron2",
+      "discipline": "physics",
+      "canonical_reference": "Kronecker product of two single-qubit operators",
+      "notes": "The row and column indices each use lexicographic order on two binary labels.",
+      "restrictions": [
+        "computational basis"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.pauliObs",
+      "discipline": "physics",
+      "canonical_reference": "Bloch expansion in the Pauli basis",
+      "notes": "The displayed signs give the standard x, y, z convention. Unit norm yields a sharp observable.",
+      "restrictions": [
+        "Traceless single-qubit"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.planarWitnessCurve",
+      "discipline": "physics",
+      "canonical_reference": "Attained planar witness value in C24–C25",
+      "notes": "The radical branch includes the switch. C24 uses nonnegative shifts and C27 witnesses suboptimality.",
+      "restrictions": [
+        "planar witness curve"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.quantum2BellVal",
+      "discipline": "physics",
+      "canonical_reference": "Real vector correlation Bell functional in two dimensions",
+      "notes": "The matrix weights the Euclidean dot products. Unit constraints enter at the bound or optimization.",
+      "restrictions": [
+        "Planar"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.quantum3BellVal",
+      "discipline": "physics",
+      "canonical_reference": "Real vector correlation Bell functional in three dimensions",
+      "notes": "The matrix weights the Euclidean dot products. Unit constraints enter at the bound or optimization.",
+      "restrictions": [
+        "Spatial"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.quantumDBellVal",
+      "discipline": "physics",
+      "canonical_reference": "Real vector correlation Bell functional in d dimensions",
+      "notes": "The matrix weights the Euclidean dot products. Unit constraints enter at the bound or optimization.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.rotBy",
+      "discipline": "physics",
+      "canonical_reference": "Inverse planar rotation with first row c",
+      "notes": "The determinant equals the squared length of c and is one at unit c.",
+      "restrictions": [
+        "c ∈ S¹"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.sdp1",
+      "discipline": "physics",
+      "canonical_reference": "Rank-1 real Grothendieck optimization",
+      "notes": "The signed supremum runs over all Boolean sign assignments. Flipping a party reverses the score.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.sdp2",
+      "discipline": "physics",
+      "canonical_reference": "Rank-2 real Grothendieck optimization",
+      "notes": "The signed supremum runs over all unit-circle assignments. Flipping a party reverses the score.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.sdp3",
+      "discipline": "physics",
+      "canonical_reference": "Rank-3 real Grothendieck optimization",
+      "notes": "The signed supremum runs over all spatial unit-vector assignments. Flipping a party reverses the score.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.seidelS",
+      "discipline": "physics",
+      "canonical_reference": "Five-wheel Seidel conference matrix in C15–C17",
+      "notes": "The hub has positive off-diagonal entries and the rim has positive cycle edges.",
+      "restrictions": [
+        "5-wheel Seidel conference matrix"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.signVal",
+      "discipline": "physics",
+      "canonical_reference": "Binary sign representation of a deterministic outcome",
+      "notes": "True and false represent opposite signs and exhaust the outcome set.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.singletProj",
+      "discipline": "physics",
+      "canonical_reference": "Antisymmetric two-qubit Bell projector",
+      "notes": "The only nonzero block has positive diagonal halves and negative off-diagonal halves.",
+      "restrictions": [
+        "Two-qubit singlet"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.uWit",
+      "discipline": "physics",
+      "canonical_reference": "Explicit spatial witness of C31 and C32",
+      "notes": "The six ordered triples have exact rational coordinates and squared norm one.",
+      "restrictions": [
+        "Six exact rational stereographic Bloch unit vectors"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.unitVec2",
+      "discipline": "physics",
+      "canonical_reference": "Euclidean unit sphere in two dimensions",
+      "notes": "Squared Euclidean norm equals one, with every coordinate included.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.unitVec3",
+      "discipline": "physics",
+      "canonical_reference": "Euclidean unit sphere in three dimensions",
+      "notes": "Squared Euclidean norm equals one, with every coordinate included.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.unitVecD",
+      "discipline": "physics",
+      "canonical_reference": "Euclidean unit sphere in d dimensions",
+      "notes": "Squared Euclidean norm equals one, with every coordinate included.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.unsharpPauliObs",
+      "discipline": "physics",
+      "canonical_reference": "Difference of the two unbiased Pauli POVM effects",
+      "notes": "Scaling introduces one sharpness parameter and no identity bias. C38 supplies physical bounds.",
+      "restrictions": [
+        "Unbiased unsharp dichotomic Pauli observable"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.unsharpWernerBellCorr",
+      "discipline": "physics",
+      "canonical_reference": "Born correlation for an unbiased unsharp Pauli pair on a Werner state",
+      "notes": "The real trace is weighted by each Bell coefficient. One sharpness per party is shared across its settings.",
+      "restrictions": [
+        "unsharp Pauli measurements"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.wernerBellCorr",
+      "discipline": "physics",
+      "canonical_reference": "Sharp Pauli correlation on the two-qubit Werner family",
+      "notes": "Both factors are Pauli observables and each matrix coefficient weights the real Born trace.",
+      "restrictions": [
+        "projective Pauli measurements"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.wernerState",
+      "discipline": "physics",
+      "canonical_reference": "Two-qubit singlet Werner family",
+      "notes": "The identity weight is (1−V)/4. The algebraic extension is positive semidefinite exactly on the interval in C07.",
+      "restrictions": [
+        "Two-qubit Werner density matrix"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    }
+  ],
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "shipped_source_files": 16
+}

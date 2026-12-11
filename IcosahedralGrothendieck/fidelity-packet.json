@@ -1,0 +1,722 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.AreCoplanarInR3",
+      "type": "{m n : ℕ} → (Fin m → Fin 3 → ℝ) → (Fin n → Fin 3 → ℝ) → Prop",
+      "value": "fun {m n : ℕ} (u : Fin m → Fin 3 → ℝ) (v : Fin n → Fin 3 → ℝ) =>\n  ∃ (e₁ : Fin 3 → ℝ) (e₂ : Fin 3 → ℝ),\n    IcosahedralGrothendieck.unitVec3 e₁ ∧\n      IcosahedralGrothendieck.unitVec3 e₂ ∧\n        IcosahedralGrothendieck.dot3 e₁ e₂ = 0 ∧\n          (∀ (i : Fin m), ∃ (a₀ : ℝ) (a₁ : ℝ), u i = fun (k : Fin 3) => a₀ * e₁ k + a₁ * e₂ k) ∧\n            ∀ (j : Fin n), ∃ (b₀ : ℝ) (b₁ : ℝ), v j = fun (k : Fin 3) => b₀ * e₁ k + b₁ * e₂ k"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.HasClassicalBound",
+      "type": "{m n : ℕ} → Matrix (Fin m) (Fin n) ℝ → ℝ → Prop",
+      "value": "fun {m n : ℕ} (M : Matrix (Fin m) (Fin n) ℝ) (B : ℝ) =>\n  ∀ (a : Fin m → Bool) (b : Fin n → Bool), |IcosahedralGrothendieck.classicalBellVal M a b| ≤ B"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.HasPlanarBound",
+      "type": "{m n : ℕ} → Matrix (Fin m) (Fin n) ℝ → ℝ → Prop",
+      "value": "fun {m n : ℕ} (M : Matrix (Fin m) (Fin n) ℝ) (B₂ : ℝ) =>\n  ∀ (a : Fin m → Fin 2 → ℝ) (b : Fin n → Fin 2 → ℝ),\n    (∀ (i : Fin m), IcosahedralGrothendieck.unitVec2 (a i)) →\n      (∀ (j : Fin n), IcosahedralGrothendieck.unitVec2 (b j)) → IcosahedralGrothendieck.quantum2BellVal M a b ≤ B₂"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.chshMat",
+      "type": "Matrix (Fin 2) (Fin 2) ℝ",
+      "value": "!![1, 1; 1, -1]"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.classicalBellVal",
+      "type": "{m n : ℕ} → Matrix (Fin m) (Fin n) ℝ → (Fin m → Bool) → (Fin n → Bool) → ℝ",
+      "value": "fun {m n : ℕ} (M : Matrix (Fin m) (Fin n) ℝ) (a : Fin m → Bool) (b : Fin n → Bool) =>\n  ∑ i : Fin m, ∑ j : Fin n, M i j * IcosahedralGrothendieck.signVal (a i) * IcosahedralGrothendieck.signVal (b j)"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.dot2",
+      "type": "(Fin 2 → ℝ) → (Fin 2 → ℝ) → ℝ",
+      "value": "fun (a b : Fin 2 → ℝ) => ∑ k : Fin 2, a k * b k"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.dot3",
+      "type": "(Fin 3 → ℝ) → (Fin 3 → ℝ) → ℝ",
+      "value": "fun (u v : Fin 3 → ℝ) => ∑ k : Fin 3, u k * v k"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.dotD",
+      "type": "{d : ℕ} → (Fin d → ℝ) → (Fin d → ℝ) → ℝ",
+      "value": "fun {d : ℕ} (u v : Fin d → ℝ) => ∑ k : Fin d, u k * v k"
+    },
+    {
+      "equations": [
+        {
+          "name": "IcosahedralGrothendieck.icoDegree6Poly.eq_1",
+          "statement": "∀ (r : ℝ), IcosahedralGrothendieck.icoDegree6Poly r = r ^ 6 - 52 * r ^ 4 + 48 * r ^ 2 + 16"
+        }
+      ],
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.icoDegree6Poly",
+      "type": "ℝ → ℝ",
+      "value": "fun (r : ℝ) => r ^ 6 - 52 * r ^ 4 + 48 * r ^ 2 + 16"
+    },
+    {
+      "equations": [
+        {
+          "name": "IcosahedralGrothendieck.icosahedral52Mat.eq_1",
+          "statement": "IcosahedralGrothendieck.icosahedral52Mat = 5 • IcosahedralGrothendieck.seidelS + 2 • 1"
+        }
+      ],
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.icosahedral52Mat",
+      "type": "Matrix (Fin 6) (Fin 6) ℝ",
+      "value": "5 • IcosahedralGrothendieck.seidelS + 2 • 1"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.icosahedralBellMat",
+      "type": "ℝ → Matrix (Fin 6) (Fin 6) ℝ",
+      "value": "fun (μ : ℝ) => IcosahedralGrothendieck.seidelS + μ • 1"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.kg2",
+      "type": "ℝ",
+      "value": "sSup\n  {r : ℝ |\n    ∃ (m : ℕ) (n : ℕ) (M : Matrix (Fin m) (Fin n) ℝ),\n      M ≠ 0 ∧ IcosahedralGrothendieck.sdp2 M / IcosahedralGrothendieck.sdp1 M = r}"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.kg3to2",
+      "type": "ℝ",
+      "value": "sSup\n  {r : ℝ |\n    ∃ (m : ℕ) (n : ℕ) (M : Matrix (Fin m) (Fin n) ℝ),\n      M ≠ 0 ∧ IcosahedralGrothendieck.sdp3 M / IcosahedralGrothendieck.sdp2 M = r}"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.kgFixed3to2",
+      "type": "ℕ → ℕ → ℝ",
+      "value": "fun (m n : ℕ) =>\n  sSup\n    {r : ℝ |\n      ∃ (M : Matrix (Fin m) (Fin n) ℝ), M ≠ 0 ∧ IcosahedralGrothendieck.sdp3 M / IcosahedralGrothendieck.sdp2 M = r}"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.kron2",
+      "type": "Matrix (Fin 2) (Fin 2) ℂ → Matrix (Fin 2) (Fin 2) ℂ → Matrix (Fin 4) (Fin 4) ℂ",
+      "value": "fun (A B : Matrix (Fin 2) (Fin 2) ℂ) =>\n  !![A 0 0 * B 0 0, A 0 0 * B 0 1, A 0 1 * B 0 0, A 0 1 * B 0 1;\n    A 0 0 * B 1 0, A 0 0 * B 1 1, A 0 1 * B 1 0, A 0 1 * B 1 1;\n    A 1 0 * B 0 0, A 1 0 * B 0 1, A 1 1 * B 0 0, A 1 1 * B 0 1;\n    A 1 0 * B 1 0, A 1 0 * B 1 1, A 1 1 * B 1 0, A 1 1 * B 1 1]"
+    },
+    {
+      "equations": [
+        {
+          "name": "IcosahedralGrothendieck.pauliObs.eq_1",
+          "statement": "∀ (u : Fin 3 → ℝ), IcosahedralGrothendieck.pauliObs u = !![(↑(u 2) : ℂ), (↑(u 0) : ℂ) - Complex.I * (↑(u 1) : ℂ); (↑(u 0) : ℂ) + Complex.I * (↑(u 1) : ℂ), -(↑(u 2) : ℂ)]"
+        }
+      ],
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.pauliObs",
+      "type": "(Fin 3 → ℝ) → Matrix (Fin 2) (Fin 2) ℂ",
+      "value": "fun (u : Fin 3 → ℝ) => !![↑(u 2), ↑(u 0) - Complex.I * ↑(u 1); ↑(u 0) + Complex.I * ↑(u 1), -↑(u 2)]",
+      "value_typed": "fun (u : Fin 3 → ℝ) =>\n  !![(↑(u 2) : ℂ), (↑(u 0) : ℂ) - Complex.I * (↑(u 1) : ℂ); (↑(u 0) : ℂ) + Complex.I * (↑(u 1) : ℂ), -(↑(u 2) : ℂ)]"
+    },
+    {
+      "equations": [
+        {
+          "name": "IcosahedralGrothendieck.planarWitnessCurve.eq_1",
+          "statement": "∀ (μ : ℝ), IcosahedralGrothendieck.planarWitnessCurve μ = if μ ≤ √2 - 1 then 6 * √((5 - μ ^ 2) / (1 - μ ^ 2)) else 12 + 6 * μ"
+        }
+      ],
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.planarWitnessCurve",
+      "type": "ℝ → ℝ",
+      "value": "fun (μ : ℝ) => if μ ≤ √2 - 1 then 6 * √((5 - μ ^ 2) / (1 - μ ^ 2)) else 12 + 6 * μ"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.quantum2BellVal",
+      "type": "{m n : ℕ} → Matrix (Fin m) (Fin n) ℝ → (Fin m → Fin 2 → ℝ) → (Fin n → Fin 2 → ℝ) → ℝ",
+      "value": "fun {m n : ℕ} (M : Matrix (Fin m) (Fin n) ℝ) (a : Fin m → Fin 2 → ℝ) (b : Fin n → Fin 2 → ℝ) =>\n  ∑ i : Fin m, ∑ j : Fin n, M i j * IcosahedralGrothendieck.dot2 (a i) (b j)"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.quantum3BellVal",
+      "type": "{m n : ℕ} → Matrix (Fin m) (Fin n) ℝ → (Fin m → Fin 3 → ℝ) → (Fin n → Fin 3 → ℝ) → ℝ",
+      "value": "fun {m n : ℕ} (M : Matrix (Fin m) (Fin n) ℝ) (u : Fin m → Fin 3 → ℝ) (v : Fin n → Fin 3 → ℝ) =>\n  ∑ i : Fin m, ∑ j : Fin n, M i j * IcosahedralGrothendieck.dot3 (u i) (v j)"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.quantumDBellVal",
+      "type": "{d m n : ℕ} → Matrix (Fin m) (Fin n) ℝ → (Fin m → Fin d → ℝ) → (Fin n → Fin d → ℝ) → ℝ",
+      "value": "fun {d m n : ℕ} (M : Matrix (Fin m) (Fin n) ℝ) (u : Fin m → Fin d → ℝ) (v : Fin n → Fin d → ℝ) =>\n  ∑ i : Fin m, ∑ j : Fin n, M i j * IcosahedralGrothendieck.dotD (u i) (v j)"
+    },
+    {
+      "equations": [
+        {
+          "name": "IcosahedralGrothendieck.rotBy.eq_1",
+          "statement": "∀ (c w : Fin 2 → ℝ), IcosahedralGrothendieck.rotBy c w = ![c 0 * w 0 + c 1 * w 1, -c 1 * w 0 + c 0 * w 1]"
+        }
+      ],
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.rotBy",
+      "type": "(Fin 2 → ℝ) → (Fin 2 → ℝ) → Fin 2 → ℝ",
+      "value": "fun (c w : Fin 2 → ℝ) => ![c 0 * w 0 + c 1 * w 1, -c 1 * w 0 + c 0 * w 1]"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.sdp1",
+      "type": "{m n : ℕ} → Matrix (Fin m) (Fin n) ℝ → ℝ",
+      "value": "fun {m n : ℕ} (M : Matrix (Fin m) (Fin n) ℝ) =>\n  sSup {x : ℝ | ∃ (a : Fin m → Bool) (b : Fin n → Bool), IcosahedralGrothendieck.classicalBellVal M a b = x}"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.sdp2",
+      "type": "{m n : ℕ} → Matrix (Fin m) (Fin n) ℝ → ℝ",
+      "value": "fun {m n : ℕ} (M : Matrix (Fin m) (Fin n) ℝ) =>\n  sSup\n    {x : ℝ |\n      ∃ (a : Fin m → Fin 2 → ℝ) (b : Fin n → Fin 2 → ℝ),\n        (∀ (i : Fin m), IcosahedralGrothendieck.unitVec2 (a i)) ∧\n          (∀ (j : Fin n), IcosahedralGrothendieck.unitVec2 (b j)) ∧ IcosahedralGrothendieck.quantum2BellVal M a b = x}"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.sdp3",
+      "type": "{m n : ℕ} → Matrix (Fin m) (Fin n) ℝ → ℝ",
+      "value": "fun {m n : ℕ} (M : Matrix (Fin m) (Fin n) ℝ) =>\n  sSup\n    {x : ℝ |\n      ∃ (u : Fin m → Fin 3 → ℝ) (v : Fin n → Fin 3 → ℝ),\n        (∀ (i : Fin m), IcosahedralGrothendieck.unitVec3 (u i)) ∧\n          (∀ (j : Fin n), IcosahedralGrothendieck.unitVec3 (v j)) ∧ IcosahedralGrothendieck.quantum3BellVal M u v = x}"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.seidelS",
+      "type": "Matrix (Fin 6) (Fin 6) ℝ",
+      "value": "!![0, 1, 1, 1, 1, 1; 1, 0, 1, -1, -1, 1; 1, 1, 0, 1, -1, -1; 1, -1, 1, 0, 1, -1; 1, -1, -1, 1, 0, 1; 1, 1, -1, -1, 1, 0]"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.signVal",
+      "type": "Bool → ℝ",
+      "value": "fun (s : Bool) => if s = true then 1 else -1"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.singletProj",
+      "type": "Matrix (Fin 4) (Fin 4) ℂ",
+      "value": "!![0, 0, 0, 0; 0, 1 / 2, -(1 / 2), 0; 0, -(1 / 2), 1 / 2, 0; 0, 0, 0, 0]"
+    },
+    {
+      "equations": [
+        {
+          "name": "IcosahedralGrothendieck.uWit.eq_1",
+          "statement": "IcosahedralGrothendieck.uWit = ![![0, 0, 1], ![25632 / 28657, 0, 12815 / 28657], ![5202 / 18827, 16014 / 18827, 8423 / 18827], ![-8586 / 11863, 6237 / 11863, 5302 / 11863], ![-8586 / 11863, -6237 / 11863, 5302 / 11863], ![5202 / 18827, -16014 / 18827, 8423 / 18827]]"
+        }
+      ],
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.uWit",
+      "type": "Fin 6 → Fin 3 → ℝ",
+      "value": "![![0, 0, 1], ![25632 / 28657, 0, 12815 / 28657], ![5202 / 18827, 16014 / 18827, 8423 / 18827],\n  ![-8586 / 11863, 6237 / 11863, 5302 / 11863], ![-8586 / 11863, -6237 / 11863, 5302 / 11863],\n  ![5202 / 18827, -16014 / 18827, 8423 / 18827]]"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.unitVec2",
+      "type": "(Fin 2 → ℝ) → Prop",
+      "value": "fun (a : Fin 2 → ℝ) => ∑ k : Fin 2, a k ^ 2 = 1"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.unitVec3",
+      "type": "(Fin 3 → ℝ) → Prop",
+      "value": "fun (u : Fin 3 → ℝ) => ∑ k : Fin 3, u k ^ 2 = 1"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.unitVecD",
+      "type": "{d : ℕ} → (Fin d → ℝ) → Prop",
+      "value": "fun {d : ℕ} (u : Fin d → ℝ) => ∑ k : Fin d, u k ^ 2 = 1"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.unsharpPauliObs",
+      "type": "ℝ → (Fin 3 → ℝ) → Matrix (Fin 2) (Fin 2) ℂ",
+      "value": "fun (η : ℝ) (u : Fin 3 → ℝ) => ↑η • IcosahedralGrothendieck.pauliObs u",
+      "value_typed": "fun (η : ℝ) (u : Fin 3 → ℝ) => (↑η : ℂ) • IcosahedralGrothendieck.pauliObs u"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.unsharpWernerBellCorr",
+      "type": "{m n : ℕ} → Matrix (Fin m) (Fin n) ℝ → ℝ → ℝ → ℝ → (Fin m → Fin 3 → ℝ) → (Fin n → Fin 3 → ℝ) → ℝ",
+      "value": "fun {m n : ℕ} (M : Matrix (Fin m) (Fin n) ℝ) (V ηA ηB : ℝ) (u : Fin m → Fin 3 → ℝ) (v : Fin n → Fin 3 → ℝ) =>\n  ∑ i : Fin m,\n    ∑ j : Fin n,\n      M i j *\n        (IcosahedralGrothendieck.kron2 (IcosahedralGrothendieck.unsharpPauliObs ηA (u i))\n                (IcosahedralGrothendieck.unsharpPauliObs ηB (v j)) *\n              IcosahedralGrothendieck.wernerState V).trace.re"
+    },
+    {
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.wernerBellCorr",
+      "type": "{m n : ℕ} → Matrix (Fin m) (Fin n) ℝ → ℝ → (Fin m → Fin 3 → ℝ) → (Fin n → Fin 3 → ℝ) → ℝ",
+      "value": "fun {m n : ℕ} (M : Matrix (Fin m) (Fin n) ℝ) (V : ℝ) (u : Fin m → Fin 3 → ℝ) (v : Fin n → Fin 3 → ℝ) =>\n  ∑ i : Fin m,\n    ∑ j : Fin n,\n      M i j *\n        (IcosahedralGrothendieck.kron2 (IcosahedralGrothendieck.pauliObs (u i))\n                (IcosahedralGrothendieck.pauliObs (v j)) *\n              IcosahedralGrothendieck.wernerState V).trace.re"
+    },
+    {
+      "equations": [
+        {
+          "name": "IcosahedralGrothendieck.wernerState.eq_1",
+          "statement": "∀ (V : ℝ), IcosahedralGrothendieck.wernerState V = (↑V : ℂ) • IcosahedralGrothendieck.singletProj + (↑((1 - V) / 4) : ℂ) • 1"
+        }
+      ],
+      "kind": "def",
+      "name": "IcosahedralGrothendieck.wernerState",
+      "type": "ℝ → Matrix (Fin 4) (Fin 4) ℂ",
+      "value": "fun (V : ℝ) => ↑V • IcosahedralGrothendieck.singletProj + ↑((1 - V) / 4) • 1",
+      "value_typed": "fun (V : ℝ) => (↑V : ℂ) • IcosahedralGrothendieck.singletProj + (↑((1 - V) / 4) : ℂ) • 1"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "IcosahedralGrothendieck.kg2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.kg2",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.kg3to2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.kg3to2",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.kgFixed3to2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.kgFixed3to2",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.planarWitnessCurve",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.planarWitnessCurve",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.sdp1",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.sdp2",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.sdp3",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.singletProj",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem1_wernerState_posSemidef_iff",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem2_matrix_square_identity",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem2_matrix_square_identity",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem2_spatial_tsirelson_bound",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem2_universal_tsirelson_attained",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem2_universal_tsirelson_upper",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem3_classical_lhv_attained_and_crossover",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem4_bifurcation_at_sqrt2_sub_one",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem4_bifurcation_at_sqrt2_sub_one",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem4_degree6_ceiling",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem4_planar_witness_suboptimal_at_3_10",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem5_icosahedral52_planar_bound",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem5_kg3to2_supremum_lower",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem5_kg3to2_supremum_lower",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem5_uWit_quantum3_exact",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem6_chsh_planar_ratio_sqrt2",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem6_strict_submultiplicativity_gap",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem7_unsharp_three_tier_hierarchy",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.theorem7_unsharp_three_tier_hierarchy",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.uWit",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "IcosahedralGrothendieck.wernerState",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "IcosahedralGrothendieck.coplanar_quantum3_le_planarBound",
+      "statement": "∀ {m n : ℕ} (M : Matrix (Fin m) (Fin n) ℝ) (B₂ : ℝ), IcosahedralGrothendieck.HasPlanarBound M B₂ → ∀ (u : Fin m → Fin 3 → ℝ) (v : Fin n → Fin 3 → ℝ), (∀ (i : Fin m), IcosahedralGrothendieck.unitVec3 (u i)) → (∀ (j : Fin n), IcosahedralGrothendieck.unitVec3 (v j)) → IcosahedralGrothendieck.AreCoplanarInR3 u v → IcosahedralGrothendieck.quantum3BellVal M u v ≤ B₂",
+      "statement_sha256": "f87787af678b525940003e4865f8c0935014355c74b87f865e83dfa98bff94a3"
+    },
+    {
+      "name": "IcosahedralGrothendieck.pauliObs_conjTranspose",
+      "statement": "∀ (u : Fin 3 → ℝ), (IcosahedralGrothendieck.pauliObs u).conjTranspose = IcosahedralGrothendieck.pauliObs u",
+      "statement_sha256": "8a5a793d47cd685748f0925a34f68653099c43879c2e48bd5659273be3efd659"
+    },
+    {
+      "name": "IcosahedralGrothendieck.pauliObs_sq",
+      "statement": "∀ (u : Fin 3 → ℝ), IcosahedralGrothendieck.unitVec3 u → IcosahedralGrothendieck.pauliObs u * IcosahedralGrothendieck.pauliObs u = 1",
+      "statement_sha256": "96a79eec486b27e53c34a8b083f491be4f8fe01bd9f8f4195794045447f42e46"
+    },
+    {
+      "name": "IcosahedralGrothendieck.pauliObs_trace",
+      "statement": "∀ (u : Fin 3 → ℝ), (IcosahedralGrothendieck.pauliObs u).trace = 0",
+      "statement_sha256": "bc8cef78aeca955aeaea7ac5a73d834c085cf1381821d652b5c24827593a3aa9"
+    },
+    {
+      "name": "IcosahedralGrothendieck.real_pauli_areCoplanar",
+      "statement": "∀ {m n : ℕ} (u : Fin m → Fin 3 → ℝ) (v : Fin n → Fin 3 → ℝ), (∀ (i : Fin m) (k l : Fin 2), (IcosahedralGrothendieck.pauliObs (u i) k l).im = 0) → (∀ (j : Fin n) (k l : Fin 2), (IcosahedralGrothendieck.pauliObs (v j) k l).im = 0) → IcosahedralGrothendieck.AreCoplanarInR3 u fun (j : Fin n) (k : Fin 3) => -v j k",
+      "statement_sha256": "7790e16ed307b40697a9302708dfb470f8f699b1b76266a299ef12044fccf966"
+    },
+    {
+      "name": "IcosahedralGrothendieck.rotBy_dot2",
+      "statement": "∀ (c w z : Fin 2 → ℝ), IcosahedralGrothendieck.unitVec2 c → IcosahedralGrothendieck.dot2 (IcosahedralGrothendieck.rotBy c w) (IcosahedralGrothendieck.rotBy c z) = IcosahedralGrothendieck.dot2 w z",
+      "statement_sha256": "ab7b14fc6d58350d57205289addf1aed1127892e7b58c30355332538471e5c83"
+    },
+    {
+      "name": "IcosahedralGrothendieck.rotBy_self",
+      "statement": "∀ (c : Fin 2 → ℝ), IcosahedralGrothendieck.unitVec2 c → IcosahedralGrothendieck.rotBy c c = ![1, 0]",
+      "statement_sha256": "0a4158e43b812a291f2c80ffaa76b68fbe4b35d3e3472343d60e2a8b453651dc"
+    },
+    {
+      "name": "IcosahedralGrothendieck.rotBy_unitVec2",
+      "statement": "∀ (c w : Fin 2 → ℝ), IcosahedralGrothendieck.unitVec2 c → IcosahedralGrothendieck.unitVec2 w → IcosahedralGrothendieck.unitVec2 (IcosahedralGrothendieck.rotBy c w)",
+      "statement_sha256": "05a81279171c66d939b917163973b6338e29caca91e65e0194e8138a5ae6dbb5"
+    },
+    {
+      "name": "IcosahedralGrothendieck.seidelS_sq",
+      "statement": "IcosahedralGrothendieck.seidelS * IcosahedralGrothendieck.seidelS = 5 • 1",
+      "statement_sha256": "950e7818b2679017b949877b30986cd6e1b64751326e6a7417ce28d7aeaa3f27"
+    },
+    {
+      "name": "IcosahedralGrothendieck.seidelS_transpose",
+      "statement": "IcosahedralGrothendieck.seidelS.transpose = IcosahedralGrothendieck.seidelS",
+      "statement_sha256": "92fe05ff71ee5c0a315ada091ba7dd2f8a7be8576bf2d0ef9f50bfd234557bac"
+    },
+    {
+      "name": "IcosahedralGrothendieck.theorem1_complex_over_real_witness",
+      "statement": "∀ {m n : ℕ} (M : Matrix (Fin m) (Fin n) ℝ) (B₂ V : ℝ), 0 < V → IcosahedralGrothendieck.HasPlanarBound M B₂ → ∀ (u : Fin m → Fin 3 → ℝ) (v : Fin n → Fin 3 → ℝ), (∀ (i : Fin m), IcosahedralGrothendieck.unitVec3 (u i)) → (∀ (j : Fin n), IcosahedralGrothendieck.unitVec3 (v j)) → B₂ < IcosahedralGrothendieck.quantum3BellVal M u v → (V * B₂ < IcosahedralGrothendieck.wernerBellCorr M V u fun (j : Fin n) (k : Fin 3) => -v j k) ∧ ¬((∀ (i : Fin m) (k l : Fin 2), (IcosahedralGrothendieck.pauliObs (u i) k l).im = 0) ∧ ∀ (j : Fin n) (k l : Fin 2), (IcosahedralGrothendieck.pauliObs (fun (k' : Fin 3) => -v j k') k l).im = 0) ∧ ¬IcosahedralGrothendieck.AreCoplanarInR3 u v",
+      "statement_sha256": "5d30ae7c58e59cf1cbc1ebda3514eabb3caede4bf335e377135bb3c6551d3d70"
+    },
+    {
+      "name": "IcosahedralGrothendieck.theorem1_pauliObs_real_iff",
+      "statement": "∀ (u : Fin 3 → ℝ), (∀ (k l : Fin 2), (IcosahedralGrothendieck.pauliObs u k l).im = 0) ↔ u 1 = 0",
+      "statement_sha256": "6de2a259f5c8e01ae21fa659afbb046d49c359aaeb04dfd95a9b540648905ff3"
+    },
+    {
+      "name": "IcosahedralGrothendieck.theorem1_wernerState_posSemidef_iff",
+      "statement": "∀ (V : ℝ), (∀ (ψ : Fin 4 → ℂ), 0 ≤ (∑ i : Fin 4, ∑ j : Fin 4, star (ψ i) * IcosahedralGrothendieck.wernerState V i j * ψ j).re ∧ (∑ i : Fin 4, ∑ j : Fin 4, star (ψ i) * IcosahedralGrothendieck.wernerState V i j * ψ j).im = 0) ↔ -1 / 3 ≤ V ∧ V ≤ 1",
+      "statement_sha256": "bcd05d9675dea081766835d3a23b05801129a117324840b439d8d1bb42074f5d"
+    },
+    {
+      "name": "IcosahedralGrothendieck.theorem1_werner_pauli_born_trace",
+      "statement": "∀ (V : ℝ) (u v : Fin 3 → ℝ), (IcosahedralGrothendieck.kron2 (IcosahedralGrothendieck.pauliObs u) (IcosahedralGrothendieck.pauliObs v) * IcosahedralGrothendieck.wernerState V).trace = -↑(V * IcosahedralGrothendieck.dot3 u v)",
+      "statement_sha256": "2f47f4d06b833b242a7d181257297f57dc400b5460abc8af480b0bac4b3e299f",
+      "statement_typed": "∀ (V : ℝ) (u v : Fin 3 → ℝ), (IcosahedralGrothendieck.kron2 (IcosahedralGrothendieck.pauliObs u) (IcosahedralGrothendieck.pauliObs v) * IcosahedralGrothendieck.wernerState V).trace = -(↑(V * IcosahedralGrothendieck.dot3 u v) : ℂ)"
+    },
+    {
+      "name": "IcosahedralGrothendieck.theorem2_matrix_square_identity",
+      "statement": "∀ (μ : ℝ), (√5 + μ) ^ 2 • 1 - IcosahedralGrothendieck.icosahedralBellMat μ * IcosahedralGrothendieck.icosahedralBellMat μ = (μ / √5) • ((√5 • 1 - IcosahedralGrothendieck.seidelS) * (√5 • 1 - IcosahedralGrothendieck.seidelS))",
+      "statement_sha256": "069be053e0854fdd9ca0c5cb7a1f1b7577f49fd6fa7115b061fcd49d9e29b55e"
+    },
+    {
+      "name": "IcosahedralGrothendieck.theorem2_spatial_tsirelson_bound",
+      "statement": "∀ (μ : ℝ), 0 ≤ μ → ∀ (u v : Fin 6 → Fin 3 → ℝ), (∀ (i : Fin 6), IcosahedralGrothendieck.unitVec3 (u i)) → (∀ (j : Fin 6), IcosahedralGrothendieck.unitVec3 (v j)) → IcosahedralGrothendieck.quantum3BellVal (IcosahedralGrothendieck.icosahedralBellMat μ) u v ≤ 6 * (√5 + μ)",
+      "statement_sha256": "21309b21f61990dba084264ab69fa92959d3a1ae564b6bbc0255da85eb9ce76c"
+    },
+    {
+      "name": "IcosahedralGrothendieck.theorem2_universal_tsirelson_attained",
+      "statement": "∀ (d : ℕ), 3 ≤ d → ∀ (μ : ℝ), ∃ (u : Fin 6 → Fin d → ℝ) (v : Fin 6 → Fin d → ℝ), (∀ (i : Fin 6), IcosahedralGrothendieck.unitVecD (u i)) ∧ (∀ (j : Fin 6), IcosahedralGrothendieck.unitVecD (v j)) ∧ IcosahedralGrothendieck.quantumDBellVal (IcosahedralGrothendieck.icosahedralBellMat μ) u v = 6 * (√5 + μ)",
+      "statement_sha256": "4b0234f8077f20635158a0e47cd165baa0718224f19ba2f462e98372400f401d"
+    },
+    {
+      "name": "IcosahedralGrothendieck.theorem2_universal_tsirelson_upper",
+      "statement": "∀ (d : ℕ) (μ : ℝ), 0 ≤ μ → ∀ (u v : Fin 6 → Fin d → ℝ), (∀ (i : Fin 6), IcosahedralGrothendieck.unitVecD (u i)) → (∀ (j : Fin 6), IcosahedralGrothendieck.unitVecD (v j)) → IcosahedralGrothendieck.quantumDBellVal (IcosahedralGrothendieck.icosahedralBellMat μ) u v ≤ 6 * (√5 + μ)",
+      "statement_sha256": "b75772eb41345ba3bf216e0d11daf53eb5969cfaa530c31ae0dd130438d7fc9e"
+    },
+    {
+      "name": "IcosahedralGrothendieck.theorem3_classical_lhv_attained_and_crossover",
+      "statement": "∀ (μ : ℝ), 0 ≤ μ → IcosahedralGrothendieck.HasClassicalBound (IcosahedralGrothendieck.icosahedralBellMat μ) (max 12 (10 + 6 * μ)) ∧ (∃ (a : Fin 6 → Bool) (b : Fin 6 → Bool), IcosahedralGrothendieck.classicalBellVal (IcosahedralGrothendieck.icosahedralBellMat μ) a b = max 12 (10 + 6 * μ)) ∧ (μ ≤ 1 / 3 → max 12 (10 + 6 * μ) = 12) ∧ (1 / 3 ≤ μ → max 12 (10 + 6 * μ) = 10 + 6 * μ)",
+      "statement_sha256": "117cb7da3c6576c6315296f7fa8f15116d441663fa0f8be541445a9992ffd5e8"
+    },
+    {
+      "name": "IcosahedralGrothendieck.theorem3_classical_lhv_bound",
+      "statement": "∀ (μ : ℝ), 0 ≤ μ → ∀ (a b : Fin 6 → Bool), |IcosahedralGrothendieck.classicalBellVal (IcosahedralGrothendieck.icosahedralBellMat μ) a b| ≤ max 12 (10 + 6 * μ)",
+      "statement_sha256": "b08e20fb4316f7a6cc365c6c2eb384720e4c6c79fb2efc5e73d4a18034bd74b0"
+    },
+    {
+      "name": "IcosahedralGrothendieck.theorem3_icosahedral52_classical_exact",
+      "statement": "IcosahedralGrothendieck.HasClassicalBound IcosahedralGrothendieck.icosahedral52Mat 62 ∧ IcosahedralGrothendieck.classicalBellVal IcosahedralGrothendieck.icosahedral52Mat ![true, true, true, false, false, true] ![true, true, true, false, false, true] = 62",
+      "statement_sha256": "6ee94dda7d565a34c996b009ba3c957436a1c79cfef3b717fd0ac96e804792ee"
+    },
+    {
+      "name": "IcosahedralGrothendieck.theorem4_bifurcation_at_sqrt2_sub_one",
+      "statement": "∀ (μ : ℝ), 6 * √((5 - (√2 - 1) ^ 2) / (1 - (√2 - 1) ^ 2)) = 12 + 6 * (√2 - 1) ∧ (2 - 2 * √2 + 2 * μ < 0 ↔ μ < √2 - 1) ∧ (2 - 2 * √2 + 2 * μ = 0 ↔ μ = √2 - 1) ∧ (0 < 2 - 2 * √2 + 2 * μ ↔ √2 - 1 < μ)",
+      "statement_sha256": "ce7fdc58f3e4c55dbe6dc9c1f503bd09b74a72fb28a28d15c923f783cc1065c7"
+    },
+    {
+      "name": "IcosahedralGrothendieck.theorem4_degree6_ceiling",
+      "statement": "∃ r_ico ∈ Set.Icc 1 5, 1098251 / 1000000 < r_ico ∧ r_ico < 1098252 / 1000000 ∧ IcosahedralGrothendieck.icoDegree6Poly r_ico = 0 ∧ (∀ r ∈ Set.Icc 1 5, IcosahedralGrothendieck.icoDegree6Poly r = 0 → r = r_ico) ∧ ∀ (μ B₂ : ℝ) (u v : Fin 6 → Fin 3 → ℝ), 0 ≤ μ → IcosahedralGrothendieck.HasPlanarBound (IcosahedralGrothendieck.icosahedralBellMat μ) B₂ → (∀ (i : Fin 6), IcosahedralGrothendieck.unitVec3 (u i)) → (∀ (j : Fin 6), IcosahedralGrothendieck.unitVec3 (v j)) → IcosahedralGrothendieck.quantum3BellVal (IcosahedralGrothendieck.icosahedralBellMat μ) u v ≤ r_ico * B₂",
+      "statement_sha256": "0872f24c9c2889910550998674b670be5353e26ad2a0aa30382cbc9133c205b2"
+    },
+    {
+      "name": "IcosahedralGrothendieck.theorem4_planar_witness_attained",
+      "statement": "∀ (μ : ℝ), 0 ≤ μ → ∃ (a : Fin 6 → Fin 2 → ℝ) (b : Fin 6 → Fin 2 → ℝ), (∀ (i : Fin 6), IcosahedralGrothendieck.unitVec2 (a i)) ∧ (∀ (j : Fin 6), IcosahedralGrothendieck.unitVec2 (b j)) ∧ IcosahedralGrothendieck.quantum2BellVal (IcosahedralGrothendieck.icosahedralBellMat μ) a b = IcosahedralGrothendieck.planarWitnessCurve μ",
+      "statement_sha256": "838a47b85b8c3b81deafaba8becbdd728394fc994b4243b0c12fb58e291764ec"
+    },
+    {
+      "name": "IcosahedralGrothendieck.theorem4_planar_witness_suboptimal_at_3_10",
+      "statement": "∃ (a : Fin 6 → Fin 2 → ℝ) (b : Fin 6 → Fin 2 → ℝ), (∀ (i : Fin 6), IcosahedralGrothendieck.unitVec2 (a i)) ∧ (∀ (j : Fin 6), IcosahedralGrothendieck.unitVec2 (b j)) ∧ IcosahedralGrothendieck.planarWitnessCurve (3 / 10) < IcosahedralGrothendieck.quantum2BellVal (IcosahedralGrothendieck.icosahedralBellMat (3 / 10)) a b",
+      "statement_sha256": "748497fe72579dadcc13a8e9075d50142349a07ba3eb05275df74d106ad91c79"
+    },
+    {
+      "name": "IcosahedralGrothendieck.theorem5_icosahedral52_planar_bound",
+      "statement": "∀ (a b : Fin 6 → Fin 2 → ℝ), (∀ (i : Fin 6), IcosahedralGrothendieck.unitVec2 (a i)) → (∀ (j : Fin 6), IcosahedralGrothendieck.unitVec2 (b j)) → IcosahedralGrothendieck.quantum2BellVal IcosahedralGrothendieck.icosahedral52Mat a b ≤ 226029 / 3125",
+      "statement_sha256": "6fbad920732f4b4589d0bae25c6fa9c0368c75cab168f4ab930260287e1baa94"
+    },
+    {
+      "name": "IcosahedralGrothendieck.theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq",
+      "statement": "IcosahedralGrothendieck.HasPlanarBound IcosahedralGrothendieck.icosahedral52Mat (226029 / 3125) ∧ (∀ (i : Fin 6), IcosahedralGrothendieck.unitVec3 (IcosahedralGrothendieck.uWit i)) ∧ 109336 / 100000 < IcosahedralGrothendieck.quantum3BellVal IcosahedralGrothendieck.icosahedral52Mat IcosahedralGrothendieck.uWit IcosahedralGrothendieck.uWit / (226029 / 3125) ∧ 32 / (3 * Real.pi ^ 2) < 109336 / 100000 ∧ √3 * (√5 - 1) / 2 < 109336 / 100000",
+      "statement_sha256": "7309e35c24917dcfc00c94c82078a20b5db24e3328ff1440f2d1052827f58528"
+    },
+    {
+      "name": "IcosahedralGrothendieck.theorem5_kg3to2_supremum_lower",
+      "statement": "109336 / 100000 < IcosahedralGrothendieck.kgFixed3to2 6 6 ∧ IcosahedralGrothendieck.kgFixed3to2 6 6 ≤ IcosahedralGrothendieck.kg3to2 ∧ 32 / (3 * Real.pi ^ 2) < IcosahedralGrothendieck.kgFixed3to2 6 6 ∧ √3 * (√5 - 1) / 2 < IcosahedralGrothendieck.kgFixed3to2 6 6",
+      "statement_sha256": "44b1eb03d8e3a9bd2245e288a188e14eb3067c302129eec408f529bcf28df387"
+    },
+    {
+      "name": "IcosahedralGrothendieck.theorem5_uWit_quantum3_exact",
+      "statement": "IcosahedralGrothendieck.quantum3BellVal IcosahedralGrothendieck.icosahedral52Mat IcosahedralGrothendieck.uWit IcosahedralGrothendieck.uWit = 113047216673478716847534 / 1429492989054183294457",
+      "statement_sha256": "c19456db40c37e0957d36c337d5316e7695099707aff12c44b9fb073f777584b"
+    },
+    {
+      "name": "IcosahedralGrothendieck.theorem6_chsh_planar_ratio_sqrt2",
+      "statement": "IcosahedralGrothendieck.HasClassicalBound IcosahedralGrothendieck.chshMat 2 ∧ ∃ (a : Fin 2 → Fin 2 → ℝ) (b : Fin 2 → Fin 2 → ℝ), (∀ (i : Fin 2), IcosahedralGrothendieck.unitVec2 (a i)) ∧ (∀ (j : Fin 2), IcosahedralGrothendieck.unitVec2 (b j)) ∧ IcosahedralGrothendieck.quantum2BellVal IcosahedralGrothendieck.chshMat a b = 2 * √2",
+      "statement_sha256": "9462b2f929f51ab59f5269f48b3b4ff2ba5ab5a1271f8bd4eaeafa92d4612f5c"
+    },
+    {
+      "name": "IcosahedralGrothendieck.theorem6_strict_submultiplicativity_gap",
+      "statement": "∀ K3 ≤ 1455 / 1000, K3 < 154624 / 100000 ∧ 154624 / 100000 < IcosahedralGrothendieck.kg2 * IcosahedralGrothendieck.kgFixed3to2 6 6 ∧ IcosahedralGrothendieck.kg2 * IcosahedralGrothendieck.kgFixed3to2 6 6 ≤ IcosahedralGrothendieck.kg2 * IcosahedralGrothendieck.kg3to2",
+      "statement_sha256": "1a286dd9e748330a705b3da8bee0fdd26c93cf61aacbf15f424496e12b5dce1f"
+    },
+    {
+      "name": "IcosahedralGrothendieck.theorem7_unsharp_three_tier_hierarchy",
+      "statement": "∀ (V ηA ηB : ℝ),\n  0 ≤ V →\n    V ≤ 1 →\n      0 ≤ ηA →\n        ηA ≤ 1 →\n          0 ≤ ηB →\n            ηB ≤ 1 →\n              ∀ (u v : Fin 6 → Fin 3 → ℝ),\n                (∀ (i : Fin 6), IcosahedralGrothendieck.unitVec3 (u i)) →\n                  (∀ (j : Fin 6), IcosahedralGrothendieck.unitVec3 (v j)) →\n                    have vNeg := fun (j : Fin 6) (k : Fin 3) => -v j k;\n                    have W := IcosahedralGrothendieck.unsharpWernerBellCorr IcosahedralGrothendieck.icosahedral52Mat V ηA ηB u v;\n                    W ≤ 30 * √5 + 12 ∧ (IcosahedralGrothendieck.AreCoplanarInR3 u vNeg → W ≤ 226029 / 3125) ∧ (((∀ (i : Fin 6) (k l : Fin 2), (IcosahedralGrothendieck.pauliObs (u i) k l).im = 0) ∧ ∀ (j : Fin 6) (k l : Fin 2), (IcosahedralGrothendieck.pauliObs (v j) k l).im = 0) → W ≤ 226029 / 3125) ∧ (226029 / 3125 < W → 226029 / 3125 / (30 * √5 + 12) < V * ηA * ηB ∧ ¬IcosahedralGrothendieck.AreCoplanarInR3 u vNeg ∧ ¬((∀ (i : Fin 6) (k l : Fin 2), (IcosahedralGrothendieck.pauliObs (u i) k l).im = 0) ∧ ∀ (j : Fin 6) (k l : Fin 2), (IcosahedralGrothendieck.pauliObs (v j) k l).im = 0)) ∧ 226029 / 3125 < IcosahedralGrothendieck.unsharpWernerBellCorr IcosahedralGrothendieck.icosahedral52Mat 1 1 1 IcosahedralGrothendieck.uWit fun (j : Fin 6) (k : Fin 3) => -IcosahedralGrothendieck.uWit j k",
+      "statement_sha256": "0f9948d643c278d9670d8388e37b4b3ca956f2497220631af67300aa5e072f2b"
+    },
+    {
+      "name": "IcosahedralGrothendieck.uWit_unitVec3",
+      "statement": "∀ (i : Fin 6), IcosahedralGrothendieck.unitVec3 (IcosahedralGrothendieck.uWit i)",
+      "statement_sha256": "297cdfec48d73cfc4bb58ba98b3e3c393e08273703622d5c2633a5f44ea1d9e6"
+    },
+    {
+      "name": "IcosahedralGrothendieck.unsharpWernerBellCorr_eq_quantum3",
+      "statement": "∀ {m n : ℕ} (M : Matrix (Fin m) (Fin n) ℝ) (V ηA ηB : ℝ) (u : Fin m → Fin 3 → ℝ) (v : Fin n → Fin 3 → ℝ), IcosahedralGrothendieck.unsharpWernerBellCorr M V ηA ηB u v = V * ηA * ηB * IcosahedralGrothendieck.quantum3BellVal M u fun (j : Fin n) (k : Fin 3) => -v j k",
+      "statement_sha256": "787c073a6e09b2ede001795da3afc116c8afc6b509a881f16603c3fc163495fe"
+    },
+    {
+      "name": "IcosahedralGrothendieck.unsharp_werner_pauli_born_trace",
+      "statement": "∀ (V ηA ηB : ℝ) (u v : Fin 3 → ℝ), (IcosahedralGrothendieck.kron2 (IcosahedralGrothendieck.unsharpPauliObs ηA u) (IcosahedralGrothendieck.unsharpPauliObs ηB v) * IcosahedralGrothendieck.wernerState V).trace = -↑(V * ηA * ηB * IcosahedralGrothendieck.dot3 u v)",
+      "statement_sha256": "6fc56ef5f5a63a861b17a0d0fe53687941bd098020826bf6b496346a1c3bdb61",
+      "statement_typed": "∀ (V ηA ηB : ℝ) (u v : Fin 3 → ℝ), (IcosahedralGrothendieck.kron2 (IcosahedralGrothendieck.unsharpPauliObs ηA u) (IcosahedralGrothendieck.unsharpPauliObs ηB v) * IcosahedralGrothendieck.wernerState V).trace = -(↑(V * ηA * ηB * IcosahedralGrothendieck.dot3 u v) : ℂ)"
+    },
+    {
+      "name": "IcosahedralGrothendieck.wernerBellCorr_eq_quantum3",
+      "statement": "∀ {m n : ℕ} (M : Matrix (Fin m) (Fin n) ℝ) (V : ℝ) (u : Fin m → Fin 3 → ℝ) (v : Fin n → Fin 3 → ℝ), IcosahedralGrothendieck.wernerBellCorr M V u v = V * IcosahedralGrothendieck.quantum3BellVal M u fun (j : Fin n) (k : Fin 3) => -v j k",
+      "statement_sha256": "bfa21cc256c1374482a1e37d08ea44eb2eaf37919d03b55f0c501939459544d7"
+    },
+    {
+      "name": "IcosahedralGrothendieck.wernerState_conjTranspose",
+      "statement": "∀ (V : ℝ), (IcosahedralGrothendieck.wernerState V).conjTranspose = IcosahedralGrothendieck.wernerState V",
+      "statement_sha256": "519fd1f08c6d8d1f224ebb22bace92a257404bdc623859442871146aaa778bfa"
+    },
+    {
+      "name": "IcosahedralGrothendieck.wernerState_trace",
+      "statement": "∀ (V : ℝ), (IcosahedralGrothendieck.wernerState V).trace = 1",
+      "statement_sha256": "9532d72580c0d75f27d6b3cc058eaf9fb59f2c621d0627304f0ef9c2ebf54b28"
+    }
+  ]
+}
