@@ -23,7 +23,7 @@ sources:
     location: "https://mathdiscoveries.org/results/icosahedral-bloch-planar-grothendieck-bound"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion Draft 3 preprint and archive (https://mathdiscoveries.org/results/icosahedral-bloch-planar-grothendieck-bound) whose 38 compared statements across seven theorem groups (11 main theorems [3 formalizing the real-vs-complex planar separation criterion and Platonic spatial optimum + 8 new certified bounds/bifurcation/suboptimality/non-factorization/unsharp thresholds] and 27 supporting propositions/lemmas) are formalized in pure-kernel Lean 4 here (zero registered open problems and zero external axioms; theorem6_strict_submultiplicativity_gap is parameterized explicitly by the atomic real bound K3 <= 1455/1000). Generated and checked by AI systems, under author problem framing, verification standards, and audit review. No human mathematician has yet refereed the proof."
+    note: "Companion version 3 preprint and archive (https://mathdiscoveries.org/results/icosahedral-bloch-planar-grothendieck-bound) whose 38 compared statements across seven theorem groups (11 main theorems [3 formalizing the real-vs-complex planar separation criterion and Platonic spatial optimum + 8 new certified bounds/bifurcation/suboptimality/non-factorization/unsharp thresholds] and 27 supporting propositions/lemmas) are formalized in pure-kernel Lean 4 here (zero registered open problems and zero external axioms; theorem6_strict_submultiplicativity_gap is parameterized explicitly by the atomic real bound K3 <= 1455/1000). Generated and checked by AI systems, under author problem framing, verification standards, and audit review. No human mathematician has yet refereed the proof."
   - title: "Platonic Bell inequalities for all dimensions"
     authors:
       - "Károly F. Pál"
@@ -167,9 +167,9 @@ sources:
       - "Károly F. Pál"
     id: "https://doi.org/10.1103/PhysRevA.77.042106"
     type: paper
-    location: "Phys. Rev. A 77 (2008), 042106"
+    location: "Phys. Rev. A 77 (2008), 042106 (arXiv:0712.4225)"
     relationship: background
-    note: "Bibliographic record verified; early finite-setting correlation dimension witnesses."
+    note: "Full text consulted (arXiv:0712.4225, Section IV and Table I); early finite-setting correlation dimension witnesses including the 4 x 8 X_4 numerical BARON-checked example."
   - title: "More efficient Bell inequalities for Werner states"
     authors:
       - "Tamás Vértesi"
@@ -268,7 +268,7 @@ sources:
 related_formalizations: []
 
 status:
-  scope: "All 38 compared statements (11 main theorems [3 formalizing the real-vs-complex planar separation criterion and Platonic spatial optimum + 8 new certified bounds/bifurcation/suboptimality/non-factorization/unsharp thresholds] and 27 supporting propositions/lemmas across seven theorem groups) in Challenge.lean/Solution.lean/comparator.json (151 audited public declarations in Verify.lean, 101 Sanity theorems covering 29/29 binder-bearing compared theorems and 36/36 public definitions, 0 sorry in Solution.lean and the proved library, 0 native_decide, standard axioms only; theorem6_strict_submultiplicativity_gap takes an explicit atomic hypothesis K3 <= 1455/1000)."
+  scope: "All 38 compared statements (11 main theorems [3 formalizing the real-vs-complex planar separation criterion and Platonic spatial optimum + 8 new certified bounds/bifurcation/suboptimality/non-factorization/unsharp thresholds] and 27 supporting propositions/lemmas across seven theorem groups) are proved in Solution.lean and the audited library (151 audited public declarations in Verify.lean, 101 Sanity theorems covering 29/29 binder-bearing compared theorems and 36/36 public definitions, 0 sorry in Solution.lean and the proved library, 0 native_decide, standard axioms only; Palomar Comparator checks Solution.lean against the 38 specification stubs in Challenge.lean via comparator.json; theorem6_strict_submultiplicativity_gap takes an explicit atomic hypothesis K3 <= 1455/1000)."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -294,7 +294,7 @@ review:
   status: agent-reviewed
   reviewers:
     - "AI systems (automated statement-fidelity assessment)"
-  notes: "Checked via IcosahedralGrothendieck/Verify.lean (151 audited public declarations across 14 library modules plus Verify.lean, Sanity.lean, Challenge.lean, and Solution.lean; 18 .lean files total) and IcosahedralGrothendieck/Sanity.lean (101 Sanity theorems: 29 non-vacuity witnesses matching all 29/29 binder-bearing compared theorems, 36 affirmative definition tests, and 36 negative definition tests covering all 36/36 public definitions; 38 compared theorems in Challenge.lean/Solution.lean/comparator.json; zero sorry in Solution.lean and the proved library, while Challenge.lean contains 38 specification placeholders; zero native_decide, standard axioms only). Pure-kernel Lean 4 build and axiom checks are recorded in IcosahedralGrothendieck/receipt.json and IcosahedralGrothendieck/axioms.out, Palomar Comparator checks Challenge.lean against Solution.lean via comparator.json (38/38 compared theorems); this package has not yet been submitted to the external Palomar Registry. An automated statement-fidelity assessment mapped all 38 formal Lean theorem statements against their informal mathematical statements in the alignment ledger below (internal audit-session records are omitted from public exports). No human mathematician has yet refereed the proof."
+  notes: "Checked via IcosahedralGrothendieck/Verify.lean (151 audited public declarations across 14 library modules plus Verify.lean, Sanity.lean, and Solution.lean; 18 .lean files total including Challenge.lean) and IcosahedralGrothendieck/Sanity.lean (101 Sanity theorems: 29 hypothesis-satisfiability witnesses matching all 29/29 binder-bearing compared theorems, 36 affirmative definition tests, and 36 negative definition tests covering all 36/36 public definitions; 38 compared theorems verified by Palomar Comparator checking Solution.lean against the 38 specification stubs in Challenge.lean via comparator.json; zero sorry in Solution.lean and the proved library, zero native_decide, standard axioms only). Pure-kernel Lean 4 build and axiom checks are recorded in IcosahedralGrothendieck/receipt.json and IcosahedralGrothendieck/axioms.out; this package has not yet been submitted to the external Palomar Registry. An automated statement-fidelity assessment mapped all 38 formal Lean theorem statements against their informal mathematical statements in the alignment ledger below (internal audit-session records are omitted from public exports). No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "IcosahedralGrothendieck"

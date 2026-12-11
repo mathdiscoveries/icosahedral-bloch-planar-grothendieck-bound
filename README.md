@@ -1,6 +1,6 @@
 # Certified Six-Setting Bounds and Planar Witness Bifurcation for the Spatial-to-Planar Grothendieck Constant `K_G(3 ↦ 2)` and Complex-over-Real Qubit Nonlocality
 
-Lean 4 + Mathlib formalization (`IcosahedralGrothendieck`, `38` compared theorems [`11` main theorems (3 formalizing the real-vs-complex planar separation criterion and Platonic spatial optimum + 8 new certified bounds/bifurcation/suboptimality/non-factorization/unsharp thresholds) and `27` supporting propositions/lemmas across seven theorem groups], `151` audited public declarations across `14` library modules plus `Verify.lean`, `Sanity.lean`, `Challenge.lean`, and `Solution.lean` [`18` `.lean` files total], `101` Sanity declarations [`29` non-vacuity witnesses matching all `29/29` binder-bearing compared theorems, `36` affirmative definition tests, `36` negative definition tests], `0 sorry` in `Solution.lean` and the proved library, `0 native_decide`, standard axioms `{propext, Classical.choice, Quot.sound}` only) packaged for the Palomar Registry.
+Lean 4 + Mathlib formalization (`IcosahedralGrothendieck`, `38` compared theorems [`11` main theorems (3 formalizing the real-vs-complex planar separation criterion and Platonic spatial optimum + 8 new certified bounds/bifurcation/suboptimality/non-factorization/unsharp thresholds) and `27` supporting propositions/lemmas across seven theorem groups], `151` audited public declarations across `14` library modules plus `Verify.lean`, `Sanity.lean`, and `Solution.lean` [`18` `.lean` files total including `Challenge.lean`, which holds the 38 specification stubs checked against `Solution.lean` by Palomar Comparator], `101` Sanity declarations [`29` hypothesis-satisfiability witnesses matching all `29/29` binder-bearing compared theorems, `36` affirmative definition tests, `36` negative definition tests], `0 sorry` in `Solution.lean` and the proved library, `0 native_decide`, standard axioms `{propext, Classical.choice, Quot.sound}` only) packaged for the Palomar Registry.
 
 - **Author / Maintainer:** Tyler B. Hughes
 - **Companion page:** https://mathdiscoveries.org/results/icosahedral-bloch-planar-grothendieck-bound
@@ -26,7 +26,7 @@ lake env lean IcosahedralGrothendieck/Verify.lean
 comparator comparator.json
 ```
 
-`lake build` builds the full library plus `Challenge.lean` and `Solution.lean`; `IcosahedralGrothendieck.Sanity` checks all 29 non-vacuity witnesses and 72 definition tests; `IcosahedralGrothendieck/Verify.lean` prints axioms for all 151 audited declarations; and `comparator comparator.json` checks all 38 compared theorem statements against `Challenge.lean` and `Solution.lean`.
+`lake build` builds the full library plus `Challenge.lean` and `Solution.lean`; `IcosahedralGrothendieck.Sanity` checks all 29 hypothesis-satisfiability witnesses and 72 definition tests; `IcosahedralGrothendieck/Verify.lean` prints axioms for all 151 audited declarations; and `comparator comparator.json` checks all 38 compared theorem statements against `Challenge.lean` and `Solution.lean`.
 
 ## Prior Work and Antecedents
 
