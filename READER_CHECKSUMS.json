@@ -6,8 +6,8 @@
       "path": ".zenodo.json",
       "source_sha256": "d3315d4492342dca43b0c4c3024d78b55ee02746538269332c31ef019c2d4546",
       "source_lines": 61,
-      "reader_sha256": "700ac7957d033bbfedd2be9fdaaf11d6d0f8fbcfa44e266f4aea1ce2c1a562a6",
-      "reader_lines": 141,
+      "reader_sha256": "7d3cdce24efaad376506abb888dd5a5e1c21f24b6e2c2fca221373e0f2239755",
+      "reader_lines": 146,
       "summary": "standalone reader metadata export"
     },
     {
