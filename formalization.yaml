@@ -18,9 +18,9 @@ sources:
   - title: "Certified Six-Setting Bounds and Planar Witness Bifurcation for the Spatial-to-Planar Grothendieck Constant and Complex-over-Real Qubit Nonlocality"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/icosahedral-bloch-planar-grothendieck-bound"
+    id: "https://doi.org/10.5281/zenodo.25090815"
     type: paper
-    location: "https://mathdiscoveries.org/results/icosahedral-bloch-planar-grothendieck-bound"
+    location: "https://doi.org/10.5281/zenodo.25090815"
     relationship: formalizes
     author_endorsement: participated
     note: "Companion version 3 preprint and archive (https://mathdiscoveries.org/results/icosahedral-bloch-planar-grothendieck-bound) whose 38 compared statements across seven theorem groups (11 main theorems [3 formalizing the real-vs-complex planar separation criterion and Platonic spatial optimum + 8 new certified bounds/bifurcation/suboptimality/product-floor/unsharp thresholds] and 27 supporting propositions/lemmas) are formalized in pure-kernel Lean 4 here (zero registered open problems and zero external axioms; theorem6_strict_submultiplicativity_gap certifies the product floor 154624/100000 < kg2 * kgFixed3to2 6 6 <= kg2 * kg3to2 and K3 < 154624/100000 for any free real scalar K3 <= 1455/1000, with comparison to the literature bound K_G(3) <= 1.455 stated only as a prose corollary since K_G(3) is not defined in Lean). Generated and checked by AI systems, under author problem framing, verification standards, and audit review. No human mathematician has yet refereed the proof."
