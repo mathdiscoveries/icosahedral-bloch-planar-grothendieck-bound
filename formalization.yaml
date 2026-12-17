@@ -12,7 +12,7 @@ project:
 
 classification:
   arxiv: ["quant-ph", "math-ph", "math.FA"]
-  msc2020: ["81P40", "46B28", "90C22", "68V20"]
+  msc2020: ["81P40", "46B28", "90C22"]
 
 sources:
   - title: "Certified Six-Setting Bounds and Planar Witness Bifurcation for the Spatial-to-Planar Grothendieck Constant and Complex-over-Real Qubit Nonlocality"
@@ -31,7 +31,8 @@ sources:
     id: "https://doi.org/10.22331/q-2022-07-07-756"
     type: paper
     location: "Quantum 6 (2022), 756 (arXiv:2112.03887v2)"
-    relationship: background
+    relationship: formalizes
+    author_endorsement: not-contacted
     note: "Full text consulted (arXiv:2112.03887v2, Sections 4 and 9). Introduces diagonally modified Platonic Gram Bell inequalities and derives the exact optimum m_A^2/d - lambda m_A; rescaling recovers the spatial unit-vector optimum SDP_d(S + mu I_6) = 6(sqrt(5) + mu) for d >= 3 and mu >= 0 formalized in Group 2 here (with attainment C19 holding for all real mu and the upper bound C18 holding for mu >= 0)."
   - title: "Bounding the dimension of bipartite quantum systems"
     authors:
@@ -40,7 +41,8 @@ sources:
     id: "https://doi.org/10.1103/PhysRevA.79.042106"
     type: paper
     location: "Phys. Rev. A 79 (2009), 042106 (arXiv:0812.1572v2)"
-    relationship: background
+    relationship: formalizes
+    author_endorsement: not-contacted
     note: "Full text consulted (arXiv:0812.1572v2, Section II and finite-setting examples). Explicitly establishes the equivalence between real-versus-complex qubit correlation bounds and two-versus-three-dimensional vector correlations formalized in Theorem 1 here, and constructs early finite-setting dimension witnesses separating planar and spatial Bloch measurements."
   - title: "Better bounds on finite-order Grothendieck constants with applications to Bell nonlocality"
     authors:
@@ -183,7 +185,7 @@ sources:
       - "Nicolas Gisin"
     id: "https://doi.org/10.1007/978-1-4020-9107-0_9"
     type: paper
-    location: "Quantum Reality, Relativistic Causality, and Closing the Epistemic Circle, Springer (2009), 125-138 (arXiv:quant-ph/0702021)"
+    location: "The Western Ontario Series in Philosophy of Science (2009), 125-138 (arXiv:quant-ph/0702021)"
     relationship: background
     note: "Full text consulted (arXiv:quant-ph/0702021); 3 x 4 elegant Bell inequality giving exact benchmark sqrt(3)(sqrt(5)-1)/2."
   - title: "Simulating quantum systems using real Hilbert spaces"
@@ -196,6 +198,35 @@ sources:
     location: "Phys. Rev. Lett. 102 (2009), 020505"
     relationship: background
     note: "Bibliographic record verified; real Hilbert-space simulation with an auxiliary local qubit, motivating fixed-qubit Bloch bounds."
+  - title: "Concavity of the quantum body for any given dimension"
+    authors:
+      - "Károly F. Pál"
+      - "Tamás Vértesi"
+    id: "https://doi.org/10.1103/PhysRevA.80.042114"
+    type: paper
+    location: "Phys. Rev. A 80 (2009), 042114 (arXiv:0905.2915v1)"
+    relationship: background
+    note: "Full text consulted (arXiv:0905.2915v1); shows fixed-dimension quantum correlation bodies are generally non-convex and establishes real-vs-complex dimension separation context."
+  - title: "The positive semidefinite Grothendieck problem with rank constraint"
+    authors:
+      - "Jop Briët"
+      - "Fernando Mário de Oliveira Filho"
+      - "Frank Vallentin"
+    id: "https://doi.org/10.1007/978-3-642-14165-2_4"
+    type: paper
+    location: "ICALP 2010, Part I, LNCS 6198, Springer (2010), 31-42 (arXiv:0910.5765v3)"
+    relationship: background
+    note: "Full text consulted (arXiv:0910.5765v3); introduces the rank-constrained positive semidefinite Grothendieck constant gamma(n) and rounding bounds for fixed-rank vector relaxations."
+  - title: "Grothendieck inequalities for semidefinite programs with rank constraint"
+    authors:
+      - "Jop Briët"
+      - "Fernando Mário de Oliveira Filho"
+      - "Frank Vallentin"
+    id: "https://doi.org/10.4086/toc.2014.v010a004"
+    type: paper
+    location: "Theory of Computing 10 (2014), 77-105 (arXiv:1011.1754v2)"
+    relationship: background
+    note: "Full text consulted (arXiv:1011.1754v2); journal extension establishing exact asymptotic and fixed-rank Grothendieck bounds for rank-constrained SDP relaxations."
   - title: "Better local hidden variable models for two-qubit Werner states and an upper bound on the Grothendieck constant K_G(3)"
     authors:
       - "Flavien Hirsch"
@@ -268,7 +299,7 @@ sources:
 related_formalizations: []
 
 status:
-  scope: "All 38 compared statements (11 main theorems [3 formalizing the real-vs-complex planar separation criterion and Platonic spatial optimum + 8 new certified bounds/bifurcation/suboptimality/product-floor/unsharp thresholds] and 27 supporting propositions/lemmas across seven theorem groups) are proved in Solution.lean and the audited library (151 audited public declarations in Verify.lean, 101 Sanity theorems covering 29/29 binder-bearing compared theorems and 36/36 public definitions, 0 sorry in Solution.lean and the proved library, 0 native_decide, standard axioms only; Palomar Comparator checks Solution.lean against the 38 specification stubs in Challenge.lean via comparator.json; theorem6_strict_submultiplicativity_gap certifies 154624/100000 < kg2 * kgFixed3to2 6 6 <= kg2 * kg3to2 and K3 < 154624/100000 for any free real scalar K3 <= 1455/1000, with no Lean definition of K_G(3) so non-factorization against K_G(3) <= 1.455 is a prose corollary)."
+  scope: "All 38 compared statements (11 main theorems [3 formalizing the real-vs-complex planar separation criterion and Platonic spatial optimum + 8 new certified bounds/bifurcation/suboptimality/product-floor/unsharp thresholds] and 27 supporting propositions/lemmas across seven theorem groups) are proved in Solution.lean and the library (151 public library declarations audited via #print axioms in Verify.lean: 36 specification definitions in Defs.lean mirrored in Challenge.lean, 67 certificate-support definitions/abbreviations across RationalSOSCertCore.lean and Cert*.lean, 38 compared theorems, 1 internal arithmetic helper, and 9 certificate theorems, excluding the separate Sanity.lean target; separately, Sanity.lean verifies 101 theorems covering 29/29 binder-bearing compared theorems and 36/36 specification definitions in Defs.lean/Challenge.lean while the 67 certificate-support definitions/abbreviations are exercised directly by the kernel-checked SOS proof; 0 sorry in Solution.lean and the proved library, 0 native_decide, standard axioms only; Palomar Comparator checks Solution.lean against the 38 specification stubs in Challenge.lean via comparator.json; theorem6_strict_submultiplicativity_gap certifies 154624/100000 < kg2 * kgFixed3to2 6 6 <= kg2 * kg3to2 and K3 < 154624/100000 for any free real scalar K3 <= 1455/1000, with no Lean definition of K_G(3) so non-factorization against K_G(3) <= 1.455 is a prose corollary)."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -278,14 +309,14 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Automated research and Lean 4 formalization workflow using AI systems paired with the Lean 4 kernel (lake build, Verify.lean) and Palomar Comparator, under author problem framing, verification standards, and audit review; individual AI model versions and session logs are unrecorded in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "cloud and local machines"
       prompting_notes: "Generated and checked by AI systems, under author problem framing, verification standards, and audit review; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while mechanical verification was performed by the Lean 4 kernel and Palomar Comparator."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems, under author problem framing, verification standards, and audit review. Role split: the human author defined the problem framing, verification standards, and audit review without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build and Verify.lean axiom checks) and Palomar Comparator performed mechanical proof checking. Specific discovery/formalization model details and prompt transcripts are unrecorded in this repository (models: []), and internal audit-session metadata are omitted from the public repository export. No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "None across the 38 compared propositions in Challenge.lean and the companion archive (https://mathdiscoveries.org/results/icosahedral-bloch-planar-grothendieck-bound); statement-fidelity claim mappings are recorded in the alignment ledger below."
@@ -294,7 +325,7 @@ review:
   status: agent-reviewed
   reviewers:
     - "AI systems (automated statement-fidelity assessment)"
-  notes: "Checked via IcosahedralGrothendieck/Verify.lean (151 audited public declarations across 14 library modules plus Verify.lean, Sanity.lean, and Solution.lean; 18 .lean files total including Challenge.lean) and IcosahedralGrothendieck/Sanity.lean (101 Sanity theorems: 29 hypothesis-satisfiability witnesses matching all 29/29 binder-bearing compared theorems, 36 affirmative definition tests, and 36 negative definition tests covering all 36/36 public definitions; 38 compared theorems checked locally with Comparator by comparing Solution.lean against the 38 specification stubs in Challenge.lean via comparator.json; zero sorry in Solution.lean and the proved library, zero native_decide, standard axioms only). Pure-kernel Lean 4 build and axiom checks are recorded in IcosahedralGrothendieck/receipt.json and IcosahedralGrothendieck/axioms.out; this package has not yet been submitted to the external Palomar Registry. An automated statement-fidelity assessment mapped all 38 formal Lean theorem statements against their informal mathematical statements in the alignment ledger below (internal audit-session records are omitted from public exports). No human mathematician has yet refereed the proof."
+  notes: "Checked via IcosahedralGrothendieck/Verify.lean (151 #print axioms queries across the 14 library modules—covering all 36 specification definitions in Defs.lean/Challenge.lean, all 67 certificate-support definitions/abbreviations in RationalSOSCertCore.lean and Cert*.lean, all 38 compared theorems, 1 internal arithmetic helper, and 9 certificate theorems—excluding the separate Sanity.lean target; 18 .lean files total including Verify.lean, Sanity.lean, Solution.lean, and Challenge.lean) and separately via IcosahedralGrothendieck/Sanity.lean (101 Sanity theorems: 29 hypothesis-satisfiability witnesses matching all 29/29 binder-bearing compared theorems, plus 36 affirmative and 36 negative definition tests covering all 36/36 specification definitions in Defs.lean/Challenge.lean, distinct from the 67 certificate-support definitions/abbreviations exercised directly by the kernel-checked SOS proof; 38 compared theorems checked locally with Comparator by comparing Solution.lean against the 38 specification stubs in Challenge.lean via comparator.json; zero sorry in Solution.lean and the proved library, zero native_decide, standard axioms only). Pure-kernel Lean 4 build and axiom checks are recorded in IcosahedralGrothendieck/receipt.json and IcosahedralGrothendieck/axioms.out; this package has not yet been submitted to the external Palomar Registry. An automated statement-fidelity assessment mapped all 38 formal Lean theorem statements against their informal mathematical statements in the alignment ledger below (internal audit-session records are omitted from public exports). No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "IcosahedralGrothendieck"

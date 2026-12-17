@@ -6,7 +6,7 @@
     }
   ],
   "title": "Certified Six-Setting Bounds and Planar Witness Bifurcation for the Spatial-to-Planar Grothendieck Constant K_G(3 -> 2) and Complex-over-Real Qubit Nonlocality",
-  "description": "Lean 4 + Mathlib formalization (icosahedral-bloch-planar-grothendieck-bound; 38 compared theorems [11 main theorems and 27 supporting propositions/lemmas across seven thematic groups], 151 audited public declarations, zero sorry in Solution.lean and the proved library [Challenge.lean contains 38 specification placeholders], zero native_decide, standard axioms only). Generated and checked by AI systems, under author problem framing, verification standards, and audit review. No human mathematician has yet refereed the proof.",
+  "description": "Lean 4 + Mathlib formalization (icosahedral-bloch-planar-grothendieck-bound; 38 compared theorems [11 main theorems and 27 supporting propositions/lemmas across seven thematic groups], 151 public library declarations verified via #print axioms in Verify.lean [36 specification definitions, 67 certificate-support definitions/abbreviations, and 48 library theorems], plus a separate 101-theorem Sanity.lean target covering all 29/29 binder-bearing compared theorems and 36/36 specification definitions, zero sorry in Solution.lean and the proved library [Challenge.lean contains 38 specification placeholders], zero native_decide, standard axioms only). Generated and checked by AI systems, under author problem framing, verification standards, and audit review. No human mathematician has yet refereed the proof.",
   "upload_type": "software",
   "access_right": "open",
   "license": "apache-2.0",
@@ -118,6 +118,21 @@
     },
     {
       "identifier": "https://doi.org/10.1103/PhysRevLett.102.020505",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1103/PhysRevA.80.042114",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/978-3-642-14165-2_4",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.4086/toc.2014.v010a004",
       "relation": "references",
       "resource_type": "publication-article"
     },
