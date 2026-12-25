@@ -1,0 +1,2110 @@
+{
+  "schema_version": 2,
+  "paper_title": "Certified Six-Setting Bounds and Planar Witness Bifurcation for the Spatial-to-Planar Grothendieck Constant and Complex-over-Real Qubit Nonlocality",
+  "human_referee_status": "pending",
+  "lean": {
+    "enabled": true,
+    "leandir": "lean",
+    "target": "IcosahedralGrothendieck",
+    "root_module": "IcosahedralGrothendieck.Verify",
+    "verify_file": "IcosahedralGrothendieck/Verify.lean",
+    "axioms_out": "IcosahedralGrothendieck/axioms.out",
+    "receipt_json": "IcosahedralGrothendieck/receipt.json",
+    "allow_native_decide": false,
+    "allow_partial_in_helpers": false,
+    "require_full_verify_coverage": false,
+    "closure_hashes": {
+      "IcosahedralGrothendieck.lean": "041d6f2b3aebb1ef4ba373fb06d012a055eb6345af63f6f2bbe28affa1d728f0",
+      "IcosahedralGrothendieck/CertEM.lean": "f9ceac72ea841ff7170eb2926e3b8c6948537f2bb805011d701c8f33d89c2d3d",
+      "IcosahedralGrothendieck/CertEP.lean": "da46a53f6668a92a625a6b7f602be51e6f0fa9bbc1528ab866d83c6d50a69dde",
+      "IcosahedralGrothendieck/CertOM.lean": "855b53f488cf69bc8065ddcf6c5f4b97482089eb0c8b57c5c70a3bf7431bab48",
+      "IcosahedralGrothendieck/CertOP.lean": "b112b3484ca43a264c458b2e1efeeac8231822362817ec44070544df726f09f7",
+      "IcosahedralGrothendieck/CertPoly.lean": "3ebf7514b0ec59ee3342b77e0c479d159eecc0fee7f73b877d074d0df159aa37",
+      "IcosahedralGrothendieck/Defs.lean": "4c49736b404044273697ee17b591bed0b0aad7ecf28baafd0b99d8f355723209",
+      "IcosahedralGrothendieck/GrothendieckBridge.lean": "84b77a28f29b62b7ef55f1c03217d72985b55dc630565e9767c5b077d2d9d80b",
+      "IcosahedralGrothendieck/IcosahedralSpectral.lean": "7df61e9d516f1965b53751238d9dd4330e2e90481944bd8ac05c66d2d5c38b23",
+      "IcosahedralGrothendieck/PlanarBifurcation.lean": "5b61a9ac101ccd698ab6b385d6d14640de3b53ac2b37dbc8692cecef719ce305",
+      "IcosahedralGrothendieck/PlanarSuboptimality.lean": "dfc01ad357a69caf28346111eb5eb73e8b4d9bffdc8f78312e317a9654f56307",
+      "IcosahedralGrothendieck/RationalSOSCertCore.lean": "76a668d556f63c636f0aa57612f1db8384126c871b7e6cf3e172824ee9605b56",
+      "IcosahedralGrothendieck/RationalSOSCertificate.lean": "64e1631da718f6e180d9822155118e828c14199374fc8be93d5ea3a1e0a9d615",
+      "IcosahedralGrothendieck/Verify.lean": "80cd7cbdedf6b2f8bf40dbf2a587465b34048d3b4d62fecef6664830a470c1a1",
+      "IcosahedralGrothendieck/WernerBridge.lean": "01666e733dac0893d81ff5b3a06bc89095719b7b64bfc5872da8cd7f8f6ff8e0"
+    },
+    "config_hashes": {
+      "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+      "lake-manifest.json": "132aae51f967c878edccc61716c0089a3dbbdf8e573777e57c615f7a9b9b2de8",
+      "lakefile_stanzas": "374537222be904d9cafb97fed4d76e362c54ced41bd426fa11bbe8a21348859b"
+    },
+    "closure_code_signatures": {
+      "IcosahedralGrothendieck.lean": {
+        "code_sha256": "ac6be35af4ab5b81e6e567bf66bf9c1384e4bf4f19682e918df5c7f0bd137864",
+        "code_lines": 14,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "IcosahedralGrothendieck/CertEM.lean": {
+        "code_sha256": "39e9faaddd1ca5f2b59dfde5f484bbaa9ce3b7a8a5d8ee54e657a48d456da720",
+        "code_lines": 3190,
+        "doc_slots": [
+          [
+            8,
+            false,
+            "decl_doc"
+          ],
+          [
+            67,
+            false,
+            "decl_doc"
+          ],
+          [
+            126,
+            false,
+            "decl_doc"
+          ],
+          [
+            185,
+            false,
+            "decl_doc"
+          ],
+          [
+            2227,
+            false,
+            "decl_doc"
+          ],
+          [
+            3180,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "IcosahedralGrothendieck/CertEP.lean": {
+        "code_sha256": "9ebb9fbc329c4920e9e6b0746323a517371c020fefd51ea4a87448d79db4fcf7",
+        "code_lines": 4275,
+        "doc_slots": [
+          [
+            8,
+            false,
+            "decl_doc"
+          ],
+          [
+            88,
+            false,
+            "decl_doc"
+          ],
+          [
+            168,
+            false,
+            "decl_doc"
+          ],
+          [
+            248,
+            false,
+            "decl_doc"
+          ],
+          [
+            3073,
+            false,
+            "decl_doc"
+          ],
+          [
+            4265,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "IcosahedralGrothendieck/CertOM.lean": {
+        "code_sha256": "68ef6a047a14572ca2a9dd413f72df97911f2b8e75fb42cc30c2535446f8c561",
+        "code_lines": 3329,
+        "doc_slots": [
+          [
+            8,
+            false,
+            "decl_doc"
+          ],
+          [
+            71,
+            false,
+            "decl_doc"
+          ],
+          [
+            134,
+            false,
+            "decl_doc"
+          ],
+          [
+            197,
+            false,
+            "decl_doc"
+          ],
+          [
+            2381,
+            false,
+            "decl_doc"
+          ],
+          [
+            3319,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "IcosahedralGrothendieck/CertOP.lean": {
+        "code_sha256": "58cb14d3ffba80401668fee0150f04b3fb75f18292d3252fef33c319d77d5b33",
+        "code_lines": 3844,
+        "doc_slots": [
+          [
+            8,
+            false,
+            "decl_doc"
+          ],
+          [
+            83,
+            false,
+            "decl_doc"
+          ],
+          [
+            158,
+            false,
+            "decl_doc"
+          ],
+          [
+            233,
+            false,
+            "decl_doc"
+          ],
+          [
+            2799,
+            false,
+            "decl_doc"
+          ],
+          [
+            3834,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "IcosahedralGrothendieck/CertPoly.lean": {
+        "code_sha256": "1ca747a51b4a8c2d3270bc6e80b047fc98c9dc7acfb6df317628db657396dd4b",
+        "code_lines": 85,
+        "doc_slots": [
+          [
+            12,
+            false,
+            "decl_doc"
+          ],
+          [
+            82,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "IcosahedralGrothendieck/Defs.lean": {
+        "code_sha256": "5ae5dc4873e4b4537f7022a81fb193952880c219eab7a5501ce09150a778db0b",
+        "code_lines": 125,
+        "doc_slots": [
+          [
+            14,
+            false,
+            "mod_doc"
+          ],
+          [
+            16,
+            false,
+            "decl_doc"
+          ],
+          [
+            18,
+            false,
+            "decl_doc"
+          ],
+          [
+            20,
+            false,
+            "decl_doc"
+          ],
+          [
+            22,
+            false,
+            "decl_doc"
+          ],
+          [
+            24,
+            false,
+            "decl_doc"
+          ],
+          [
+            26,
+            false,
+            "decl_doc"
+          ],
+          [
+            28,
+            false,
+            "decl_doc"
+          ],
+          [
+            30,
+            false,
+            "decl_doc"
+          ],
+          [
+            33,
+            false,
+            "decl_doc"
+          ],
+          [
+            36,
+            false,
+            "decl_doc"
+          ],
+          [
+            39,
+            false,
+            "decl_doc"
+          ],
+          [
+            42,
+            false,
+            "decl_doc"
+          ],
+          [
+            44,
+            false,
+            "decl_doc"
+          ],
+          [
+            47,
+            false,
+            "decl_doc"
+          ],
+          [
+            52,
+            false,
+            "decl_doc"
+          ],
+          [
+            54,
+            false,
+            "decl_doc"
+          ],
+          [
+            61,
+            false,
+            "decl_doc"
+          ],
+          [
+            63,
+            false,
+            "decl_doc"
+          ],
+          [
+            65,
+            false,
+            "decl_doc"
+          ],
+          [
+            68,
+            false,
+            "decl_doc"
+          ],
+          [
+            75,
+            false,
+            "decl_doc"
+          ],
+          [
+            78,
+            false,
+            "decl_doc"
+          ],
+          [
+            80,
+            false,
+            "decl_doc"
+          ],
+          [
+            85,
+            false,
+            "decl_doc"
+          ],
+          [
+            90,
+            false,
+            "decl_doc"
+          ],
+          [
+            92,
+            false,
+            "decl_doc"
+          ],
+          [
+            96,
+            false,
+            "decl_doc"
+          ],
+          [
+            101,
+            false,
+            "decl_doc"
+          ],
+          [
+            106,
+            false,
+            "decl_doc"
+          ],
+          [
+            108,
+            false,
+            "decl_doc"
+          ],
+          [
+            110,
+            false,
+            "decl_doc"
+          ],
+          [
+            112,
+            false,
+            "decl_doc"
+          ],
+          [
+            115,
+            false,
+            "decl_doc"
+          ],
+          [
+            118,
+            false,
+            "decl_doc"
+          ],
+          [
+            120,
+            false,
+            "decl_doc"
+          ],
+          [
+            122,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "IcosahedralGrothendieck/GrothendieckBridge.lean": {
+        "code_sha256": "f0d8a92dd93c946f0db57234397547862ba63b3ead31d28b6bb147849e52753a",
+        "code_lines": 334,
+        "doc_slots": [
+          [
+            6,
+            false,
+            "mod_doc"
+          ],
+          [
+            274,
+            false,
+            "decl_doc"
+          ],
+          [
+            310,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "IcosahedralGrothendieck/IcosahedralSpectral.lean": {
+        "code_sha256": "5d891708f15688ca20da3c9049c02bcbee236a0e1d6688a826fff210ff6b6184",
+        "code_lines": 413,
+        "doc_slots": [
+          [
+            7,
+            false,
+            "mod_doc"
+          ],
+          [
+            9,
+            false,
+            "decl_doc"
+          ],
+          [
+            12,
+            false,
+            "decl_doc"
+          ],
+          [
+            16,
+            false,
+            "decl_doc"
+          ],
+          [
+            30,
+            false,
+            "decl_doc"
+          ],
+          [
+            72,
+            false,
+            "decl_doc"
+          ],
+          [
+            123,
+            false,
+            "decl_doc"
+          ],
+          [
+            199,
+            false,
+            "decl_doc"
+          ],
+          [
+            258,
+            false,
+            "decl_doc"
+          ],
+          [
+            262,
+            false,
+            "mod_doc"
+          ],
+          [
+            330,
+            false,
+            "decl_doc"
+          ],
+          [
+            365,
+            false,
+            "decl_doc"
+          ],
+          [
+            387,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "IcosahedralGrothendieck/PlanarBifurcation.lean": {
+        "code_sha256": "28a00ba4d791f092d0010a6336d7cceb042eb0c684d4bc6256f23b710fe369d4",
+        "code_lines": 505,
+        "doc_slots": [
+          [
+            9,
+            false,
+            "mod_doc"
+          ],
+          [
+            11,
+            false,
+            "mod_doc"
+          ],
+          [
+            27,
+            false,
+            "decl_doc"
+          ],
+          [
+            56,
+            false,
+            "decl_doc"
+          ],
+          [
+            71,
+            false,
+            "decl_doc"
+          ],
+          [
+            122,
+            false,
+            "decl_doc"
+          ],
+          [
+            152,
+            false,
+            "decl_doc"
+          ],
+          [
+            256,
+            false,
+            "decl_doc"
+          ],
+          [
+            278,
+            false,
+            "mod_doc"
+          ],
+          [
+            339,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "IcosahedralGrothendieck/PlanarSuboptimality.lean": {
+        "code_sha256": "b7945fdcaf3f77f5a2b22ef4ffaa408208b3e48a5e3949338b3062bf58b3f136",
+        "code_lines": 68,
+        "doc_slots": [
+          [
+            6,
+            false,
+            "mod_doc"
+          ],
+          [
+            35,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "IcosahedralGrothendieck/RationalSOSCertCore.lean": {
+        "code_sha256": "9e4a140596b36cc36800d63c4e6672d707db291718705146396caeefd9ed95a1",
+        "code_lines": 215,
+        "doc_slots": [
+          [
+            5,
+            false,
+            "mod_doc"
+          ],
+          [
+            7,
+            false,
+            "decl_doc"
+          ],
+          [
+            10,
+            false,
+            "decl_doc"
+          ],
+          [
+            13,
+            false,
+            "decl_doc"
+          ],
+          [
+            16,
+            false,
+            "decl_doc"
+          ],
+          [
+            19,
+            false,
+            "decl_doc"
+          ],
+          [
+            23,
+            false,
+            "decl_doc"
+          ],
+          [
+            27,
+            false,
+            "decl_doc"
+          ],
+          [
+            28,
+            false,
+            "decl_doc"
+          ],
+          [
+            29,
+            false,
+            "mod_doc"
+          ],
+          [
+            29,
+            false,
+            "decl_doc"
+          ],
+          [
+            32,
+            false,
+            "decl_doc"
+          ],
+          [
+            40,
+            false,
+            "decl_doc"
+          ],
+          [
+            45,
+            false,
+            "decl_doc"
+          ],
+          [
+            57,
+            false,
+            "decl_doc"
+          ],
+          [
+            59,
+            false,
+            "decl_doc"
+          ],
+          [
+            62,
+            false,
+            "decl_doc"
+          ],
+          [
+            66,
+            false,
+            "decl_doc"
+          ],
+          [
+            71,
+            false,
+            "decl_doc"
+          ],
+          [
+            74,
+            false,
+            "decl_doc"
+          ],
+          [
+            77,
+            false,
+            "decl_doc"
+          ],
+          [
+            85,
+            false,
+            "decl_doc"
+          ],
+          [
+            93,
+            false,
+            "decl_doc"
+          ],
+          [
+            96,
+            false,
+            "decl_doc"
+          ],
+          [
+            98,
+            false,
+            "decl_doc"
+          ],
+          [
+            101,
+            false,
+            "decl_doc"
+          ],
+          [
+            104,
+            false,
+            "decl_doc"
+          ],
+          [
+            108,
+            false,
+            "decl_doc"
+          ],
+          [
+            113,
+            false,
+            "decl_doc"
+          ],
+          [
+            119,
+            false,
+            "decl_doc"
+          ],
+          [
+            122,
+            false,
+            "decl_doc"
+          ],
+          [
+            126,
+            false,
+            "decl_doc"
+          ],
+          [
+            132,
+            false,
+            "decl_doc"
+          ],
+          [
+            138,
+            false,
+            "decl_doc"
+          ],
+          [
+            140,
+            false,
+            "decl_doc"
+          ],
+          [
+            146,
+            false,
+            "decl_doc"
+          ],
+          [
+            149,
+            false,
+            "decl_doc"
+          ],
+          [
+            152,
+            false,
+            "decl_doc"
+          ],
+          [
+            154,
+            false,
+            "decl_doc"
+          ],
+          [
+            156,
+            false,
+            "decl_doc"
+          ],
+          [
+            163,
+            false,
+            "decl_doc"
+          ],
+          [
+            165,
+            false,
+            "mod_doc"
+          ],
+          [
+            165,
+            false,
+            "decl_doc"
+          ],
+          [
+            168,
+            false,
+            "decl_doc"
+          ],
+          [
+            171,
+            false,
+            "decl_doc"
+          ],
+          [
+            175,
+            false,
+            "decl_doc"
+          ],
+          [
+            180,
+            false,
+            "decl_doc"
+          ],
+          [
+            183,
+            false,
+            "decl_doc"
+          ],
+          [
+            186,
+            false,
+            "decl_doc"
+          ],
+          [
+            193,
+            false,
+            "decl_doc"
+          ],
+          [
+            197,
+            false,
+            "decl_doc"
+          ],
+          [
+            210,
+            false,
+            "decl_doc"
+          ],
+          [
+            212,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "IcosahedralGrothendieck/RationalSOSCertificate.lean": {
+        "code_sha256": "27cdd47a5627491fcb559858a3d9826ed82008268e76feab53c073ab57844bcf",
+        "code_lines": 861,
+        "doc_slots": [
+          [
+            15,
+            false,
+            "mod_doc"
+          ],
+          [
+            17,
+            false,
+            "mod_doc"
+          ],
+          [
+            17,
+            false,
+            "decl_doc"
+          ],
+          [
+            21,
+            false,
+            "decl_doc"
+          ],
+          [
+            28,
+            false,
+            "decl_doc"
+          ],
+          [
+            36,
+            false,
+            "mod_doc"
+          ],
+          [
+            288,
+            false,
+            "mod_doc"
+          ],
+          [
+            604,
+            false,
+            "mod_doc"
+          ],
+          [
+            604,
+            false,
+            "decl_doc"
+          ],
+          [
+            606,
+            false,
+            "decl_doc"
+          ],
+          [
+            615,
+            false,
+            "decl_doc"
+          ],
+          [
+            689,
+            false,
+            "decl_doc"
+          ],
+          [
+            713,
+            false,
+            "mod_doc"
+          ],
+          [
+            713,
+            false,
+            "decl_doc"
+          ],
+          [
+            743,
+            false,
+            "decl_doc"
+          ],
+          [
+            765,
+            false,
+            "mod_doc"
+          ],
+          [
+            765,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "IcosahedralGrothendieck/Verify.lean": {
+        "code_sha256": "0c5d167a998262c14ef7557f8b09ad8cdcba7d05749cd376aebb9a5b9fed1c1c",
+        "code_lines": 155,
+        "doc_slots": [
+          [
+            4,
+            false,
+            "mod_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "IcosahedralGrothendieck/WernerBridge.lean": {
+        "code_sha256": "6617859f392dc1680fe07108e8ca12ae949f0f451f190006c6f2b9acb04dc4ea",
+        "code_lines": 223,
+        "doc_slots": [
+          [
+            6,
+            false,
+            "mod_doc"
+          ],
+          [
+            8,
+            false,
+            "decl_doc"
+          ],
+          [
+            14,
+            false,
+            "decl_doc"
+          ],
+          [
+            17,
+            false,
+            "decl_doc"
+          ],
+          [
+            26,
+            false,
+            "decl_doc"
+          ],
+          [
+            35,
+            false,
+            "decl_doc"
+          ],
+          [
+            42,
+            false,
+            "decl_doc"
+          ],
+          [
+            48,
+            false,
+            "decl_doc"
+          ],
+          [
+            76,
+            false,
+            "decl_doc"
+          ],
+          [
+            88,
+            false,
+            "decl_doc"
+          ],
+          [
+            100,
+            false,
+            "decl_doc"
+          ],
+          [
+            108,
+            false,
+            "decl_doc"
+          ],
+          [
+            117,
+            false,
+            "decl_doc"
+          ],
+          [
+            178,
+            false,
+            "decl_doc"
+          ],
+          [
+            197,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      }
+    }
+  },
+  "core_definitions": [
+    {
+      "name": "IcosahedralGrothendieck.unitVecD",
+      "role": "core",
+      "prose_ref": "Section 2 (d-dimensional unit sphere)",
+      "note": "Sum of squared coordinates equals 1 on Fin d -> R."
+    },
+    {
+      "name": "IcosahedralGrothendieck.dotD",
+      "role": "core",
+      "prose_ref": "Section 2 (Euclidean inner product)",
+      "note": "Standard inner product sum_k u_k v_k in R^d."
+    },
+    {
+      "name": "IcosahedralGrothendieck.unitVec3",
+      "role": "core",
+      "prose_ref": "Section 2 (Bloch unit sphere S^2)",
+      "note": "Three-coordinate specialization u_0^2 + u_1^2 + u_2^2 = 1."
+    },
+    {
+      "name": "IcosahedralGrothendieck.dot3",
+      "role": "core",
+      "prose_ref": "Section 2 (Bloch inner product)",
+      "note": "Euclidean inner product in R^3."
+    },
+    {
+      "name": "IcosahedralGrothendieck.unitVec2",
+      "role": "core",
+      "prose_ref": "Section 2 (planar unit circle S^1)",
+      "note": "Two-coordinate specialization a_0^2 + a_1^2 = 1."
+    },
+    {
+      "name": "IcosahedralGrothendieck.dot2",
+      "role": "core",
+      "prose_ref": "Section 2 (planar inner product)",
+      "note": "Euclidean inner product in R^2."
+    },
+    {
+      "name": "IcosahedralGrothendieck.signVal",
+      "role": "core",
+      "prose_ref": "Section 2 (dichotomic sign map)",
+      "note": "Maps true to +1 and false to -1."
+    },
+    {
+      "name": "IcosahedralGrothendieck.classicalBellVal",
+      "role": "core",
+      "prose_ref": "Section 2 (classical Bell functional)",
+      "note": "Bilinear sum sum_{i,j} M_{ij} signVal(a_i) signVal(b_j)."
+    },
+    {
+      "name": "IcosahedralGrothendieck.quantum2BellVal",
+      "role": "core",
+      "prose_ref": "Section 2 (planar Bell functional)",
+      "note": "Bilinear sum sum_{i,j} M_{ij} dot2(a_i, b_j)."
+    },
+    {
+      "name": "IcosahedralGrothendieck.quantum3BellVal",
+      "role": "core",
+      "prose_ref": "Section 2 (spatial Bell functional)",
+      "note": "Bilinear sum sum_{i,j} M_{ij} dot3(u_i, v_j)."
+    },
+    {
+      "name": "IcosahedralGrothendieck.quantumDBellVal",
+      "role": "core",
+      "prose_ref": "Section 2 (rank-d Bell functional)",
+      "note": "Bilinear sum sum_{i,j} M_{ij} dotD(u_i, v_j)."
+    },
+    {
+      "name": "IcosahedralGrothendieck.HasClassicalBound",
+      "role": "core",
+      "prose_ref": "Section 2 (classical bound predicate)",
+      "note": "Two-sided absolute bound |classicalBellVal M a b| ≤ B."
+    },
+    {
+      "name": "IcosahedralGrothendieck.HasPlanarBound",
+      "role": "core",
+      "prose_ref": "Section 2 (planar bound predicate)",
+      "note": "One-sided bound quantum2BellVal M a b ≤ B_2 on unit-circle inputs."
+    },
+    {
+      "name": "IcosahedralGrothendieck.AreCoplanarInR3",
+      "role": "core",
+      "prose_ref": "Section 2 (shared-plane coplanarity)",
+      "note": "All vectors u_i and v_j lie in the span of one orthonormal pair (e_1, e_2)."
+    },
+    {
+      "name": "IcosahedralGrothendieck.rotBy",
+      "role": "core",
+      "prose_ref": "Section 2 (algebraic SO(2) gauge rotation)",
+      "note": "Rational-coordinate rotation [c_0 w_0 + c_1 w_1, -c_1 w_0 + c_0 w_1]."
+    },
+    {
+      "name": "IcosahedralGrothendieck.seidelS",
+      "role": "core",
+      "prose_ref": "Section 2 (6x6 Seidel conference matrix)",
+      "note": "Symmetric 5-wheel conference matrix with diagonal 0 and off-diagonal +/-1."
+    },
+    {
+      "name": "IcosahedralGrothendieck.icosahedralBellMat",
+      "role": "core",
+      "prose_ref": "Section 2 (icosahedral Bell family M_mu)",
+      "note": "One-parameter shift M_mu = S + mu I_6."
+    },
+    {
+      "name": "IcosahedralGrothendieck.icosahedral52Mat",
+      "role": "core",
+      "prose_ref": "Section 2 (integer witness matrix 5S + 2I_6)",
+      "note": "Integer multiple 5 S + 2 I_6 corresponding to mu = 2/5."
+    },
+    {
+      "name": "IcosahedralGrothendieck.chshMat",
+      "role": "core",
+      "prose_ref": "Section 2 (CHSH Bell matrix)",
+      "note": "Standard 2x2 CHSH matrix [[1, 1], [1, -1]]."
+    },
+    {
+      "name": "IcosahedralGrothendieck.uWit",
+      "role": "core",
+      "prose_ref": "Section 2 (rational Bloch witness u^wit)",
+      "note": "Six exact rational stereographic unit vectors in Q^3 cap S^2."
+    },
+    {
+      "name": "IcosahedralGrothendieck.pauliObs",
+      "role": "core",
+      "prose_ref": "Section 2 (qubit Pauli observable A(u))",
+      "note": "2x2 complex matrix u_0 sigma_x + u_1 sigma_y + u_2 sigma_z."
+    },
+    {
+      "name": "IcosahedralGrothendieck.unsharpPauliObs",
+      "role": "core",
+      "prose_ref": "Section 2 (unbiased unsharp Pauli observable)",
+      "note": "Scaled Pauli observable eta A(u)."
+    },
+    {
+      "name": "IcosahedralGrothendieck.kron2",
+      "role": "core",
+      "prose_ref": "Section 2 (4x4 Kronecker product)",
+      "note": "Tensor product A otimes B in the computational basis."
+    },
+    {
+      "name": "IcosahedralGrothendieck.singletProj",
+      "role": "core",
+      "prose_ref": "Section 2 (singlet projector)",
+      "note": "Two-qubit rank-1 projector onto (|01> - |10>)/√2."
+    },
+    {
+      "name": "IcosahedralGrothendieck.wernerState",
+      "role": "core",
+      "prose_ref": "Section 2 (Werner density matrix rho_V)",
+      "note": "Isotropic mixture V |psi^-><psi^-| + ((1 - V)/4) I_4."
+    },
+    {
+      "name": "IcosahedralGrothendieck.wernerBellCorr",
+      "role": "core",
+      "prose_ref": "Section 2 (Werner Pauli Bell value)",
+      "note": "Real part of sum M_{ij} Tr[(A(u_i) otimes A(v_j)) rho_V]."
+    },
+    {
+      "name": "IcosahedralGrothendieck.unsharpWernerBellCorr",
+      "role": "core",
+      "prose_ref": "Section 2 (unsharp Werner Pauli value)",
+      "note": "Real part of sum M_{ij} Tr[(A_{eta_A}(u_i) otimes A_{eta_B}(v_j)) rho_V]."
+    },
+    {
+      "name": "IcosahedralGrothendieck.planarWitnessCurve",
+      "role": "core",
+      "prose_ref": "Section 2 (piecewise planar witness curve)",
+      "note": "Branch 6 sqrt((5 - μ²)/(1 - μ²)) for μ ≤ √2 - 1, else 12 + 6μ."
+    },
+    {
+      "name": "IcosahedralGrothendieck.icoCubicT",
+      "role": "helper",
+      "prose_ref": "Section 5.2 (auxiliary cubic polynomial)",
+      "note": "Cubic 5 t^3 - 5 t^2 - 5 t + 1 eliminating t_0 = mu_opt / sqrt(5)."
+    },
+    {
+      "name": "IcosahedralGrothendieck.icoDegree6Poly",
+      "role": "core",
+      "prose_ref": "Section 2 (degree-6 ceiling polynomial)",
+      "note": "Sextic r^6 - 52 r^4 + 48 r^2 + 16 whose unique root in [1, 5] is r_ico."
+    },
+    {
+      "name": "IcosahedralGrothendieck.sdp1",
+      "role": "core",
+      "prose_ref": "Section 2 (classical LHV optimum sdp1)",
+      "note": "Supremum of classicalBellVal M over all deterministic Boolean sign assignments."
+    },
+    {
+      "name": "IcosahedralGrothendieck.sdp2",
+      "role": "core",
+      "prose_ref": "Section 2 (planar optimum sdp2)",
+      "note": "Supremum of quantum2BellVal M over all unit-circle vector families in S^1."
+    },
+    {
+      "name": "IcosahedralGrothendieck.sdp3",
+      "role": "core",
+      "prose_ref": "Section 2 (spatial Bloch optimum sdp3)",
+      "note": "Supremum of quantum3BellVal M over all Bloch unit-sphere vector families in S^2."
+    },
+    {
+      "name": "IcosahedralGrothendieck.kgFixed3to2",
+      "role": "core",
+      "prose_ref": "Section 2 (fixed-size Grothendieck constant K_G^(m,n)(3 -> 2))",
+      "note": "Supremum of sdp3 M / sdp2 M over nonzero real m x n matrices M ≠ 0."
+    },
+    {
+      "name": "IcosahedralGrothendieck.kg3to2",
+      "role": "core",
+      "prose_ref": "Section 2 (spatial-to-planar Grothendieck constant K_G(3 -> 2))",
+      "note": "Supremum of sdp3 M / sdp2 M over all finite dimensions m, n and nonzero M ≠ 0."
+    },
+    {
+      "name": "IcosahedralGrothendieck.kg2",
+      "role": "core",
+      "prose_ref": "Section 2 (planar-to-classical Grothendieck constant K_G(2))",
+      "note": "Supremum of sdp2 M / sdp1 M over all finite dimensions m, n and nonzero M ≠ 0."
+    }
+  ],
+  "sanity_witnesses": [
+    {
+      "decl": "IcosahedralGrothendieck.seidelS_transpose",
+      "description": "Transpose symmetry of the 6x6 Seidel conference matrix",
+      "expected_equality": "seidelS.transpose = seidelS"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.seidelS_sq",
+      "description": "Conference square identity S^2 = 5 I_6 of the 6x6 Seidel matrix",
+      "expected_equality": "seidelS * seidelS = (5 : ℝ) • (1 : Matrix (Fin 6) (Fin 6) ℝ)"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.theorem5_uWit_quantum3_exact",
+      "description": "Exact rational Bloch Bell score Q_{3,Q} of 5S + 2I_6 on uWit",
+      "expected_equality": "quantum3BellVal icosahedral52Mat uWit uWit = (113047216673478716847534 / 1429492989054183294457 : ℝ)"
+    }
+  ],
+  "theorem_signatures": [
+    {
+      "claim_id": "pauliObs_conjTranspose",
+      "decl": "IcosahedralGrothendieck.pauliObs_conjTranspose",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.pauliObs_conjTranspose_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "pauliObs_trace",
+      "decl": "IcosahedralGrothendieck.pauliObs_trace",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.pauliObs_trace_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "pauliObs_sq",
+      "decl": "IcosahedralGrothendieck.pauliObs_sq",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.pauliObs_sq_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "theorem1_pauliObs_real_iff",
+      "decl": "IcosahedralGrothendieck.theorem1_pauliObs_real_iff",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.theorem1_pauliObs_real_iff_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "wernerState_trace",
+      "decl": "IcosahedralGrothendieck.wernerState_trace",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.wernerState_trace_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "wernerState_conjTranspose",
+      "decl": "IcosahedralGrothendieck.wernerState_conjTranspose",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.wernerState_conjTranspose_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "theorem1_wernerState_posSemidef_iff",
+      "decl": "IcosahedralGrothendieck.theorem1_wernerState_posSemidef_iff",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.theorem1_wernerState_posSemidef_iff_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "theorem1_werner_pauli_born_trace",
+      "decl": "IcosahedralGrothendieck.theorem1_werner_pauli_born_trace",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.theorem1_werner_pauli_born_trace_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "unsharp_werner_pauli_born_trace",
+      "decl": "IcosahedralGrothendieck.unsharp_werner_pauli_born_trace",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.unsharp_werner_pauli_born_trace_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "wernerBellCorr_eq_quantum3",
+      "decl": "IcosahedralGrothendieck.wernerBellCorr_eq_quantum3",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.wernerBellCorr_eq_quantum3_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "unsharpWernerBellCorr_eq_quantum3",
+      "decl": "IcosahedralGrothendieck.unsharpWernerBellCorr_eq_quantum3",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.unsharpWernerBellCorr_eq_quantum3_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "coplanar_quantum3_le_planarBound",
+      "decl": "IcosahedralGrothendieck.coplanar_quantum3_le_planarBound",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.coplanar_quantum3_le_planarBound_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "real_pauli_areCoplanar",
+      "decl": "IcosahedralGrothendieck.real_pauli_areCoplanar",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.real_pauli_areCoplanar_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "theorem1_complex_over_real_witness",
+      "decl": "IcosahedralGrothendieck.theorem1_complex_over_real_witness",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.theorem1_complex_over_real_witness_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "seidelS_transpose",
+      "decl": "IcosahedralGrothendieck.seidelS_transpose",
+      "applicability": "unconditional"
+    },
+    {
+      "claim_id": "seidelS_sq",
+      "decl": "IcosahedralGrothendieck.seidelS_sq",
+      "applicability": "unconditional"
+    },
+    {
+      "claim_id": "theorem2_matrix_square_identity",
+      "decl": "IcosahedralGrothendieck.theorem2_matrix_square_identity",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.theorem2_matrix_square_identity_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "theorem2_universal_tsirelson_upper",
+      "decl": "IcosahedralGrothendieck.theorem2_universal_tsirelson_upper",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.theorem2_universal_tsirelson_upper_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "theorem2_universal_tsirelson_attained",
+      "decl": "IcosahedralGrothendieck.theorem2_universal_tsirelson_attained",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.theorem2_universal_tsirelson_attained_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "theorem2_spatial_tsirelson_bound",
+      "decl": "IcosahedralGrothendieck.theorem2_spatial_tsirelson_bound",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.theorem2_spatial_tsirelson_bound_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "theorem3_classical_lhv_bound",
+      "decl": "IcosahedralGrothendieck.theorem3_classical_lhv_bound",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.theorem3_classical_lhv_bound_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "theorem3_classical_lhv_attained_and_crossover",
+      "decl": "IcosahedralGrothendieck.theorem3_classical_lhv_attained_and_crossover",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.theorem3_classical_lhv_attained_and_crossover_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "theorem3_icosahedral52_classical_exact",
+      "decl": "IcosahedralGrothendieck.theorem3_icosahedral52_classical_exact",
+      "applicability": "unconditional"
+    },
+    {
+      "claim_id": "theorem4_planar_witness_attained",
+      "decl": "IcosahedralGrothendieck.theorem4_planar_witness_attained",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.theorem4_planar_witness_attained_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "theorem4_bifurcation_at_sqrt2_sub_one",
+      "decl": "IcosahedralGrothendieck.theorem4_bifurcation_at_sqrt2_sub_one",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.theorem4_bifurcation_at_sqrt2_sub_one_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "theorem4_degree6_ceiling",
+      "decl": "IcosahedralGrothendieck.theorem4_degree6_ceiling",
+      "applicability": "unconditional"
+    },
+    {
+      "claim_id": "theorem4_planar_witness_suboptimal_at_3_10",
+      "decl": "IcosahedralGrothendieck.theorem4_planar_witness_suboptimal_at_3_10",
+      "applicability": "unconditional"
+    },
+    {
+      "claim_id": "rotBy_self",
+      "decl": "IcosahedralGrothendieck.rotBy_self",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.rotBy_self_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "rotBy_unitVec2",
+      "decl": "IcosahedralGrothendieck.rotBy_unitVec2",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.rotBy_unitVec2_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "rotBy_dot2",
+      "decl": "IcosahedralGrothendieck.rotBy_dot2",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.rotBy_dot2_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "uWit_unitVec3",
+      "decl": "IcosahedralGrothendieck.uWit_unitVec3",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.uWit_unitVec3_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "theorem5_uWit_quantum3_exact",
+      "decl": "IcosahedralGrothendieck.theorem5_uWit_quantum3_exact",
+      "applicability": "unconditional"
+    },
+    {
+      "claim_id": "theorem5_icosahedral52_planar_bound",
+      "decl": "IcosahedralGrothendieck.theorem5_icosahedral52_planar_bound",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.theorem5_icosahedral52_planar_bound_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq",
+      "decl": "IcosahedralGrothendieck.theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq",
+      "applicability": "unconditional"
+    },
+    {
+      "claim_id": "theorem5_kg3to2_supremum_lower",
+      "decl": "IcosahedralGrothendieck.theorem5_kg3to2_supremum_lower",
+      "applicability": "unconditional"
+    },
+    {
+      "claim_id": "theorem6_chsh_planar_ratio_sqrt2",
+      "decl": "IcosahedralGrothendieck.theorem6_chsh_planar_ratio_sqrt2",
+      "applicability": "unconditional"
+    },
+    {
+      "claim_id": "theorem6_strict_submultiplicativity_gap",
+      "decl": "IcosahedralGrothendieck.theorem6_strict_submultiplicativity_gap",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.theorem6_strict_submultiplicativity_gap_nonvacuous",
+      "witness_status": "pending_replay"
+    },
+    {
+      "claim_id": "theorem7_unsharp_three_tier_hierarchy",
+      "decl": "IcosahedralGrothendieck.theorem7_unsharp_three_tier_hierarchy",
+      "applicability": "instantiable",
+      "witness_decl": "IcosahedralGrothendieck.Sanity.theorem7_unsharp_three_tier_hierarchy_nonvacuous",
+      "witness_status": "pending_replay"
+    }
+  ],
+  "type_trap_audit": [
+    {
+      "decl": "IcosahedralGrothendieck.planarWitnessCurve",
+      "trap": "real_log_rpow",
+      "operand_key": "Real.sqrt",
+      "guarded_obligation": "Square roots sqrt(2) and sqrt((5 - mu^2)/(1 - mu^2)) in planarWitnessCurve.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The branch guard uses √2 > 0, and on the theorem domain 0 ≤ μ ≤ √2 - 1 of theorem4_planar_witness_attained we have 1 - μ² ≥ 2*√2 - 2 > 0 and (5 - μ²)/(1 - μ²) ≥ 5 > 0."
+    },
+    {
+      "decl": "IcosahedralGrothendieck.planarWitnessCurve",
+      "trap": "real_div",
+      "operand_key": "(1 - μ ^ 2)",
+      "guarded_obligation": "Division by (1 - mu^2) in the symmetry-breaking branch of planarWitnessCurve.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "On the claimed domain 0 ≤ μ ≤ √2 - 1 of theorem4_planar_witness_attained, μ < 1 guarantees 1 - μ² ≥ 2*√2 - 2 > 0, while μ ≥ 1 takes the linear branch 12 + 6μ."
+    },
+    {
+      "decl": "IcosahedralGrothendieck.theorem2_matrix_square_identity",
+      "trap": "real_log_rpow",
+      "operand_key": "Real.sqrt",
+      "guarded_obligation": "Constant square root Real.sqrt 5 in matrix-square identity.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Real.sqrt 5 evaluates on the strictly positive literal 5 > 0 for every real μ."
+    },
+    {
+      "decl": "IcosahedralGrothendieck.theorem2_matrix_square_identity",
+      "trap": "real_div",
+      "operand_key": "Real.sqrt",
+      "guarded_obligation": "Division mu / Real.sqrt 5 in matrix-square identity.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Denominator Real.sqrt 5 > 0 is strictly positive for every real μ."
+    },
+    {
+      "decl": "IcosahedralGrothendieck.theorem2_spatial_tsirelson_bound",
+      "trap": "real_log_rpow",
+      "operand_key": "Real.sqrt",
+      "guarded_obligation": "Constant square root Real.sqrt 5 in 6 * (Real.sqrt 5 + mu).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Real.sqrt 5 evaluates on the strictly positive literal 5 > 0."
+    },
+    {
+      "decl": "IcosahedralGrothendieck.theorem2_universal_tsirelson_attained",
+      "trap": "real_log_rpow",
+      "operand_key": "Real.sqrt",
+      "guarded_obligation": "Constant square root Real.sqrt 5 in 6 * (Real.sqrt 5 + mu).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Real.sqrt 5 evaluates on the strictly positive literal 5 > 0 across all real μ."
+    },
+    {
+      "decl": "IcosahedralGrothendieck.theorem2_universal_tsirelson_upper",
+      "trap": "real_log_rpow",
+      "operand_key": "Real.sqrt",
+      "guarded_obligation": "Constant square root Real.sqrt 5 in 6 * (Real.sqrt 5 + mu).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Real.sqrt 5 evaluates on the strictly positive literal 5 > 0 in every dimension d."
+    },
+    {
+      "decl": "IcosahedralGrothendieck.theorem4_bifurcation_at_sqrt2_sub_one",
+      "trap": "real_log_rpow",
+      "operand_key": "Real.sqrt",
+      "guarded_obligation": "Square roots Real.sqrt 2 and Real.sqrt((5 - (Real.sqrt 2 - 1)^2)/(1 - (Real.sqrt 2 - 1)^2)).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Inner radicand is 2 > 0, and outer radicand at mu_* = √2 - 1 equals (√2 + 1)^2 > 0."
+    },
+    {
+      "decl": "IcosahedralGrothendieck.theorem4_bifurcation_at_sqrt2_sub_one",
+      "trap": "real_div",
+      "operand_key": "(1 - (Real.sqrt 2 - 1) ^ 2)",
+      "guarded_obligation": "Fixed denominator 1 - (Real.sqrt 2 - 1)^2 at mu_* = sqrt(2) - 1.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "At mu_* = √2 - 1, denominator equals 2*√2 - 2 > 0 unconditionally."
+    },
+    {
+      "decl": "IcosahedralGrothendieck.theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq",
+      "trap": "real_div",
+      "operand_key": "(3 * Real.pi ^ 2)",
+      "guarded_obligation": "Denominator 3 * Real.pi ^ 2 in benchmark comparison 32 / (3 * Real.pi ^ 2).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Since Real.pi > 3.141592 > 0, denominator 3 * Real.pi ^ 2 > 29.6 > 0 unconditionally."
+    },
+    {
+      "decl": "IcosahedralGrothendieck.theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq",
+      "trap": "real_log_rpow",
+      "operand_key": "Real.sqrt",
+      "guarded_obligation": "Constant square roots Real.sqrt 3 and Real.sqrt 5 in Gisin benchmark.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Both radicands 3 > 0 and 5 > 0 are strictly positive integer literals."
+    },
+    {
+      "decl": "IcosahedralGrothendieck.theorem6_chsh_planar_ratio_sqrt2",
+      "trap": "real_log_rpow",
+      "operand_key": "Real.sqrt",
+      "guarded_obligation": "Constant square root Real.sqrt 2 in 2 * Real.sqrt 2.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Real.sqrt 2 evaluates on the strictly positive literal 2 > 0."
+    },
+    {
+      "decl": "IcosahedralGrothendieck.theorem7_unsharp_three_tier_hierarchy",
+      "trap": "real_log_rpow",
+      "operand_key": "Real.sqrt",
+      "guarded_obligation": "Constant square root Real.sqrt 5 in 30 * Real.sqrt 5 + 12.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Real.sqrt 5 evaluates on the strictly positive literal 5 > 0."
+    },
+    {
+      "decl": "IcosahedralGrothendieck.theorem7_unsharp_three_tier_hierarchy",
+      "trap": "real_div",
+      "operand_key": "(30 * Real.sqrt 5 + 12)",
+      "guarded_obligation": "Constant denominator 30 * Real.sqrt 5 + 12 in visibility threshold.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Since Real.sqrt 5 > 0, denominator 30 * Real.sqrt 5 + 12 > 79 > 0 unconditionally."
+    },
+    {
+      "decl": "IcosahedralGrothendieck.kgFixed3to2",
+      "trap": "real_div",
+      "operand_key": "sdp2",
+      "guarded_obligation": "Division sdp3 M / sdp2 M over nonzero real m x n matrices M != 0.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Single-entry sign flipping proves 0 < sdp1 M ≤ sdp2 M for every M ≠ 0 (GrothendieckBridge.lean), so the denominator is strictly positive on every element of the supremum set."
+    },
+    {
+      "decl": "IcosahedralGrothendieck.kg3to2",
+      "trap": "real_div",
+      "operand_key": "sdp2",
+      "guarded_obligation": "Division sdp3 M / sdp2 M over all nonzero finite real matrices M != 0.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Every M ≠ 0 satisfies 0 < sdp1 M ≤ sdp2 M (GrothendieckBridge.lean), so the denominator never vanishes."
+    },
+    {
+      "decl": "IcosahedralGrothendieck.kg2",
+      "trap": "real_div",
+      "operand_key": "sdp1",
+      "guarded_obligation": "Division sdp2 M / sdp1 M over all nonzero finite real matrices M != 0.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Every M ≠ 0 satisfies 0 < sdp1 M (GrothendieckBridge.lean), so the denominator never vanishes."
+    },
+    {
+      "decl": "IcosahedralGrothendieck.theorem5_kg3to2_supremum_lower",
+      "trap": "real_div",
+      "operand_key": "(3 * Real.pi ^ 2)",
+      "guarded_obligation": "Constant denominator 3 * Real.pi ^ 2 in continuum benchmark 32 / (3 * pi^2).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Real.pi > 3.141592 > 0, so 3 * Real.pi ^ 2 > 29.6088 > 0 unconditionally."
+    },
+    {
+      "decl": "IcosahedralGrothendieck.theorem5_kg3to2_supremum_lower",
+      "trap": "real_log_rpow",
+      "operand_key": "Real.sqrt",
+      "guarded_obligation": "Constant square roots Real.sqrt 3 and Real.sqrt 5 in Gisin benchmark.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Both arguments 3 and 5 are strictly positive literals."
+    },
+    {
+      "decl": "IcosahedralGrothendieck.theorem6_chsh_times_witness_product",
+      "trap": "real_log_rpow",
+      "operand_key": "Real.sqrt",
+      "guarded_obligation": "2 > 0",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Real.sqrt 2 evaluates on the strictly positive literal 2 > 0."
+    }
+  ],
+  "external_artifacts": [],
+  "claims": [
+    {
+      "id": "pauliObs_conjTranspose",
+      "tex_label": "lem:pauli-herm",
+      "in_main": false,
+      "paper_claim": "Lemma 1: Pauli Hermiticity A(u)^dagger = A(u) for all u in R^3",
+      "tier": "lean_kernel",
+      "in_abstract": false,
+      "lean_decl": "IcosahedralGrothendieck.pauliObs_conjTranspose",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "pauliObs_trace",
+      "tex_label": "lem:pauli-trace",
+      "in_main": false,
+      "paper_claim": "Lemma 2: Pauli tracelessness Tr A(u) = 0 for all u in R^3",
+      "tier": "lean_kernel",
+      "in_abstract": false,
+      "lean_decl": "IcosahedralGrothendieck.pauliObs_trace",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "pauliObs_sq",
+      "tex_label": "lem:pauli-sq",
+      "in_main": false,
+      "paper_claim": "Lemma 3: Bloch involution A(u)^2 = I_2 on unitVec3 u",
+      "tier": "lean_kernel",
+      "in_abstract": false,
+      "lean_decl": "IcosahedralGrothendieck.pauliObs_sq",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "theorem1_pauliObs_real_iff",
+      "tex_label": "prop:pauli-real-iff",
+      "in_main": false,
+      "paper_claim": "Proposition 4: Real-Pauli equivalence (forall k l, Im A(u)_{kl} = 0) iff u_1 = 0",
+      "tier": "lean_kernel",
+      "in_abstract": false,
+      "lean_decl": "IcosahedralGrothendieck.theorem1_pauliObs_real_iff",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "wernerState_trace",
+      "tex_label": "lem:werner-trace",
+      "in_main": false,
+      "paper_claim": "Lemma 5: Unit trace Tr(rho_V) = 1 for all real V",
+      "tier": "lean_kernel",
+      "in_abstract": false,
+      "lean_decl": "IcosahedralGrothendieck.wernerState_trace",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "wernerState_conjTranspose",
+      "tex_label": "lem:werner-herm",
+      "in_main": false,
+      "paper_claim": "Lemma 6: Werner Hermiticity rho_V^dagger = rho_V for all real V",
+      "tier": "lean_kernel",
+      "in_abstract": false,
+      "lean_decl": "IcosahedralGrothendieck.wernerState_conjTranspose",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "theorem1_wernerState_posSemidef_iff",
+      "tex_label": "prop:werner-psd-iff",
+      "in_main": false,
+      "paper_claim": "Proposition 7: Werner Hermitian positivity iff -1/3 <= V <= 1",
+      "tier": "lean_kernel",
+      "in_abstract": false,
+      "lean_decl": "IcosahedralGrothendieck.theorem1_wernerState_posSemidef_iff",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "theorem1_werner_pauli_born_trace",
+      "tex_label": "thm:born-trace",
+      "in_main": false,
+      "paper_claim": "Proposition 8: Born-rule Pauli correlation Tr[(A(u) otimes A(v)) rho_V] = -V <u,v>",
+      "tier": "lean_kernel",
+      "in_abstract": false,
+      "lean_decl": "IcosahedralGrothendieck.theorem1_werner_pauli_born_trace",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "unsharp_werner_pauli_born_trace",
+      "tex_label": "cor:unsharp-born-trace",
+      "in_main": false,
+      "paper_claim": "Corollary 9: Unbiased unsharp Pauli Born trace -(V eta_A eta_B <u,v>)",
+      "tier": "lean_kernel",
+      "in_abstract": false,
+      "lean_decl": "IcosahedralGrothendieck.unsharp_werner_pauli_born_trace",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "wernerBellCorr_eq_quantum3",
+      "tex_label": "prop:werner-bell-q3",
+      "in_main": false,
+      "paper_claim": "Proposition 10: Werner Bell identity W(M,V,u,v) = V Q_3(M,u,-v)",
+      "tier": "lean_kernel",
+      "in_abstract": false,
+      "lean_decl": "IcosahedralGrothendieck.wernerBellCorr_eq_quantum3",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "unsharpWernerBellCorr_eq_quantum3",
+      "tex_label": "prop:unsharp-werner-bell-q3",
+      "in_main": false,
+      "paper_claim": "Proposition 11: Unsharp Werner Bell identity W(M,V,eta_A,eta_B,u,v) = V eta_A eta_B Q_3(M,u,-v)",
+      "tier": "lean_kernel",
+      "in_abstract": false,
+      "lean_decl": "IcosahedralGrothendieck.unsharpWernerBellCorr_eq_quantum3",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "coplanar_quantum3_le_planarBound",
+      "tex_label": "lem:coplanar-le-planar",
+      "in_main": false,
+      "paper_claim": "Lemma 12: Coplanar unit strategies in R^3 obey HasPlanarBound M B_2",
+      "tier": "lean_kernel",
+      "in_abstract": false,
+      "lean_decl": "IcosahedralGrothendieck.coplanar_quantum3_le_planarBound",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "real_pauli_areCoplanar",
+      "tex_label": "lem:real-pauli-coplanar",
+      "in_main": false,
+      "paper_claim": "Lemma 13: Real Pauli observables imply coplanarity of (u, -v)",
+      "tier": "lean_kernel",
+      "in_abstract": false,
+      "lean_decl": "IcosahedralGrothendieck.real_pauli_areCoplanar",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "theorem1_complex_over_real_witness",
+      "tex_label": "thm:complex-over-real-witness",
+      "in_main": true,
+      "paper_claim": "Theorem 14: Strict Bloch advantage Q_3(M,u,v) > B_2 certifies complex Pauli observables and noncoplanarity in the Werner-Pauli model",
+      "tier": "lean_kernel",
+      "in_abstract": true,
+      "lean_decl": "IcosahedralGrothendieck.theorem1_complex_over_real_witness",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "seidelS_transpose",
+      "tex_label": "lem:seidel-transpose",
+      "in_main": false,
+      "paper_claim": "Lemma 15: Symmetry S^T = S of the 6x6 Seidel conference matrix",
+      "tier": "lean_kernel",
+      "in_abstract": false,
+      "lean_decl": "IcosahedralGrothendieck.seidelS_transpose",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "seidelS_sq",
+      "tex_label": "lem:seidel-sq",
+      "in_main": false,
+      "paper_claim": "Lemma 16: Conference identity S^2 = 5 I_6",
+      "tier": "lean_kernel",
+      "in_abstract": true,
+      "lean_decl": "IcosahedralGrothendieck.seidelS_sq",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "theorem2_matrix_square_identity",
+      "tex_label": "prop:matrix-sq-id",
+      "in_main": false,
+      "paper_claim": "Proposition 17: Matrix-square identity (sqrt(5)+mu)^2 I_6 - M_mu^2 = (mu/sqrt(5))(sqrt(5)I_6 - S)^2",
+      "tier": "lean_kernel",
+      "in_abstract": false,
+      "lean_decl": "IcosahedralGrothendieck.theorem2_matrix_square_identity",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "theorem2_universal_tsirelson_upper",
+      "tex_label": "thm:tsirelson-upper",
+      "in_main": true,
+      "paper_claim": "Theorem 18: Universal Tsirelson upper bound Q_d(M_mu) <= 6(sqrt(5)+mu) for all d and mu >= 0",
+      "tier": "lean_kernel",
+      "in_abstract": true,
+      "lean_decl": "IcosahedralGrothendieck.theorem2_universal_tsirelson_upper",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "theorem2_universal_tsirelson_attained",
+      "tex_label": "thm:tsirelson-attained",
+      "in_main": true,
+      "paper_claim": "Theorem 19: Exact Tsirelson attainment 6(sqrt(5)+mu) for every d >= 3 and real mu",
+      "tier": "lean_kernel",
+      "in_abstract": true,
+      "lean_decl": "IcosahedralGrothendieck.theorem2_universal_tsirelson_attained",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "theorem2_spatial_tsirelson_bound",
+      "tex_label": "cor:spatial-tsirelson",
+      "in_main": false,
+      "paper_claim": "Corollary 20: Spatial Bloch Tsirelson specialization Q_3(M_mu, u, v) <= 6(sqrt(5)+mu) for mu >= 0 and unit u, v in S^2",
+      "tier": "lean_kernel",
+      "in_abstract": false,
+      "lean_decl": "IcosahedralGrothendieck.theorem2_spatial_tsirelson_bound",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "theorem3_classical_lhv_bound",
+      "tex_label": "prop:classical-lhv-bound",
+      "in_main": false,
+      "paper_claim": "Proposition 21: Classical LHV upper bound |C(M_mu, a, b)| <= max(12, 10 + 6 mu) for mu >= 0",
+      "tier": "lean_kernel",
+      "in_abstract": false,
+      "lean_decl": "IcosahedralGrothendieck.theorem3_classical_lhv_bound",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "theorem3_classical_lhv_attained_and_crossover",
+      "tex_label": "thm:classical-lhv-crossover",
+      "in_main": true,
+      "paper_claim": "Theorem 22: Exact classical LHV curve max(12, 10 + 6 mu) for mu >= 0 with crossover at mu = 1/3",
+      "tier": "lean_kernel",
+      "in_abstract": true,
+      "lean_decl": "IcosahedralGrothendieck.theorem3_classical_lhv_attained_and_crossover",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "theorem3_icosahedral52_classical_exact",
+      "tex_label": "cor:icosahedral52-classical",
+      "in_main": false,
+      "paper_claim": "Corollary 23: Exact classical LHV bound and attainment 62 for 5S + 2I_6",
+      "tier": "lean_kernel",
+      "in_abstract": false,
+      "lean_decl": "IcosahedralGrothendieck.theorem3_icosahedral52_classical_exact",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "theorem4_planar_witness_attained",
+      "tex_label": "thm:planar-witness-curve",
+      "in_main": true,
+      "paper_claim": "Theorem 24: Attained planar witness curve for M_mu across mu >= 0",
+      "tier": "lean_kernel",
+      "in_abstract": true,
+      "lean_decl": "IcosahedralGrothendieck.theorem4_planar_witness_attained",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "theorem4_bifurcation_at_sqrt2_sub_one",
+      "tex_label": "prop:planar-bifurcation",
+      "in_main": false,
+      "paper_claim": "Proposition 25: Planar witness branch value agreement at the switch and scalar sign equivalences for 2 - 2 sqrt(2) + 2 mu at mu_* = sqrt(2)-1",
+      "tier": "lean_kernel",
+      "in_abstract": true,
+      "lean_decl": "IcosahedralGrothendieck.theorem4_bifurcation_at_sqrt2_sub_one",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "theorem4_degree6_ceiling",
+      "tex_label": "thm:degree6-ceiling",
+      "in_main": true,
+      "paper_claim": "Theorem 26: Unique root r_ico in (1.098251, 1.098252) of r^6 - 52 r^4 + 48 r^2 + 16 = 0 and uniform family upper bound",
+      "tier": "lean_kernel",
+      "in_abstract": true,
+      "lean_decl": "IcosahedralGrothendieck.theorem4_degree6_ceiling",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "theorem4_planar_witness_suboptimal_at_3_10",
+      "tex_label": "prop:planar-witness-suboptimal",
+      "in_main": true,
+      "paper_claim": "Theorem 27: Strict suboptimality of planarWitnessCurve at mu = 3/10 via rational S^1 witness pair",
+      "tier": "lean_kernel",
+      "in_abstract": true,
+      "lean_decl": "IcosahedralGrothendieck.theorem4_planar_witness_suboptimal_at_3_10",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "rotBy_self",
+      "tex_label": "lem:rotby-self",
+      "in_main": false,
+      "paper_claim": "Lemma 28: Gauge normalization rotBy c c = (1, 0) for unit c",
+      "tier": "lean_kernel",
+      "in_abstract": false,
+      "lean_decl": "IcosahedralGrothendieck.rotBy_self",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "rotBy_unitVec2",
+      "tex_label": "lem:rotby-unit",
+      "in_main": false,
+      "paper_claim": "Lemma 29: Circle preservation unitVec2 (rotBy c w) for unit c, w in S^1",
+      "tier": "lean_kernel",
+      "in_abstract": false,
+      "lean_decl": "IcosahedralGrothendieck.rotBy_unitVec2",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "rotBy_dot2",
+      "tex_label": "lem:rotby-dot",
+      "in_main": false,
+      "paper_claim": "Lemma 30: Inner-product invariance dot2 (rotBy c w) (rotBy c z) = dot2 w z for unit c in S^1",
+      "tier": "lean_kernel",
+      "in_abstract": false,
+      "lean_decl": "IcosahedralGrothendieck.rotBy_dot2",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "uWit_unitVec3",
+      "tex_label": "lem:uwit-unit",
+      "in_main": false,
+      "paper_claim": "Lemma 31: Unit-sphere verification unitVec3 (uWit i) for all six settings",
+      "tier": "lean_kernel",
+      "in_abstract": false,
+      "lean_decl": "IcosahedralGrothendieck.uWit_unitVec3",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "theorem5_uWit_quantum3_exact",
+      "tex_label": "prop:uwit-q3-exact",
+      "in_main": false,
+      "paper_claim": "Proposition 32: Exact rational Bloch Bell score Q_{3,Q} on 5S + 2I_6",
+      "tier": "lean_kernel",
+      "in_abstract": false,
+      "lean_decl": "IcosahedralGrothendieck.theorem5_uWit_quantum3_exact",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "theorem5_icosahedral52_planar_bound",
+      "tex_label": "thm:icosahedral52-planar-sos",
+      "in_main": true,
+      "paper_claim": "Theorem 33: Certified rational four-block SOS planar upper bound B_2 = 226029/3125 on 5S + 2I_6",
+      "tier": "lean_kernel",
+      "in_abstract": true,
+      "lean_decl": "IcosahedralGrothendieck.theorem5_icosahedral52_planar_bound",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq",
+      "tex_label": "thm:kg3to2-lower",
+      "in_main": false,
+      "paper_claim": "Proposition 34: Certified six-setting witness ratio Q_{3,Q}/B_2 > 109336/100000 > 32/(3 pi^2) and > sqrt(3)(sqrt(5)-1)/2 with HasPlanarBound and unitVec3",
+      "tier": "lean_kernel",
+      "in_abstract": true,
+      "lean_decl": "IcosahedralGrothendieck.theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "theorem5_kg3to2_supremum_lower",
+      "tex_label": "thm:kg3to2-supremum",
+      "in_main": true,
+      "paper_claim": "Theorem 35: Certified spatial-to-planar Grothendieck supremum lower bound 109336/100000 < K_G^(6,6)(3 -> 2) <= K_G(3 -> 2) exceeding 32/(3 pi^2) and sqrt(3)(sqrt(5)-1)/2",
+      "tier": "lean_kernel",
+      "in_abstract": true,
+      "lean_decl": "IcosahedralGrothendieck.theorem5_kg3to2_supremum_lower",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "theorem6_chsh_planar_ratio_sqrt2",
+      "tex_label": "lem:chsh-sqrt2",
+      "in_main": false,
+      "paper_claim": "Lemma 36: CHSH classical upper bound 2 and planar attainment 2 sqrt(2)",
+      "tier": "lean_kernel",
+      "in_abstract": false,
+      "lean_decl": "IcosahedralGrothendieck.theorem6_chsh_planar_ratio_sqrt2",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    },
+    {
+      "id": "theorem6_strict_submultiplicativity_gap",
+      "tex_label": "thm:submult-gap-strict",
+      "in_main": true,
+      "paper_claim": "Theorem 37: Strict non-factorization gap K3 < 154624/100000 < K_G(2) K_G^(6,6)(3 -> 2) <= K_G(2) K_G(3 -> 2) for every real K3 <= 1455/1000",
+      "tier": "lean_kernel",
+      "in_abstract": true,
+      "lean_decl": "IcosahedralGrothendieck.theorem6_strict_submultiplicativity_gap",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide; parameterized explicitly by atomic real upper bound K3 <= 1455/1000 (invoking published K_G(3) <= 1.455 in Designolle et al. 2026 Sec. IV.B)."
+    },
+    {
+      "id": "theorem7_unsharp_three_tier_hierarchy",
+      "tex_label": "thm:unsharp-hierarchy",
+      "in_main": true,
+      "paper_claim": "Theorem 38: Three-tier unbiased unsharp Pauli correlation witness hierarchy on 5S + 2I_6",
+      "tier": "lean_kernel",
+      "in_abstract": true,
+      "lean_decl": "IcosahedralGrothendieck.theorem7_unsharp_three_tier_hierarchy",
+      "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
+    }
+  ]
+}

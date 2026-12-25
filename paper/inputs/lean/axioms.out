@@ -1,0 +1,167 @@
+'IcosahedralGrothendieck.CertCore.basisEM' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.qEM' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.rEM' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.psd_EM' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.valEM' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.polyEM_eq' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.basisEP' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.qEP' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.rEP' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.psd_EP' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.valEP' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.polyEP_eq' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.basisOM' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.qOM' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.rOM' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.psd_OM' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.valOM' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.polyOM_eq' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.basisOP' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.qOP' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.rOP' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.psd_OP' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.valOP' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.polyOP_eq' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.negTargetPoly' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.sos_poly_identity' depends on axioms: [propext]
+'IcosahedralGrothendieck.unitVecD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.dotD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.unitVec3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.dot3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.unitVec2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.dot2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.signVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.classicalBellVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.quantum2BellVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.quantum3BellVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.quantumDBellVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.HasClassicalBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.HasPlanarBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.AreCoplanarInR3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.rotBy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.seidelS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.icosahedralBellMat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.icosahedral52Mat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.chshMat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.uWit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.pauliObs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.unsharpPauliObs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.kron2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.singletProj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.wernerState' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.wernerBellCorr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.unsharpWernerBellCorr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.planarWitnessCurve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.icoCubicT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.icoDegree6Poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.sdp1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.sdp2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.sdp3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.kgFixed3to2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.kg3to2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.kg2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.seidelS_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.seidelS_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.theorem2_matrix_square_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.theorem2_universal_tsirelson_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.theorem2_universal_tsirelson_attained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IcosahedralGrothendieck.theorem2_spatial_tsirelson_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.theorem3_classical_lhv_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.theorem3_classical_lhv_attained_and_crossover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IcosahedralGrothendieck.theorem3_icosahedral52_classical_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IcosahedralGrothendieck.theorem4_planar_witness_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.theorem4_bifurcation_at_sqrt2_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IcosahedralGrothendieck.theorem4_degree6_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.theorem4_planar_witness_suboptimal_at_3_10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IcosahedralGrothendieck.CertCore.isZeroInt' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.strictInt' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.absInt' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.nonnegInt' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.eqInt' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.eqListInt' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.Monom' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.Poly' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.appendPoly' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.cmpListNat' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.cmpMonom' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.mergePolyAux' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.mergePoly' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.sumPolyList' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.mergePolyPairs' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.sumPolyTree' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.insertX' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.insertXs' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.toggleY' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.mulTermY' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.mulPolyYTerms' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.mulPolyY' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.applyYsPoly' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.applyXsTerms' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.applyXsPoly' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.normPoly' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.scalePoly' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.mulByMonom' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.mulByBasisPoly' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.rowPolyTerms' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.quadSliceRowTerms' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.expandQuadSlice' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.splitAtList' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.nthSlice' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.afterSlices' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.quadSlice' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.quadTailSlice' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.quadSlicesAux' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.expandQuadPoly' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.scaleRow' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.scaleMat' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.subMulRow' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.subOuter' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.computeDelta' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.sumAbs' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.splitFirstCol' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.addAbsList' does not depend on any axioms
+'IcosahedralGrothendieck.CertCore.checkSymDiagDomAux' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.checkSymDiagDom' depends on axioms: [propext]
+'IcosahedralGrothendieck.CertCore.checkBlockPSD' depends on axioms: [propext]
+'IcosahedralGrothendieck.rotBy_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.rotBy_unitVec2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.rotBy_dot2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.uWit_unitVec3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.theorem5_uWit_quantum3_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.theorem5_icosahedral52_planar_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IcosahedralGrothendieck.theorem5_kg3to2_supremum_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.theorem6_chsh_planar_ratio_sqrt2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.theorem6_chsh_times_witness_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.theorem6_strict_submultiplicativity_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IcosahedralGrothendieck.theorem7_unsharp_three_tier_hierarchy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IcosahedralGrothendieck.pauliObs_conjTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.pauliObs_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.pauliObs_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.theorem1_pauliObs_real_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.wernerState_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.wernerState_conjTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.theorem1_wernerState_posSemidef_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.theorem1_werner_pauli_born_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.unsharp_werner_pauli_born_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.wernerBellCorr_eq_quantum3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.unsharpWernerBellCorr_eq_quantum3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.coplanar_quantum3_le_planarBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.real_pauli_areCoplanar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IcosahedralGrothendieck.theorem1_complex_over_real_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
