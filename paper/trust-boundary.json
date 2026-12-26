@@ -2106,5 +2106,122 @@
       "lean_decl": "IcosahedralGrothendieck.theorem7_unsharp_three_tier_hierarchy",
       "assumptions": "Standard Lean 4 axioms only (propext, Quot.sound, Classical.choice); zero sorry, zero native_decide, zero external axioms."
     }
+  ],
+  "restriction_sentences": [
+    {
+      "decl": "IcosahedralGrothendieck.AreCoplanarInR3",
+      "restriction": "common 2D linear subspace spanned by an orthonormal pair",
+      "sentence": "Families $u, v$ obey $\\mathrm{AreCoplanarInR3}(u, v)$ if they lie in a common 2D linear subspace spanned by an orthonormal pair $e_1, e_2 \\in \\mathbb{R}^3$."
+    },
+    {
+      "decl": "IcosahedralGrothendieck.unsharpWernerBellCorr",
+      "restriction": "V, eta_A, eta_B in [0,1]",
+      "sentence": "For every visibility $0 \\le V \\le 1$, measurement sharpnesses $0 \\le \\eta_A \\le 1$, $0 \\le \\eta_B \\le 1$, and Bloch unit vectors"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.chshMat",
+      "restriction": "2 × 2",
+      "sentence": "The $2 \\times 2$ CHSH matrix $\\mathrm{chshMat}$ satisfies $\\mathrm{HasClassicalBound}(\\mathrm{chshMat}, 2)$"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.classicalBellVal",
+      "restriction": "deterministic",
+      "sentence": "$\\mathrm{signVal}(\\mathrm{true}/\\mathrm{false}) := \\pm 1$. For $M \\in \\mathbb{R}^{m\\times n}$, set $\\mathrm{classicalBellVal}(M, a, b) := \\sum_{i,j} M_{ij}\\,\\mathrm{signVal}(a_i)\\mathrm{signVal}(b_j)$"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.icoDegree6Poly",
+      "restriction": "icosahedral ceiling",
+      "sentence": "such that for every $\\mu \\ge 0$, every admissible planar bound $\\mathrm{HasPlanarBound}(M_\\mu, B_2)$, and all Bloch unit vectors $u, v : \\mathrm{Fin}\\,6 \\to \\mathbb{R}^3$,"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.icosahedral52Mat",
+      "restriction": "Explicit integer Bell witness matrix",
+      "sentence": "The integer matrix $M_{5,2} = 5S + 2I_6$ satisfies $\\mathrm{HasClassicalBound}(M_{5,2}, \\val{lhv_52})$"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.icosahedralBellMat",
+      "restriction": "One-parameter icosahedral conference Bell family",
+      "sentence": "be the $5$-wheel Seidel matrix~\\cite{vanlintseidel1966}, setting $M_\\mu = \\mathrm{icosahedralBellMat}(\\mu) := S + \\mu I_6$"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.kron2",
+      "restriction": "computational basis",
+      "sentence": "In $(|00\\rangle, |01\\rangle, |10\\rangle, |11\\rangle)$, let $\\mathrm{kron2}(A, B) = A \\otimes B \\in \\mathbb{C}^{4\\times 4}$"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.pauliObs",
+      "restriction": "Traceless single-qubit",
+      "sentence": "Under Pauli observables $A(u) = u_0 \\sigma_x + u_1 \\sigma_y + u_2 \\sigma_z$ ($u \\in S^2$), real $2 \\times 2$ matrices force $u_1 = 0$"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.planarWitnessCurve",
+      "restriction": "planar witness curve",
+      "sentence": "attain a planar curve switching at $\\mu_*=\\sqrt{2}-1$ (suboptimal at $3/10$)"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.quantum2BellVal",
+      "restriction": "Planar",
+      "sentence": "$\\mathrm{HasPlanarBound}(M, B_2)$ means $\\mathrm{quantum2BellVal}(M, a, b) \\le B_2$ for all $a_i, b_j \\in S^1$"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.quantum3BellVal",
+      "restriction": "Spatial",
+      "sentence": "$\\mathrm{sdp3}(M) := \\sup_{u_i,v_j \\in S^2} \\mathrm{quantum3BellVal}(M,u,v)$"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.rotBy",
+      "restriction": "c ∈ S¹",
+      "sentence": "For every $c \\in \\mathbb{R}^2$ satisfying $\\mathrm{unitVec2}(c)$, $\\mathrm{rotBy}(c, c) = (1, 0)$."
+    },
+    {
+      "decl": "IcosahedralGrothendieck.seidelS",
+      "restriction": "5-wheel Seidel conference matrix",
+      "sentence": "Let $S = \\mathrm{seidelS} \\in \\mathbb{R}^{\\val{seidel_dim}\\times \\val{seidel_dim}}$ be the $5$-wheel Seidel matrix~\\cite{vanlintseidel1966}"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.singletProj",
+      "restriction": "Two-qubit singlet",
+      "sentence": "$\\rho_V = V|\\psi^-\\rangle\\langle\\psi^-| + \\frac{1-V}{4}\\Id_4 \\in \\mathbb{C}^{4\\times 4}$ ($|\\psi^-\\rangle = (|01\\rangle - |10\\rangle)/\\sqrt{2}$)"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.uWit",
+      "restriction": "Six exact rational stereographic Bloch unit vectors",
+      "sentence": "Six rational Bloch unit vectors $u_i^{\\mathrm{wit}} \\in \\mathbb{Q}^3 \\cap S^2$ ($\\mathrm{uWit}$) via $(2pr, 2qr, p^2+q^2-r^2)/(p^2+q^2+r^2)$."
+    },
+    {
+      "decl": "IcosahedralGrothendieck.unsharpPauliObs",
+      "restriction": "Unbiased unsharp dichotomic Pauli observable",
+      "sentence": "Exactly when $|\\eta|\\,\\|u\\|_2 \\le 1$, $A_\\eta(u)$ is the first moment of an unbiased unsharp Pauli measurement, with effects $(\\Id_2 \\pm A_\\eta(u))/2 \\succeq 0$."
+    },
+    {
+      "decl": "IcosahedralGrothendieck.unsharpWernerBellCorr",
+      "restriction": "unsharp Pauli measurements",
+      "sentence": "$\\mathrm{unsharpWernerBellCorr}(M, V, \\eta_A, \\eta_B, u, v) := \\sum_{i,j} M_{ij}\\,\\ReP\\Tr[(A_{\\eta_A}(u_i) \\otimes A_{\\eta_B}(v_j))\\rho_V]$"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.wernerBellCorr",
+      "restriction": "projective Pauli measurements",
+      "sentence": "set $\\mathrm{wernerBellCorr}(M, V, u, v) := \\sum_{i,j} M_{ij}\\,\\ReP\\Tr[(A(u_i) \\otimes A(v_j))\\rho_V]$"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.wernerState",
+      "restriction": "Two-qubit Werner density matrix",
+      "sentence": "Formalizing real-vs-complex separation on two-qubit Werner states $\\rho_V$ ($0<V\\le 1$)"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.planarWitnessCurve",
+      "restriction": "μ ≥ 0",
+      "sentence": "For every $\\mu \\ge 0$, there exist planar unit vectors $a, b : \\mathrm{Fin}\\,6 \\to \\mathbb{R}^2$"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.unsharpPauliObs",
+      "restriction": "unbiased unsharp Pauli first moment A_eta(u) = eta u*sigma with sharpness in [0, 1]",
+      "sentence": "For every visibility $0 \\le V \\le 1$, measurement sharpnesses $0 \\le \\eta_A \\le 1$, $0 \\le \\eta_B \\le 1$, and Bloch unit vectors"
+    },
+    {
+      "decl": "IcosahedralGrothendieck.wernerState",
+      "restriction": "-1/3 ≤ V ≤ 1",
+      "sentence": "has nonnegative real part and zero imaginary part for all $\\psi \\in \\mathbb{C}^4$ if and only if $-1/3 \\le V \\le 1$."
+    }
   ]
 }
