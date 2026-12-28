@@ -53,7 +53,7 @@ sources:
     type: paper
     location: "Phys. Rev. A 113 (2026), 022401 (arXiv:2409.03739v4)"
     relationship: background
-    note: "Full text consulted (arXiv:2409.03739v4). Documents analytical bounds on K_G(d), proves the exact upper bound K_G(3 -> 2) <= 1.1233... (outward 1.1234, Eq. (19)), states the outward upper bound K_G(3) <= 1.455 (Sec. IV.B) used as the atomic external bound in Theorem 6 and exact 97-setting lower bound 1.43670 (Table II(b)), lists the classical shift lambda = (15 - sqrt(5))/15 (Table I), compiles prior finite-matrix ratios (Table III: analytical 3x6 and 3x4 benchmarks plus the numerical BARON-checked 4x8 X_4 benchmark), and reports uncertified floating-point COSMO Lasserre estimates near 1.0983 for the 6-setting icosahedron (level 3, lambda = 0.8252), near 1.0983 for the 10-setting dodecahedron (level 2, blank diagonal-shift cell), and 1.1027 (alternating heuristic) vs. 1.1028 (level-2 Lasserre) for the 15-setting icosidodecahedron (Table IV)."
+    note: "Full text consulted (arXiv:2409.03739v4). Documents analytical bounds on K_G(d), proves the exact upper bound K_G(3 -> 2) <= 1.1233... (outward 1.1234, Eq. (19)), states the outward upper bound K_G(3) <= 1.455 (Sec. IV.B) used as the atomic external bound in Theorem 6 and exact 97-setting lower bound 1.43670 (Table II(b)), lists the classical shift lambda = (15 - sqrt(5))/15 (Table I), compiles prior finite-matrix ratios (Table III: analytical 3x6 and 3x4 benchmarks plus the numerical BARON-checked 4x8 X_4 benchmark), and reports uncertified floating-point COSMO Lasserre estimates near 1.0983 for the 6-setting icosahedron (level 3, lambda = 0.8252), near 1.0983 for the 10-setting dodecahedron (level 2, blank diagonal-shift cell), and 1.1027 (heuristic) vs. 1.1028 (level-2 Lasserre) for the 15-setting icosidodecahedron (Table IV)."
   - title: "A generalized Grothendieck inequality and nonlocal correlations that require high entanglement"
     authors:
       - "Jop Briët"
@@ -198,7 +198,7 @@ sources:
     location: "Phys. Rev. Lett. 102 (2009), 020505"
     relationship: background
     note: "Bibliographic record verified; real Hilbert-space simulation with an auxiliary local qubit, motivating fixed-qubit Bloch bounds."
-  - title: "Concavity of the quantum body for any given dimension"
+  - title: "Concavity of the set of quantum probabilities for any given dimension"
     authors:
       - "Károly F. Pál"
       - "Tamás Vértesi"
@@ -309,14 +309,14 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "cloud and local machines"
       prompting_notes: "Generated and checked by AI systems, under author problem framing, verification standards, and audit review; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while local mechanical verification was performed by the Lean 4 kernel and a local specification comparison (comparator.json configures Palomar Comparator to run after submission)."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "None across the 38 compared propositions in Challenge.lean and the companion archive (https://mathdiscoveries.org/results/icosahedral-bloch-planar-grothendieck-bound); statement-fidelity claim mappings are recorded in the alignment ledger below."
