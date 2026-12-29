@@ -23,7 +23,7 @@ sources:
     location: "https://doi.org/10.5281/zenodo.25090815"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion version 3 preprint and archive (https://mathdiscoveries.org/results/icosahedral-bloch-planar-grothendieck-bound) whose 38 compared statements across seven theorem groups (11 main theorems [3 formalizing the real-vs-complex planar separation criterion and Platonic spatial optimum + 8 new certified bounds/bifurcation/suboptimality/product-floor/unsharp thresholds] and 27 supporting propositions/lemmas) are formalized in pure-kernel Lean 4 here (zero registered open problems and zero external axioms; theorem6_strict_submultiplicativity_gap certifies the product floor 154624/100000 < kg2 * kgFixed3to2 6 6 <= kg2 * kg3to2 and K3 < 154624/100000 for any free real scalar K3 <= 1455/1000, with comparison to the literature bound K_G(3) <= 1.455 stated only as a prose corollary since K_G(3) is not defined in Lean). Generated and checked by AI systems, under author problem framing, verification standards, and audit review. No human mathematician has yet refereed the proof."
+    note: "Companion version 3 preprint and archive (https://mathdiscoveries.org/results/icosahedral-bloch-planar-grothendieck-bound) whose 38 compared statements across seven theorem groups (11 main theorems [3 adapting the one-way Werner-Pauli real-vs-complex planar separation criterion and the 6x6 icosahedral specialization of the Platonic spatial optimum + 8 new certified bounds/bifurcation/suboptimality/product-floor/unsharp thresholds] and 27 supporting propositions/lemmas) are formalized in pure-kernel Lean 4 here (zero registered open problems and zero external axioms; theorem6_strict_submultiplicativity_gap certifies the product floor 154624/100000 < kg2 * kgFixed3to2 6 6 <= kg2 * kg3to2 and K3 < 154624/100000 for any free real scalar K3 <= 1455/1000, with comparison to the literature bound K_G(3) <= 1.455 stated only as a prose corollary since K_G(3) is not defined in Lean). Generated and checked by AI systems, under author problem framing, verification standards, and audit review. No human mathematician has yet refereed the proof."
   - title: "Platonic Bell inequalities for all dimensions"
     authors:
       - "Károly F. Pál"
@@ -31,9 +31,9 @@ sources:
     id: "https://doi.org/10.22331/q-2022-07-07-756"
     type: paper
     location: "Quantum 6 (2022), 756 (arXiv:2112.03887v2)"
-    relationship: formalizes
+    relationship: adapts
     author_endorsement: not-contacted
-    note: "Full text consulted (arXiv:2112.03887v2, Sections 4 and 9). Introduces diagonally modified Platonic Gram Bell inequalities and derives the exact optimum m_A^2/d - lambda m_A; rescaling recovers the spatial unit-vector optimum SDP_d(S + mu I_6) = 6(sqrt(5) + mu) for d >= 3 and mu >= 0 formalized in Group 2 here (with attainment C19 holding for all real mu and the upper bound C18 holding for mu >= 0)."
+    note: "Full text consulted (arXiv:2112.03887v2, Sections 4 and 9). Introduces diagonally modified Platonic Gram Bell inequalities and derives the exact optimum m_A^2/d - lambda m_A. Group 2 adapts this to one rescaled 6 x 6 icosahedral family, S + mu I_6. C18 proves the upper bound 6(sqrt(5) + mu) on the score of unit vectors for every natural d and every mu >= 0, using the matrix-square identity C17. C19 proves attainment for every d >= 3 and every real mu. Together they give SDP_d(S + mu I_6) = 6(sqrt(5) + mu) for d >= 3 and mu >= 0. The general Platonic optimum is not formalized."
   - title: "Bounding the dimension of bipartite quantum systems"
     authors:
       - "Tamás Vértesi"
@@ -41,9 +41,9 @@ sources:
     id: "https://doi.org/10.1103/PhysRevA.79.042106"
     type: paper
     location: "Phys. Rev. A 79 (2009), 042106 (arXiv:0812.1572v2)"
-    relationship: formalizes
+    relationship: adapts
     author_endorsement: not-contacted
-    note: "Full text consulted (arXiv:0812.1572v2, Section II and finite-setting examples). Explicitly establishes the equivalence between real-versus-complex qubit correlation bounds and two-versus-three-dimensional vector correlations formalized in Theorem 1 here, and constructs early finite-setting dimension witnesses separating planar and spatial Bloch measurements."
+    note: "Full text consulted (arXiv:0812.1572v2, Section II and finite-setting examples). Section II relates real and complex qubit correlations to vector dimensions two and three. Group 1 adapts this to the two-qubit Werner family and Pauli observables. Lean proves the trace correlation for all real 3-vectors (C08), the weighted score as V times a three-dimensional vector score (C10), planar bounds for coplanar unit settings (C12), coplanarity of settings with real Pauli matrices (C13), and the resulting separation for V > 0 (C14). The converse, that real Pauli observables realize every planar strategy, is not formalized. Section II, the paragraph before Lemma 2, also quotes the vector realization of Cirel'son (1980) and Tsirel'son (1987). The paper also constructs early finite-setting dimension witnesses. Equation (42) supplies the continuum benchmark 32/(3 pi^2) for C34–C35 and a lower bound used in the written CHSH product comparison accompanying C37."
   - title: "Better bounds on finite-order Grothendieck constants with applications to Bell nonlocality"
     authors:
       - "Sébastien Designolle"
@@ -52,8 +52,8 @@ sources:
     id: "https://doi.org/10.1103/m5mn-c5dx"
     type: paper
     location: "Phys. Rev. A 113 (2026), 022401 (arXiv:2409.03739v4)"
-    relationship: background
-    note: "Full text consulted (arXiv:2409.03739v4). Documents analytical bounds on K_G(d), proves the exact upper bound K_G(3 -> 2) <= 1.1233... (outward 1.1234, Eq. (19)), states the outward upper bound K_G(3) <= 1.455 (Sec. IV.B) used as the atomic external bound in Theorem 6 and exact 97-setting lower bound 1.43670 (Table II(b)), lists the classical shift lambda = (15 - sqrt(5))/15 (Table I), compiles prior finite-matrix ratios (Table III: analytical 3x6 and 3x4 benchmarks plus the numerical BARON-checked 4x8 X_4 benchmark), and reports uncertified floating-point COSMO Lasserre estimates near 1.0983 for the 6-setting icosahedron (level 3, lambda = 0.8252), near 1.0983 for the 10-setting dodecahedron (level 2, blank diagonal-shift cell), and 1.1027 (heuristic) vs. 1.1028 (level-2 Lasserre) for the 15-setting icosidodecahedron (Table IV)."
+    relationship: adapts
+    note: "Full text consulted (arXiv:2409.03739v4). Documents analytical bounds on K_G(d), proves the exact upper bound K_G(3 -> 2) <= 1.1233... (outward 1.1234, Eq. (19)), states the outward upper bound K_G(3) <= 1.455 (Sec. IV.B) used in the written non-factorization corollary to C37 and exact 97-setting lower bound 1.43670 (Table II(b)), lists the classical shift lambda = (15 - sqrt(5))/15 (Table I), compiles prior finite-matrix ratios (Table III: analytical 3x6 and 3x4 benchmarks plus the numerical BARON-checked 4x8 X_4 benchmark), and reports uncertified floating-point COSMO Lasserre estimates near 1.0983 for the 6-setting icosahedron (level 3, lambda = 0.8252), near 1.0983 for the 10-setting dodecahedron (level 2, blank diagonal-shift cell), and 1.1027 (heuristic) vs. 1.1028 (level-2 Lasserre) for the 15-setting icosidodecahedron (Table IV). Lean proves C37 for every real K3 <= 1455/1000."
   - title: "A generalized Grothendieck inequality and nonlocal correlations that require high entanglement"
     authors:
       - "Jop Briët"
@@ -62,8 +62,8 @@ sources:
     id: "https://doi.org/10.1007/s00220-011-1280-3"
     type: paper
     location: "Commun. Math. Phys. 305 (2011), 827-843"
-    relationship: background
-    note: "Full text consulted (arXiv:0901.2009). Establishes the generalized Grothendieck constant framework K_G(d -> n) (Definition 2) and the infinite-setting continuum lower bound K_G(3 -> 2) >= 32 / (3 pi^2) (Theorem 3, Eq. (3)) exceeded here by a certified 6 x 6 rational witness."
+    relationship: adapts
+    note: "Full text consulted (arXiv:0901.2009). Establishes the generalized Grothendieck constant framework K_G(d -> n) (Definition 2) and the infinite-setting continuum lower bound K_G(3 -> 2) >= 32 / (3 pi^2) (Theorem 3, Eq. (3)) exceeded here by a certified 6 x 6 rational witness. C34–C35 prove inequalities against this benchmark. The written comparison accompanying C37 multiplies the bound from Theorem 3 by the CHSH lower bound sqrt(2)."
   - title: "Improved local models and new Bell inequalities via Frank-Wolfe algorithms"
     authors:
       - "Sébastien Designolle"
@@ -75,8 +75,8 @@ sources:
     id: "https://doi.org/10.1103/PhysRevResearch.5.043059"
     type: paper
     location: "Phys. Rev. Research 5 (2023), 043059 (arXiv:2302.04721v4)"
-    relationship: background
-    note: "Full text consulted (arXiv:2302.04721v4). Establishes the order-3 Grothendieck estimate K_G(3) <= 1/v_low approx 1.4546 (Eq. (7), aligned with the outward rigorous upper bound K_G(3) <= 1.455 in Designolle, Vertesi, and Pokutta 2026 Sec. IV.B) compared against the certified non-factorization gap in Theorem 6."
+    relationship: adapts
+    note: "Full text consulted (arXiv:2302.04721v4). Equation (7) gives the estimate K_G(3) <= 1/v_low with 1/v_low approx 1.4546. This underlies the outward bound K_G(3) <= 1.455 published by Designolle, Vértesi, and Pokutta (2026, Sec. IV.B) and used in the written corollary to C37."
   - title: "Grothendieck's theorem, past and present"
     authors:
       - "Gilles Pisier"
@@ -100,8 +100,8 @@ sources:
     id: "https://doi.org/10.1016/S1385-7258(66)50038-5"
     type: paper
     location: "Indag. Math. 69 (1966), 335-348"
-    relationship: background
-    note: "Bibliographic record verified; origin of the 6 x 6 Seidel conference matrix S satisfying S^2 = 5 I_6."
+    relationship: adapts
+    note: "Full text read (publisher's PDF in the repository of TU Eindhoven). Construction 5.1, which the paper credits to Paley and Williamson, gives a symmetric C-matrix of order n = p^a + 1 for every prime power p^a with n congruent to 2 modulo 4. The package uses only the matrix for p^a = 5, the explicit 6 x 6 five-wheel Seidel matrix S. C15–C16 directly check the conference identities Sᵀ = S and S² = 5 I_6 on it. The general construction is not formalized."
   - title: "Proposed experiment to test local hidden-variable theories"
     authors:
       - "John F. Clauser"
@@ -111,32 +111,32 @@ sources:
     id: "https://doi.org/10.1103/PhysRevLett.23.880"
     type: paper
     location: "Phys. Rev. Lett. 23 (1969), 880-884"
-    relationship: background
-    note: "Bibliographic record verified; 2 x 2 CHSH Bell inequality attaining planar-to-classical ratio sqrt(2) formalized in Group 6."
+    relationship: adapts
+    note: "Bibliographic record verified. The original was not read. Group 6 uses the 2 x 2 CHSH matrix and its classical bound 2 as quoted in Gisin (2009), Equation 3. C36 checks the classical upper bound 2 and gives a planar strategy scoring 2 sqrt(2). These yield K_G(2) >= sqrt(2) for the product bound in C37."
   - title: "Quantum generalizations of Bell's inequality"
     authors:
       - "Boris S. Cirel'son"
     id: "https://doi.org/10.1007/BF00417500"
     type: paper
     location: "Lett. Math. Phys. 4 (1980), 93-100"
-    relationship: background
-    note: "Bibliographic record verified; Tsirelson's representation of bipartite dichotomic quantum correlators as unit-vector inner products."
+    relationship: adapts
+    note: "Bibliographic record verified. The original was not read. The realization of dot products of unit vectors as bipartite quantum correlations is used as quoted in Vértesi and Pál (2009), Section II, the paragraph before Lemma 2, which cites this paper together with the one of 1987. Group 1 specializes it to the Werner–Pauli setting. C08 and C10 derive the trace and weighted score directly by matrix algebra."
   - title: "Quantum analogues of the Bell inequalities. The case of two spatially separated domains"
     authors:
       - "Boris S. Tsirel'son"
     id: "https://doi.org/10.1007/BF01663472"
     type: paper
     location: "J. Soviet Math. 36 (1987), 557-570"
-    relationship: background
-    note: "Bibliographic record verified; Hilbert-space dimension embedding for correlation Bell inequalities."
+    relationship: adapts
+    note: "Bibliographic record verified. The original was not read. The vector representation and its local dimension are used as quoted in Vértesi and Pál (2009), Section II, the paragraph before Lemma 2. Theorem 3 of Acín, Gisin, and Toner (2006) also states this result. Group 1 treats the two- and three-dimensional Werner–Pauli specialization by matrix algebra (C08, C10) and a shared-plane argument (C12–C14)."
   - title: "Quantum states with Einstein-Podolsky-Rosen correlations admitting a hidden-variable model"
     authors:
       - "Reinhard F. Werner"
     id: "https://doi.org/10.1103/PhysRevA.40.4277"
     type: paper
     location: "Phys. Rev. A 40 (1989), 4277-4281"
-    relationship: background
-    note: "Bibliographic record verified; two-qubit Werner singlet-mixture family rho_V formalized in Group 1."
+    relationship: adapts
+    note: "Bibliographic record verified. The original was not read. Group 1 uses the two-qubit Werner singlet mixture rho_V as quoted in Designolle et al. (2023), Equation 1. C05–C07 check unit trace and Hermiticity for every real V and positive semidefiniteness exactly for -1/3 <= V <= 1."
   - title: "Résumé de la théorie métrique des produits tensoriels topologiques"
     authors:
       - "Alexandre Grothendieck"
@@ -160,9 +160,9 @@ sources:
       - "Ben Toner"
     id: "https://doi.org/10.1103/PhysRevA.73.062105"
     type: paper
-    location: "Phys. Rev. A 73 (2006), 062105"
-    relationship: background
-    note: "Bibliographic record verified; identification of the critical two-qubit Werner visibility with 1 / K_G(3)."
+    location: "Phys. Rev. A 73 (2006), 062105 (arXiv:quant-ph/0606138v1)"
+    relationship: adapts
+    note: "Full text read (arXiv:quant-ph/0606138v1). Section II treats Pauli observables on the two-qubit Werner states of Equation 1 and uses the singlet correlation, which is minus the dot product of the two setting vectors. This calculation underlies the Group 1 bridge. C08 and C10 derive the Pauli trace and weighted score directly by matrix algebra. The critical visibility 1/K_G(3) of Theorem 1 is background."
   - title: "Generalized Clauser-Horne-Shimony-Holt inequalities maximally violated by higher-dimensional systems"
     authors:
       - "Tamás Vértesi"
@@ -170,8 +170,8 @@ sources:
     id: "https://doi.org/10.1103/PhysRevA.77.042106"
     type: paper
     location: "Phys. Rev. A 77 (2008), 042106 (arXiv:0712.4225)"
-    relationship: background
-    note: "Full text consulted (arXiv:0712.4225, Section IV and Table I); early finite-setting correlation dimension witnesses including the 4 x 8 X_4 numerical BARON-checked example."
+    relationship: adapts
+    note: "Full text consulted (arXiv:0712.4225, Section IV and Table I); early finite-setting correlation dimension witnesses including the 4 x 8 X_4 numerical BARON-checked example. The paper identifies real and complex qubit correlation bounds with vector dimensions two and three. Group 1 adapts this to the two-qubit Werner family and Pauli observables. Lean proves the trace correlation for all real 3-vectors (C08), the weighted score as V times a three-dimensional vector score (C10), planar bounds for coplanar unit settings (C12), coplanarity of settings with real Pauli matrices (C13), and the resulting separation for V > 0 (C14). The converse, that real Pauli observables realize every planar strategy, is not formalized."
   - title: "More efficient Bell inequalities for Werner states"
     authors:
       - "Tamás Vértesi"
@@ -186,8 +186,8 @@ sources:
     id: "https://doi.org/10.1007/978-1-4020-9107-0_9"
     type: paper
     location: "The Western Ontario Series in Philosophy of Science (2009), 125-138 (arXiv:quant-ph/0702021)"
-    relationship: background
-    note: "Full text consulted (arXiv:quant-ph/0702021); 3 x 4 elegant Bell inequality giving exact benchmark sqrt(3)(sqrt(5)-1)/2."
+    relationship: adapts
+    note: "Full text consulted (arXiv:quant-ph/0702021). Appendix B supplies the 3 x 4 elegant Bell matrix with benchmark sqrt(3)(sqrt(5)-1)/2 for C34–C35. The written comparison accompanying C37 pads this matrix with zeros to 6 x 6 and multiplies the ratio by the CHSH lower bound sqrt(2)."
   - title: "Simulating quantum systems using real Hilbert spaces"
     authors:
       - "Matthew McKague"
@@ -237,8 +237,8 @@ sources:
     id: "https://doi.org/10.22331/q-2017-04-25-3"
     type: paper
     location: "Quantum 1 (2017), 3 (arXiv:1609.06114v4)"
-    relationship: background
-    note: "Full text consulted (arXiv:1609.06114v4); Werner-state LHV model and prior upper bound K_G(3) <= 1.4644."
+    relationship: adapts
+    note: "Full text consulted (arXiv:1609.06114v4); Werner-state LHV model and prior upper bound K_G(3) <= 1.4644. Equations (1) and (7) supply the Werner–Pauli correlations used in the written Group 1 argument. C08 and C10 derive the correlation trace and weighted score directly by matrix algebra."
   - title: "Qutrit witness from the Grothendieck constant of order four"
     authors:
       - "Péter Diviánszky"
@@ -299,7 +299,7 @@ sources:
 related_formalizations: []
 
 status:
-  scope: "All 38 compared statements (11 main theorems [3 formalizing the real-vs-complex planar separation criterion and Platonic spatial optimum + 8 new certified bounds/bifurcation/suboptimality/product-floor/unsharp thresholds] and 27 supporting propositions/lemmas across seven theorem groups) are proved in Solution.lean and the library (151 public library declarations audited via #print axioms in Verify.lean: 36 specification definitions in Defs.lean mirrored in Challenge.lean, 67 certificate-support definitions/abbreviations across RationalSOSCertCore.lean and Cert*.lean, 38 compared theorems, 1 internal arithmetic helper, and 9 certificate theorems, excluding the separate Sanity.lean target; separately, Sanity.lean verifies 101 theorems covering 29/29 binder-bearing compared theorems and 36/36 specification definitions in Defs.lean/Challenge.lean while the 67 certificate-support definitions/abbreviations are exercised directly by the kernel-checked SOS proof; 0 sorry in Solution.lean and the proved library, 0 native_decide, standard axioms only; comparator.json configures Palomar Comparator to check Solution.lean against the 38 specification stubs in Challenge.lean after submission; theorem6_strict_submultiplicativity_gap certifies 154624/100000 < kg2 * kgFixed3to2 6 6 <= kg2 * kg3to2 and K3 < 154624/100000 for any free real scalar K3 <= 1455/1000, with no Lean definition of K_G(3) so non-factorization against K_G(3) <= 1.455 is a prose corollary)."
+  scope: "All 38 compared statements (11 main theorems [3 adapting the one-way Werner-Pauli real-vs-complex planar separation criterion and the 6x6 icosahedral specialization of the Platonic spatial optimum + 8 new certified bounds/bifurcation/suboptimality/product-floor/unsharp thresholds] and 27 supporting propositions/lemmas across seven theorem groups) are proved in Solution.lean and the library (151 public library declarations audited via #print axioms in Verify.lean: 36 specification definitions in Defs.lean mirrored in Challenge.lean, 67 certificate-support definitions/abbreviations across RationalSOSCertCore.lean and Cert*.lean, 38 compared theorems, 1 internal arithmetic helper, and 9 certificate theorems, excluding the separate Sanity.lean target; separately, Sanity.lean verifies 101 theorems covering 29/29 binder-bearing compared theorems and 36/36 specification definitions in Defs.lean/Challenge.lean while the 67 certificate-support definitions/abbreviations are exercised directly by the kernel-checked SOS proof; 0 sorry in Solution.lean and the proved library, 0 native_decide, standard axioms only; comparator.json configures Palomar Comparator to check Solution.lean against the 38 specification stubs in Challenge.lean after submission; theorem6_strict_submultiplicativity_gap certifies 154624/100000 < kg2 * kgFixed3to2 6 6 <= kg2 * kg3to2 and K3 < 154624/100000 for any free real scalar K3 <= 1455/1000, with no Lean definition of K_G(3) so non-factorization against K_G(3) <= 1.455 is a prose corollary). Definition tests credited by the audit (IcosahedralGrothendieck/receipt.json): 35 affirmative and 35 negative; 2 more in Sanity.lean are not counted there (Sanity.icoCubicT_neg, Sanity.icoCubicT_pos). IcosahedralGrothendieck/Verify.lean lists the axioms of 151 declarations; 101 theorems in IcosahedralGrothendieck/Sanity.lean are tests outside that list."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]

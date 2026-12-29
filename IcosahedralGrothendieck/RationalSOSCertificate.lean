@@ -36,9 +36,9 @@ Formalizes:
    certified six-setting lower bound
    `quantum3BellVal icosahedral52Mat uWit uWit / (226029 / 3125) > 109336 / 100000 > 32 / (3 * π^2)`
    (and `> √3 * (√5 - 1) / 2`).
-3. **Theorem 6:** Exact CHSH planar-to-classical ratio `√2` (`HasClassicalBound chshMat 2` and
-   planar attainment `2 * √2`) combined with Theorem 5 to establish the strict multiplicative
-   non-factorization gap `√2 * (Q_{3,ℚ} / B_{2,ℚ}) > 154624 / 100000 > 15163 / 10000 > 14546 / 10000`.
+3. **Theorem 6:** The CHSH classical upper bound `2` and a planar strategy scoring `2 * √2`
+   give the ratio lower bound `√2` used in `GrothendieckBridge.lean`. With Theorem 5 we obtain
+   `√2 * (Q_{3,ℚ} / B_{2,ℚ}) > 154624 / 100000 > 15163 / 10000 > 14546 / 10000`.
 4. **Theorem 7:** Three-tier correlation witness hierarchy `(62, 226029 / 3125, 30 √5 + 12]` for
    unsharp Lüders Pauli measurements `A_{η_A}(u_i) ⊗ A_{η_B}(v_j)` on `wernerState V`.
 -/
@@ -832,7 +832,7 @@ theorem theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq :
 
 /-! ## Theorem 6: Strict Submultiplicativity Gap `K_G(2) * K_G^{(6,6)}(3 ↦ 2) > 1.54624 > 1.4546` -/
 
-/-- Exact CHSH classical bound `2` and planar `S¹` attainment `2 √2` (ratio `√2`). -/
+/-- CHSH classical upper bound `2` and a planar unit-vector strategy scoring `2 √2`. -/
 theorem theorem6_chsh_planar_ratio_sqrt2 :
     HasClassicalBound chshMat 2 ∧
     ∃ (a b : Fin 2 → Fin 2 → ℝ),
@@ -865,7 +865,7 @@ theorem theorem6_chsh_planar_ratio_sqrt2 :
       ring
 
 /-- Certified CHSH-times-witness product inequality:
-multiplying the CHSH planar-to-classical factor `√2` by the certified six-setting
+multiplying the CHSH planar-to-classical ratio lower bound `√2` by the certified six-setting
 spatial-to-planar witness ratio `Q_{3,ℚ} / B_{2,ℚ}` gives
 `√2 * (Q_{3,ℚ} / B_{2,ℚ}) > 154624 / 100000 > 15163 / 10000 > 14546 / 10000`. -/
 theorem theorem6_chsh_times_witness_product :

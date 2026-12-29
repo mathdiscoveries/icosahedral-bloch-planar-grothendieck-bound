@@ -1298,98 +1298,98 @@
       "decl": "IcosahedralGrothendieck.pauliObs_conjTranspose",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.pauliObs_conjTranspose_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "pauliObs_trace",
       "decl": "IcosahedralGrothendieck.pauliObs_trace",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.pauliObs_trace_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "pauliObs_sq",
       "decl": "IcosahedralGrothendieck.pauliObs_sq",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.pauliObs_sq_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "theorem1_pauliObs_real_iff",
       "decl": "IcosahedralGrothendieck.theorem1_pauliObs_real_iff",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.theorem1_pauliObs_real_iff_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "wernerState_trace",
       "decl": "IcosahedralGrothendieck.wernerState_trace",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.wernerState_trace_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "wernerState_conjTranspose",
       "decl": "IcosahedralGrothendieck.wernerState_conjTranspose",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.wernerState_conjTranspose_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "theorem1_wernerState_posSemidef_iff",
       "decl": "IcosahedralGrothendieck.theorem1_wernerState_posSemidef_iff",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.theorem1_wernerState_posSemidef_iff_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "theorem1_werner_pauli_born_trace",
       "decl": "IcosahedralGrothendieck.theorem1_werner_pauli_born_trace",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.theorem1_werner_pauli_born_trace_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "unsharp_werner_pauli_born_trace",
       "decl": "IcosahedralGrothendieck.unsharp_werner_pauli_born_trace",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.unsharp_werner_pauli_born_trace_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "wernerBellCorr_eq_quantum3",
       "decl": "IcosahedralGrothendieck.wernerBellCorr_eq_quantum3",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.wernerBellCorr_eq_quantum3_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "unsharpWernerBellCorr_eq_quantum3",
       "decl": "IcosahedralGrothendieck.unsharpWernerBellCorr_eq_quantum3",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.unsharpWernerBellCorr_eq_quantum3_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "coplanar_quantum3_le_planarBound",
       "decl": "IcosahedralGrothendieck.coplanar_quantum3_le_planarBound",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.coplanar_quantum3_le_planarBound_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "real_pauli_areCoplanar",
       "decl": "IcosahedralGrothendieck.real_pauli_areCoplanar",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.real_pauli_areCoplanar_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "theorem1_complex_over_real_witness",
       "decl": "IcosahedralGrothendieck.theorem1_complex_over_real_witness",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.theorem1_complex_over_real_witness_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "seidelS_transpose",
@@ -1406,42 +1406,42 @@
       "decl": "IcosahedralGrothendieck.theorem2_matrix_square_identity",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.theorem2_matrix_square_identity_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "theorem2_universal_tsirelson_upper",
       "decl": "IcosahedralGrothendieck.theorem2_universal_tsirelson_upper",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.theorem2_universal_tsirelson_upper_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "theorem2_universal_tsirelson_attained",
       "decl": "IcosahedralGrothendieck.theorem2_universal_tsirelson_attained",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.theorem2_universal_tsirelson_attained_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "theorem2_spatial_tsirelson_bound",
       "decl": "IcosahedralGrothendieck.theorem2_spatial_tsirelson_bound",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.theorem2_spatial_tsirelson_bound_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "theorem3_classical_lhv_bound",
       "decl": "IcosahedralGrothendieck.theorem3_classical_lhv_bound",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.theorem3_classical_lhv_bound_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "theorem3_classical_lhv_attained_and_crossover",
       "decl": "IcosahedralGrothendieck.theorem3_classical_lhv_attained_and_crossover",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.theorem3_classical_lhv_attained_and_crossover_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "theorem3_icosahedral52_classical_exact",
@@ -1453,14 +1453,14 @@
       "decl": "IcosahedralGrothendieck.theorem4_planar_witness_attained",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.theorem4_planar_witness_attained_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "theorem4_bifurcation_at_sqrt2_sub_one",
       "decl": "IcosahedralGrothendieck.theorem4_bifurcation_at_sqrt2_sub_one",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.theorem4_bifurcation_at_sqrt2_sub_one_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "theorem4_degree6_ceiling",
@@ -1477,28 +1477,28 @@
       "decl": "IcosahedralGrothendieck.rotBy_self",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.rotBy_self_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "rotBy_unitVec2",
       "decl": "IcosahedralGrothendieck.rotBy_unitVec2",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.rotBy_unitVec2_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "rotBy_dot2",
       "decl": "IcosahedralGrothendieck.rotBy_dot2",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.rotBy_dot2_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "uWit_unitVec3",
       "decl": "IcosahedralGrothendieck.uWit_unitVec3",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.uWit_unitVec3_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "theorem5_uWit_quantum3_exact",
@@ -1510,7 +1510,7 @@
       "decl": "IcosahedralGrothendieck.theorem5_icosahedral52_planar_bound",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.theorem5_icosahedral52_planar_bound_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "theorem5_icosahedral52_witness_ratio_exceeds_32_div_3pi_sq",
@@ -1532,14 +1532,14 @@
       "decl": "IcosahedralGrothendieck.theorem6_strict_submultiplicativity_gap",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.theorem6_strict_submultiplicativity_gap_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     },
     {
       "claim_id": "theorem7_unsharp_three_tier_hierarchy",
       "decl": "IcosahedralGrothendieck.theorem7_unsharp_three_tier_hierarchy",
       "applicability": "instantiable",
       "witness_decl": "IcosahedralGrothendieck.Sanity.theorem7_unsharp_three_tier_hierarchy_nonvacuous",
-      "witness_status": "pending_replay"
+      "witness_status": "verified"
     }
   ],
   "type_trap_audit": [

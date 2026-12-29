@@ -1,6 +1,6 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that the audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does.",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
     {
       "path": ".zenodo.json",
@@ -11,36 +11,155 @@
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "IcosahedralGrothendieck/PlanarSuboptimality.lean",
+      "source_sha256": "f8f0e3ad7a932ff755f1cdbc7af46d4431ab7fe8cb8afd0ab4893f9dfb480079",
+      "source_lines": 98,
+      "reader_sha256": "f8f0e3ad7a932ff755f1cdbc7af46d4431ab7fe8cb8afd0ab4893f9dfb480079",
+      "reader_lines": 98,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "dfc01ad357a69caf28346111eb5eb73e8b4d9bffdc8f78312e317a9654f56307",
+      "dossier_code_sha256": "b7945fdcaf3f77f5a2b22ef4ffaa408208b3e48a5e3949338b3062bf58b3f136",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "IcosahedralGrothendieck/RationalSOSCertificate.lean",
+      "source_sha256": "5b61f8530fe41ce045498b0f8514fc89dcd136528fd78dacba6df6d6951663cb",
+      "source_lines": 1002,
+      "reader_sha256": "5b61f8530fe41ce045498b0f8514fc89dcd136528fd78dacba6df6d6951663cb",
+      "reader_lines": 1002,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "64e1631da718f6e180d9822155118e828c14199374fc8be93d5ea3a1e0a9d615",
+      "dossier_code_sha256": "27cdd47a5627491fcb559858a3d9826ed82008268e76feab53c073ab57844bcf",
+      "dossier_doc_slots": [
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          17,
+          false,
+          "mod_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "mod_doc"
+        ],
+        [
+          288,
+          false,
+          "mod_doc"
+        ],
+        [
+          604,
+          false,
+          "mod_doc"
+        ],
+        [
+          604,
+          false,
+          "decl_doc"
+        ],
+        [
+          606,
+          false,
+          "decl_doc"
+        ],
+        [
+          615,
+          false,
+          "decl_doc"
+        ],
+        [
+          689,
+          false,
+          "decl_doc"
+        ],
+        [
+          713,
+          false,
+          "mod_doc"
+        ],
+        [
+          713,
+          false,
+          "decl_doc"
+        ],
+        [
+          743,
+          false,
+          "decl_doc"
+        ],
+        [
+          765,
+          false,
+          "mod_doc"
+        ],
+        [
+          765,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "IcosahedralGrothendieck/fidelity.json",
-      "source_sha256": "07c0c41f03165ae6c8d9540bef65de8e8e716914bb17eca44ca16bbc68bfcecb",
-      "source_lines": 1350,
-      "reader_sha256": "c05f634de19c1f2a97e8be0488b85241817a3d1cf6848c410fc5fd8ce5b0c2e5",
-      "reader_lines": 1292,
-      "summary": "standalone reader metadata export; shipped source digests recomputed"
+      "source_sha256": "bc14df9e9ceb32006f5f4b37855fe3c8a0cbcdd3fc3263306dd234791af9bab1",
+      "source_lines": 1115,
+      "reader_sha256": "c191dee07f113771d6870b87cb01369ee6152f3d95fdceb448ddcce30042cb70",
+      "reader_lines": 1097,
+      "summary": "standalone reader metadata export"
     },
     {
       "path": "IcosahedralGrothendieck/receipt.json",
-      "source_sha256": "cc423e34388614bd290449feab85df99eedbe61b7d0371dd795c687b682967a7",
-      "source_lines": 4753,
-      "reader_sha256": "b401fbb8fef13a9d15abdc457eadc7b9e5a55042f93e87cd9bea4446ae185677",
+      "source_sha256": "5ccd6d8421de355291395076d66225e4391a969762e50cfcc7c8c9af2a597cb3",
+      "source_lines": 4804,
+      "reader_sha256": "d1489894fb2061362f8cd3539d08094243df5098a1844d73df1f7b9e5218fdfe",
       "reader_lines": 4189,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "README.md",
-      "source_sha256": "b6080f25c649a7beb2e129df93a98552b3b4a8a05865e9cbd0fa40907850c816",
+      "source_sha256": "9fe8663c8e4295f06bef90d8031e8c677271d8fb9b04d94681528e7c31975af3",
       "source_lines": 64,
-      "reader_sha256": "e3cba37a02b5dce80a2cc01e26ef39bbddf08f2ea76e2effd8e3c99461f6fafd",
+      "reader_sha256": "0afd5702f68e31f536db7aa83bcbe69c8120ed5f4285dccd3a72d3138b9ce639",
       "reader_lines": 66,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "b1191ac62b332a04b2b177442dd93eff94c082b3280504e205bace8fa02386d0",
+      "source_sha256": "f6c57bb5772e54df0cbb4f39651da628f8dab0e9c6a85fa480147c7410388db5",
       "source_lines": 408,
-      "reader_sha256": "100d2355d835892c1ab2e6aba1501a45d42e475876ef38242d1ab634221062da",
+      "reader_sha256": "ef6b51d2c118f37f68467674eeaa0fe677d80cd7c2f4628c1cae754770cf6417",
       "reader_lines": 408,
-      "summary": "standalone reader metadata export"
+      "summary": "standalone reader metadata export; claim counts taken from the audit receipt"
     },
     {
       "path": "lake-manifest.json",

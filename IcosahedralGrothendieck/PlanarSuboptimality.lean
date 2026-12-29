@@ -15,7 +15,7 @@ set_option autoImplicit false
 set_option relaxedAutoImplicit false
 
 /-!
-# Theorem 4 (C37): Strict Suboptimality of `planarWitnessCurve` at `μ = 3 / 10`
+# Theorem 4 (C27): Strict Suboptimality of `planarWitnessCurve` at `μ = 3 / 10`
 
 Proves via an exact rational witness pair `(a, b) ∈ (ℚ^2 ∩ S^1)^6 × (ℚ^2 ∩ S^1)^6` that
 `planarWitnessCurve (3 / 10) < quantum2BellVal (icosahedralBellMat (3 / 10)) a b`,
